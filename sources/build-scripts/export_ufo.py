@@ -22,7 +22,7 @@ from fontTools.ttLib import TTFont
 from fontTools.ufoLib import UFOWriter
 from fontTools.varLib.instancer import instantiateVariableFont
 
-from build_font import FAMILY, POSTSCRIPT_FAMILY, REPO_URL, VERSION
+from build_font import COPYRIGHT_NOTICE, DESIGNERS, FAMILY, POSTSCRIPT_FAMILY, PUBLISHER, REPO_URL, VERSION
 
 # User-space -> design-space avar mapping from Kucuk Sans `avar` table
 WGHT_MAP: list[tuple[float, float]] = [
@@ -315,7 +315,7 @@ def _write_ufo_master(
         "styleMapStyleName": "italic" if italic else "regular",
         "versionMajor": 1,
         "versionMinor": int(VERSION.split(".")[1]),
-        "copyright": names.getDebugName(0) or f"Copyright 2026 The {FAMILY} Project Authors ({REPO_URL})",
+        "copyright": names.getDebugName(0) or COPYRIGHT_NOTICE,
         "unitsPerEm": int(head.unitsPerEm),
         "descender": int(os2.sTypoDescender),
         "xHeight": int(getattr(os2, "sxHeight", 1118)),
@@ -326,8 +326,8 @@ def _write_ufo_master(
         "openTypeHheaAscender": int(hhea.ascent),
         "openTypeHheaDescender": int(hhea.descent),
         "openTypeHheaLineGap": int(hhea.lineGap),
-        "openTypeNameDesigner": names.getDebugName(9) or "Samed Kucuk, Rasmus Andersson",
-        "openTypeNameManufacturer": FAMILY,
+        "openTypeNameDesigner": names.getDebugName(9) or DESIGNERS,
+        "openTypeNameManufacturer": PUBLISHER,
         "openTypeNameManufacturerURL": REPO_URL,
         "openTypeNameLicense": names.getDebugName(13) or "SIL Open Font License 1.1",
         "openTypeNameLicenseURL": "https://openfontlicense.org",

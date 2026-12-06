@@ -1,10 +1,12 @@
 # Kucuk Sans
 
+<img src="documentation/kucuk-sans-logo.svg" width="64" height="64" alt="Kucuk Sans cat monogram">
+
 **A variable sans serif for reading on screens.** Kucuk Sans pairs compact letterforms with open counters, a true italic, and Turkish letters designed to sit naturally in the alphabet.
 
 [Get the fonts](#get-the-fonts) · [Build from source](#build-from-source) · [OFL 1.1 license](OFL.txt)
 
-[![Kucuk Sans 1.001 specimen showing nine weights, the Turkish alphabet, numerals, and upright and italic text](documentation/kucuk-sans-specimen.png)](documentation/kucuk-sans-specimen.png)
+[![Kucuk Sans 1.002 specimen showing nine weights, the Turkish alphabet, numerals, and upright and italic text](documentation/kucuk-sans-specimen.png)](documentation/kucuk-sans-specimen.png)
 
 ## Get the fonts
 
@@ -62,6 +64,6 @@ On Windows with PowerShell, use `py -3.12 sources/build-scripts/build_font.py --
 
 ## License and credits
 
-Samed Kucuk directed the design. Kucuk Sans is derived from Inter 4.1 by Rasmus Andersson and the Inter Project Authors. AI coding assistance was used for programmatic outline editing, validation, source export, and packaging. [Inter 4.1 release](https://github.com/rsms/inter/releases/tag/v4.1)
+Abdulsamed Küçük directed the design for Kucuks. Kucuk Sans is derived from Inter 4.1 by Rasmus Andersson and the Inter Project Authors. AI coding assistance was used for programmatic outline editing, validation, source export, and packaging. [Inter 4.1 release](https://github.com/rsms/inter/releases/tag/v4.1)
 
-The font is licensed under the SIL Open Font License 1.1. The specimen is available under CC BY-SA 4.0. [Font license](OFL.txt) · [Specimen license](documentation/image-license.txt) · [Changelog](FONTLOG.txt)
+Kucuks publishes Kucuk Sans under the SIL Open Font License 1.1. The specimen is available under CC BY-SA 4.0. [Font license](OFL.txt) · [Specimen license](documentation/image-license.txt) · [Changelog](FONTLOG.txt)

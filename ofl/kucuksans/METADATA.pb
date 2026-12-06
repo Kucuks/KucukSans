@@ -1,5 +1,5 @@
 name: "Kucuk Sans"
-designer: "Samed Kucuk, Rasmus Andersson"
+designer: "Abdulsamed Küçük, Rasmus Andersson"
 license: "OFL"
 category: "SANS_SERIF"
 date_added: "2026-12-06"
@@ -10,7 +10,7 @@ fonts {
   filename: "KucukSans[opsz,wght].ttf"
   post_script_name: "KucukSans-Regular"
   full_name: "Kucuk Sans Regular"
-  copyright: "Copyright 2026 The Kucuk Sans Project Authors (https://github.com/Kucuks/KucukSans); derived from Inter, Copyright 2016 The Inter Project Authors"
+  copyright: "Copyright 2026 The Kucuk Sans Project Authors (https://github.com/Kucuks/KucukSans); Copyright 2026 Kucuks for the Kucuk Sans contributions; derived from Inter, Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)"
 }
 fonts {
   name: "Kucuk Sans"
@@ -19,7 +19,7 @@ fonts {
   filename: "KucukSans-Italic[opsz,wght].ttf"
   post_script_name: "KucukSans-Italic"
   full_name: "Kucuk Sans Italic"
-  copyright: "Copyright 2026 The Kucuk Sans Project Authors (https://github.com/Kucuks/KucukSans); derived from Inter, Copyright 2016 The Inter Project Authors"
+  copyright: "Copyright 2026 The Kucuk Sans Project Authors (https://github.com/Kucuks/KucukSans); Copyright 2026 Kucuks for the Kucuk Sans contributions; derived from Inter, Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)"
 }
 subsets: "cyrillic"
 subsets: "greek"
@@ -30,8 +30,6 @@ subsets: "menu"
 subsets: "vietnamese"
 source {
   repository_url: "https://github.com/Kucuks/KucukSans"
-  commit: "079b4a02f738f415018a5f9cf4852571aea4b689"
-  branch: "main"
   files {
     source_file: "fonts/variable/KucukSans[opsz,wght].ttf"
     dest_file: "KucukSans[opsz,wght].ttf"

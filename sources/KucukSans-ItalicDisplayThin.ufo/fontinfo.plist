@@ -7,7 +7,7 @@
     <key>capHeight</key>
     <integer>1490</integer>
     <key>copyright</key>
-    <string>Copyright 2026 The Kucuk Sans Project Authors (https://github.com/Kucuks/KucukSans); derived from Inter, Copyright 2016 The Inter Project Authors</string>
+    <string>Copyright 2026 The Kucuk Sans Project Authors (https://github.com/Kucuks/KucukSans); Copyright 2026 Kucuks for the Kucuk Sans contributions; derived from Inter, Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)</string>
     <key>descender</key>
     <integer>-503</integer>
     <key>familyName</key>
@@ -37,19 +37,19 @@
     <key>openTypeHheaLineGap</key>
     <integer>0</integer>
     <key>openTypeNameDescription</key>
-    <string>Kucuk Sans 1.001 is an architectural-humanist variable sans-serif with subtle squircle bowls, symmetrical M/W geometry, tailed l, footed 1, and True Italic.</string>
+    <string>Kucuk Sans 1.002 is an architectural-humanist variable sans-serif with subtle squircle bowls, symmetrical M/W geometry, tailed l, footed 1, and True Italic.</string>
     <key>openTypeNameDesigner</key>
-    <string>Samed Kucuk, Rasmus Andersson</string>
+    <string>Abdulsamed Küçük, Rasmus Andersson</string>
     <key>openTypeNameLicense</key>
     <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
     <key>openTypeNameLicenseURL</key>
     <string>https://openfontlicense.org</string>
     <key>openTypeNameManufacturer</key>
-    <string>Kucuk Sans</string>
+    <string>Kucuks</string>
     <key>openTypeNameManufacturerURL</key>
     <string>https://github.com/Kucuks/KucukSans</string>
     <key>openTypeNameVersion</key>
-    <string>Version 1.001</string>
+    <string>Version 1.002</string>
     <key>openTypeOS2Selection</key>
     <array>
       <integer>7</integer>
@@ -88,7 +88,7 @@
     <key>versionMajor</key>
     <integer>1</integer>
     <key>versionMinor</key>
-    <integer>1</integer>
+    <integer>2</integer>
     <key>xHeight</key>
     <integer>1056</integer>
   </dict>

@@ -30,9 +30,17 @@ from transforms import (
 
 FAMILY = "Kucuk Sans"
 POSTSCRIPT_FAMILY = "KucukSans"
-VERSION = "1.001"
+VERSION = "1.002"
 VENDOR_ID = "KUCK"
 REPO_URL = "https://github.com/Kucuks/KucukSans"
+PUBLISHER = "Kucuks"
+DESIGNER = "Abdulsamed Küçük"
+DESIGNERS = f"{DESIGNER}, Rasmus Andersson"
+COPYRIGHT_NOTICE = (
+    f"Copyright 2026 The {FAMILY} Project Authors ({REPO_URL}); "
+    f"Copyright 2026 {PUBLISHER} for the Kucuk Sans contributions; derived from Inter, "
+    "Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)"
+)
 
 UPRIGHT_SHA256 = "cb87dcd6db469383873533470127b91ae5ddf975c20a970755f31dc8437054ec"
 ITALIC_SHA256 = "b757c9353a9ec0c8e562c8a016b9d0377c2a4be1a939e0a13370fec250a6a3d9"
@@ -514,10 +522,6 @@ def set_metadata(font: TTFont, italic: bool) -> None:
     ps_name = f"{POSTSCRIPT_FAMILY}-{style}"
     ps_var_prefix = f"{POSTSCRIPT_FAMILY}Italic" if italic else POSTSCRIPT_FAMILY
     full_name = f"{FAMILY} {style}"
-    copyright_str = (
-        f"Copyright 2026 The {FAMILY} Project Authors ({REPO_URL}); "
-        "derived from Inter, Copyright 2016 The Inter Project Authors"
-    )
     description = (
         f"{FAMILY} {VERSION} is an architectural-humanist variable sans-serif "
         "with subtle squircle bowls, symmetrical M/W geometry, tailed l, footed 1, and True Italic."
@@ -535,15 +539,15 @@ def set_metadata(font: TTFont, italic: bool) -> None:
 
     old_prefix = names.getDebugName(25) or ("InterItalic" if italic else "Inter")
     replacements = {
-        0: copyright_str,
+        0: COPYRIGHT_NOTICE,
         1: FAMILY,
         2: style,
         3: f"{VERSION};{VENDOR_ID};{ps_name}",
         4: full_name,
         5: f"Version {VERSION}",
         6: ps_name,
-        8: FAMILY,
-        9: "Samed Kucuk, Rasmus Andersson",
+        8: PUBLISHER,
+        9: DESIGNERS,
         10: description,
         11: REPO_URL,
         13: ofl_short,
@@ -633,25 +637,17 @@ def write_google_fonts_package(
                  "fonts, including any derivative works, can be bundled, embedded, \n")
         .rstrip() + "\n"
     )
-    ofl_header = (
-        f"Copyright 2026 The {FAMILY} Project Authors ({REPO_URL}); "
-        "derived from Inter, Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)\n\n"
-    )
-    full_ofl = ofl_header + ofl_body.lstrip("\n")
+    full_ofl = COPYRIGHT_NOTICE + "\n\n" + ofl_body.lstrip("\n")
     for target in (out_dir / "OFL.txt", gf_root / "OFL.txt", ofl_dir / "OFL.txt", upstream_dir / "OFL.txt"):
         target.write_text(full_ofl, encoding="utf-8", newline="\n")
 
     with TTFont(upright_ttf) as _u_font:
         cmap_count = len(_u_font.getBestCmap())
 
-    copyright_meta = (
-        f"Copyright 2026 The {FAMILY} Project Authors ({REPO_URL}); "
-        "derived from Inter, Copyright 2016 The Inter Project Authors"
-    )
     # The release manifest pins a commit that already contains the built fonts.
     revision = f'  commit: "{source_commit}"\n  branch: "main"\n' if source_commit else ""
     metadata_pb = f'''name: "{FAMILY}"
-designer: "Samed Kucuk, Rasmus Andersson"
+designer: "{DESIGNERS}"
 license: "OFL"
 category: "SANS_SERIF"
 date_added: "2026-12-06"
@@ -662,7 +658,7 @@ fonts {{
   filename: "{gf_upright_name}"
   post_script_name: "{POSTSCRIPT_FAMILY}-Regular"
   full_name: "{FAMILY} Regular"
-  copyright: "{copyright_meta}"
+  copyright: "{COPYRIGHT_NOTICE}"
 }}
 fonts {{
   name: "{FAMILY}"
@@ -671,7 +667,7 @@ fonts {{
   filename: "{gf_italic_name}"
   post_script_name: "{POSTSCRIPT_FAMILY}-Italic"
   full_name: "{FAMILY} Italic"
-  copyright: "{copyright_meta}"
+  copyright: "{COPYRIGHT_NOTICE}"
 }}
 subsets: "cyrillic"
 subsets: "greek"
@@ -732,7 +728,7 @@ axes {{
 <img src="kucuk-sans-specimen.png" alt="{FAMILY} {VERSION} variable sans-serif specimen" />
 </p>
 <p>
-{FAMILY} is derived from <a href="https://fonts.google.com/specimen/Inter">Inter</a> 4.1 by Rasmus Andersson and distributed under the SIL Open Font License 1.1. Programmatic outline editing and production used AI coding assistance under Samed Kucuk's art direction. The build scripts, UFOs and Designspace files are available at <a href="{REPO_URL}">{repo_display}</a>.
+{FAMILY} is derived from <a href="https://fonts.google.com/specimen/Inter">Inter</a> 4.1 by Rasmus Andersson and distributed under the SIL Open Font License 1.1. Programmatic outline editing and production used AI coding assistance for {PUBLISHER} under {DESIGNER}'s art direction. The build scripts, UFOs and Designspace files are available at <a href="{REPO_URL}">{repo_display}</a>.
 </p>
 """
     (article_dir / "ARTICLE.en_us.html").write_text(article_html, encoding="utf-8", newline="\n")
@@ -741,20 +737,20 @@ axes {{
     (upstream_dir / "AUTHORS.txt").write_text(
         "# Official list of authors for copyright purposes.\n"
         "# Names should be added as: Name or Organization <email or URL>\n\n"
-        "Samed Kucuk <samedkucuk@outlook.com>\n"
+        f"{PUBLISHER} <https://github.com/Kucuks>\n"
         "The Inter Project Authors <https://github.com/rsms/inter>\n",
         encoding="utf-8",
     )
     (upstream_dir / "CONTRIBUTORS.txt").write_text(
         "# List of contributors to the Kucuk Sans project.\n\n"
-        "Samed Kucuk <samedkucuk@outlook.com>\n"
+        f"{DESIGNER} <samedkucuk@outlook.com>\n"
         "Rasmus Andersson <https://rsms.me/>\n",
         encoding="utf-8",
     )
     (upstream_dir / "FONTLOG.txt").write_text(
         f"""FONTLOG for {FAMILY}
 
-2026-12-06 (Samed Kucuk) {FAMILY} Version {VERSION}
+2026-12-06 ({DESIGNER}) {FAMILY} Version {VERSION}
 - Initial public release of {FAMILY} ({VERSION}) — Upright and True Italic (-9.4°) variable font (`wght` 100–900, `opsz` 14–32).
 - Unified subtle superelliptical (squircle) tension across O, o, Q, D, B, P, R, U, C, c, G, b, d, p, q, n, m, h, u, and 0.
 - Mirrored architectural center apex geometry on M (+56) and W (-56).
@@ -827,7 +823,7 @@ Adds **{FAMILY}** (Version {VERSION}), a variable architectural-humanist sans-se
 ## Upstream Repository & AI Disclosure
 - Upstream repository: {REPO_URL}
 - License & origin: Derived from Inter 4.1 (SIL OFL 1.1, Copyright 2016 The Inter Project Authors).
-- AI assistance disclosure (per Google Fonts `1_add-font.md`): Programmatic outline engineering, geometric validation, and packaging scripts were developed with AI coding assistance under human art direction, visual review, and final approval by Samed Kucuk.
+- AI assistance disclosure (per Google Fonts `1_add-font.md`): Programmatic outline engineering, geometric validation, and packaging scripts were developed with AI coding assistance under human art direction, visual review, and final approval by {DESIGNER}.
 ```
 """,
         encoding="utf-8",

@@ -1,5 +1,5 @@
 # Official list of authors for copyright purposes.
 # Names should be added as: Name or Organization <email or URL>
 
-Samed Kucuk <samedkucuk@outlook.com>
+Kucuks <https://github.com/Kucuks>
 The Inter Project Authors <https://github.com/rsms/inter>

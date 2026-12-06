@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">Kucuk Sans cat monogram</title>
+  <rect width="96" height="96" rx="21" fill="#171B23"/>
+  <path fill="#C8D4FF" fill-rule="evenodd" d="M21 51V23.5c0-2.6 2.9-4.1 5-2.6l14.5 9.7a29.4 29.4 0 0 1 15 0L70 20.9c2.1-1.5 5 0 5 2.6V51c0 14.8-11.7 26-27 26S21 65.8 21 51Zm13-11v25h7v-6.6l3.4-3.3L52.5 65h8.8L49.5 50.5 60.5 40h-9L41 50.3V40h-7Z"/>
+</svg>
