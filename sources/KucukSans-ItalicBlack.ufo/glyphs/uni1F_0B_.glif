@@ -2,9 +2,9 @@
 <glyph name="uni1F0B" format="2">
   <advance width="2115"/>
   <unicode hex="1F0B"/>
-  <anchor x="1212" y="0" name="anchor_1_0"/>
-  <anchor x="1977" y="0" name="anchor_4_0"/>
-  <anchor x="1456" y="1490" name="anchor_5_0"/>
+  <anchor x="1212" y="0" name="mark1class0"/>
+  <anchor x="1977" y="0" name="mark4class0"/>
+  <anchor x="1456" y="1490" name="mark5class0"/>
   <outline>
     <component base="A" xOffset="496"/>
     <component base="uni1FDD" xOffset="-40" yOffset="-105"/>

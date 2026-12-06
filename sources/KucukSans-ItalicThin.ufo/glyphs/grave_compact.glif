@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="grave_compact" format="2">
   <advance width="575"/>
-  <anchor x="524" y="1557" name="anchor_5_0"/>
+  <anchor x="524" y="1557" name="mark5class0"/>
   <outline>
     <contour>
       <point x="465" y="1283" type="line"/>

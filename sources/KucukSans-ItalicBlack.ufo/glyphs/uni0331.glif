@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0331" format="2">
+  <unicode hex="0331"/>
+  <anchor x="375" y="-221" name="_mark2class0"/>
+  <outline>
+    <contour>
+      <point x="435" y="-180" type="line"/>
+      <point x="397" y="-412" type="line"/>
+      <point x="-197" y="-412" type="line"/>
+      <point x="-158" y="-180" type="line"/>
+    </contour>
+  </outline>
+</glyph>

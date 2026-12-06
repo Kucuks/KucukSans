@@ -2,8 +2,8 @@
 <glyph name="x.sups" format="2">
   <advance width="744"/>
   <unicode hex="02E3"/>
-  <anchor x="425" y="854" name="anchor_1_0"/>
-  <anchor x="523" y="1451" name="anchor_5_0"/>
+  <anchor x="425" y="854" name="mark1class0"/>
+  <anchor x="523" y="1451" name="mark5class0"/>
   <outline>
     <contour>
       <point x="72" y="854" type="line"/>

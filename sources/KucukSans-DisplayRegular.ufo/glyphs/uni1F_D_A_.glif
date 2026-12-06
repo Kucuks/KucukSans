@@ -2,9 +2,9 @@
 <glyph name="uni1FDA" format="2">
   <advance width="796"/>
   <unicode hex="1FDA"/>
-  <anchor x="558" y="0" name="anchor_1_0"/>
-  <anchor x="646" y="0" name="anchor_4_0"/>
-  <anchor x="558" y="1490" name="anchor_5_0"/>
+  <anchor x="558" y="0" name="mark1class0"/>
+  <anchor x="646" y="0" name="mark4class0"/>
+  <anchor x="558" y="1490" name="mark5class0"/>
   <outline>
     <component base="I" xOffset="316"/>
     <component base="uni1FEF" xOffset="-55"/>

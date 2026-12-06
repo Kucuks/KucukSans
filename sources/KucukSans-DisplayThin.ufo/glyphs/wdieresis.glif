@@ -2,8 +2,8 @@
 <glyph name="wdieresis" format="2">
   <advance width="1466"/>
   <unicode hex="1E85"/>
-  <anchor x="734" y="0" name="anchor_1_0"/>
-  <anchor x="734" y="1425" name="anchor_5_0"/>
+  <anchor x="734" y="0" name="mark1class0"/>
+  <anchor x="734" y="1425" name="mark5class0"/>
   <outline>
     <component base="w"/>
     <component base="uni0308" xOffset="202"/>

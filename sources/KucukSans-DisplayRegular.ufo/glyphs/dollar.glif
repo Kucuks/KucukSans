@@ -2,9 +2,9 @@
 <glyph name="dollar" format="2">
   <advance width="1253"/>
   <unicode hex="0024"/>
-  <anchor x="630" y="0" name="anchor_1_0"/>
-  <anchor x="630" y="0" name="anchor_2_0"/>
-  <anchor x="621" y="1490" name="anchor_5_0"/>
+  <anchor x="630" y="0" name="mark1class0"/>
+  <anchor x="630" y="0" name="mark2class0"/>
+  <anchor x="621" y="1490" name="mark5class0"/>
   <outline>
     <contour>
       <point x="546" y="-222" type="line"/>

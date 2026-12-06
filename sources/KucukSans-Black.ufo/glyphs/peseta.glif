@@ -2,8 +2,8 @@
 <glyph name="peseta" format="2">
   <advance width="2146"/>
   <unicode hex="20A7"/>
-  <anchor x="1781" y="0" name="anchor_1_0"/>
-  <anchor x="1823" y="0" name="anchor_2_0"/>
+  <anchor x="1781" y="0" name="mark1class0"/>
+  <anchor x="1823" y="0" name="mark2class0"/>
   <outline>
     <component base="P"/>
     <component base="t" xOffset="1328"/>

@@ -2,7 +2,7 @@
 <glyph name="uni0403" format="2">
   <advance width="1096"/>
   <unicode hex="0403"/>
-  <anchor x="831" y="1949" name="anchor_5_0"/>
+  <anchor x="831" y="1949" name="mark5class0"/>
   <outline>
     <component base="uni0413"/>
     <component base="acutecomb" xOffset="541" yOffset="434"/>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dyogh" format="2">
   <advance width="2092"/>
-  <anchor x="482" y="1304" name="anchor_5_0"/>
+  <anchor x="482" y="1304" name="mark5class0"/>
   <outline>
     <contour>
       <point x="1217" y="-64" type="line"/>

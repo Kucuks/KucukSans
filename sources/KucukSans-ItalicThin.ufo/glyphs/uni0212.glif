@@ -2,8 +2,8 @@
 <glyph name="uni0212" format="2">
   <advance width="1255"/>
   <unicode hex="0212"/>
-  <anchor x="551" y="0" name="anchor_1_0"/>
-  <anchor x="840" y="1887" name="anchor_5_0"/>
+  <anchor x="551" y="0" name="mark1class0"/>
+  <anchor x="840" y="1887" name="mark5class0"/>
   <outline>
     <component base="R"/>
     <component base="breveinvcomb" xOffset="321" yOffset="372"/>

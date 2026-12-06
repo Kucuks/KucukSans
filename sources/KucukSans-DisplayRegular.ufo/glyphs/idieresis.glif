@@ -2,9 +2,9 @@
 <glyph name="idieresis" format="2">
   <advance width="427"/>
   <unicode hex="00EF"/>
-  <anchor x="213" y="0" name="anchor_1_0"/>
-  <anchor x="297" y="0" name="anchor_4_0"/>
-  <anchor x="213" y="1490" name="anchor_5_0"/>
+  <anchor x="213" y="0" name="mark1class0"/>
+  <anchor x="297" y="0" name="mark4class0"/>
+  <anchor x="213" y="1490" name="mark5class0"/>
   <outline>
     <component base="dotlessi"/>
     <component base="uni0308" xOffset="-345"/>

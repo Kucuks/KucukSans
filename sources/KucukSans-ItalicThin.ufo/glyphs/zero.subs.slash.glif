@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zero.subs.slash" format="2">
   <advance width="838"/>
-  <anchor x="406" y="483" name="anchor_5_0"/>
+  <anchor x="406" y="483" name="mark5class0"/>
   <outline>
     <component base="zero.sups.slash" xOffset="-197" yOffset="-1200"/>
   </outline>

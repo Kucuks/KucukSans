@@ -2,8 +2,8 @@
 <glyph name="Ccircumflex" format="2">
   <advance width="1524"/>
   <unicode hex="0108"/>
-  <anchor x="686" y="6" name="anchor_2_0"/>
-  <anchor x="1013" y="1954" name="anchor_5_0"/>
+  <anchor x="686" y="6" name="mark2class0"/>
+  <anchor x="1013" y="1954" name="mark5class0"/>
   <outline>
     <component base="C"/>
     <component base="uni0302" xOffset="335" yOffset="372"/>

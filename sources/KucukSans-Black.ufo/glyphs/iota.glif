@@ -2,7 +2,7 @@
 <glyph name="iota" format="2">
   <advance width="692"/>
   <unicode hex="03B9"/>
-  <anchor x="305" y="1118" name="anchor_5_0"/>
+  <anchor x="305" y="1118" name="mark5class0"/>
   <outline>
     <contour>
       <point x="503" y="-6" type="qcurve"/>

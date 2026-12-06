@@ -2,9 +2,9 @@
 <glyph name="uni1EB5" format="2">
   <advance width="1154"/>
   <unicode hex="1EB5"/>
-  <anchor x="471" y="0" name="anchor_1_0"/>
-  <anchor x="937" y="0" name="anchor_4_0"/>
-  <anchor x="761" y="1746" name="anchor_5_0"/>
+  <anchor x="471" y="0" name="mark1class0"/>
+  <anchor x="937" y="0" name="mark4class0"/>
+  <anchor x="761" y="1746" name="mark5class0"/>
   <outline>
     <component base="a"/>
     <component base="brevetildecomb.cn" xOffset="163"/>

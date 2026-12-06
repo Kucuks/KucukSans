@@ -2,7 +2,7 @@
 <glyph name="dcaron" format="2">
   <advance width="1613"/>
   <unicode hex="010F"/>
-  <anchor x="482" y="1304" name="anchor_5_0"/>
+  <anchor x="482" y="1304" name="mark5class0"/>
   <outline>
     <component base="d"/>
     <component base="commaaccentright.cn" xOffset="1198"/>

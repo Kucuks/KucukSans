@@ -2,8 +2,8 @@
 <glyph name="ntilde" format="2">
   <advance width="1206"/>
   <unicode hex="00F1"/>
-  <anchor x="511" y="0" name="anchor_1_0"/>
-  <anchor x="761" y="1521" name="anchor_5_0"/>
+  <anchor x="511" y="0" name="mark1class0"/>
+  <anchor x="761" y="1521" name="mark5class0"/>
   <outline>
     <component base="n"/>
     <component base="tildecomb" xOffset="87"/>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="slongdotaccent" format="2">
   <advance width="707"/>
-  <anchor x="613" y="1965" name="anchor_5_0"/>
+  <anchor x="613" y="1965" name="mark5class0"/>
   <outline>
     <component base="_part.f_base" xOffset="-81"/>
     <component base="uni0307" xOffset="127" yOffset="434"/>

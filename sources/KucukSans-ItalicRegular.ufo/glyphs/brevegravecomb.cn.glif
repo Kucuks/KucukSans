@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="brevegravecomb.cn" format="2">
   <advance width="779"/>
-  <anchor x="608" y="1890" name="anchor_5_0"/>
+  <anchor x="608" y="1890" name="mark5class0"/>
   <outline>
     <contour>
       <point x="502" y="1247" type="qcurve"/>

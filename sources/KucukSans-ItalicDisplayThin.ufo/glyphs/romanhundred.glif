@@ -2,8 +2,8 @@
 <glyph name="romanhundred" format="2">
   <advance width="1345"/>
   <unicode hex="216D"/>
-  <anchor x="612" y="0" name="anchor_2_0"/>
-  <anchor x="855" y="1490" name="anchor_5_0"/>
+  <anchor x="612" y="0" name="mark2class0"/>
+  <anchor x="855" y="1490" name="mark5class0"/>
   <outline>
     <component base="C"/>
   </outline>

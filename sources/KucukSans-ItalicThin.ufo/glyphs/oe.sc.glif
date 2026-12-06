@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="oe.sc" format="2">
   <advance width="1416"/>
-  <anchor x="923" y="0" name="anchor_1_0"/>
-  <anchor x="923" y="0" name="anchor_2_0"/>
-  <anchor x="1230" y="0" name="anchor_4_0"/>
-  <anchor x="1106" y="1117" name="anchor_5_0"/>
+  <anchor x="923" y="0" name="mark1class0"/>
+  <anchor x="923" y="0" name="mark2class0"/>
+  <anchor x="1230" y="0" name="mark4class0"/>
+  <anchor x="1106" y="1117" name="mark5class0"/>
   <outline>
     <contour>
       <point x="618" y="0" type="line"/>

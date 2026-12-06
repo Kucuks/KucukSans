@@ -2,9 +2,9 @@
 <glyph name="Tcaron" format="2">
   <advance width="1202"/>
   <unicode hex="0164"/>
-  <anchor x="600" y="0" name="anchor_1_0"/>
-  <anchor x="600" y="0" name="anchor_2_0"/>
-  <anchor x="599" y="1949" name="anchor_5_0"/>
+  <anchor x="600" y="0" name="mark1class0"/>
+  <anchor x="600" y="0" name="mark2class0"/>
+  <anchor x="599" y="1949" name="mark5class0"/>
   <outline>
     <component base="T"/>
     <component base="uni030C" xOffset="246" yOffset="434"/>

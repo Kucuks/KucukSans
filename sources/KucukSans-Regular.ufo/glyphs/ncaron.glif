@@ -2,8 +2,8 @@
 <glyph name="ncaron" format="2">
   <advance width="1205"/>
   <unicode hex="0148"/>
-  <anchor x="603" y="0" name="anchor_1_0"/>
-  <anchor x="603" y="1558" name="anchor_5_0"/>
+  <anchor x="603" y="0" name="mark1class0"/>
+  <anchor x="603" y="1558" name="mark5class0"/>
   <outline>
     <component base="n"/>
     <component base="uni030C" xOffset="180"/>

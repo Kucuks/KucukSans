@@ -30,9 +30,6 @@ subsets: "menu"
 subsets: "vietnamese"
 source {
   repository_url: "https://github.com/Kucuks/KucukSans"
-  commit: "97d1ae04b4fe06198b6b39db9d178ec6856747ec"
-  config_yaml: "sources/config.yaml"
-  branch: "main"
   files {
     source_file: "fonts/variable/KucukSans[opsz,wght].ttf"
     dest_file: "KucukSans[opsz,wght].ttf"
@@ -44,6 +41,14 @@ source {
   files {
     source_file: "OFL.txt"
     dest_file: "OFL.txt"
+  }
+  files {
+    source_file: "documentation/ARTICLE.en_us.html"
+    dest_file: "article/ARTICLE.en_us.html"
+  }
+  files {
+    source_file: "documentation/kucuk-sans-specimen.png"
+    dest_file: "article/kucuk-sans-specimen.png"
   }
 }
 axes {

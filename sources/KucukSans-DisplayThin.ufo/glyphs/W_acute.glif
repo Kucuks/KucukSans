@@ -2,8 +2,8 @@
 <glyph name="Wacute" format="2">
   <advance width="1798"/>
   <unicode hex="1E82"/>
-  <anchor x="898" y="0" name="anchor_1_0"/>
-  <anchor x="898" y="1924" name="anchor_5_0"/>
+  <anchor x="898" y="0" name="mark1class0"/>
+  <anchor x="898" y="1924" name="mark5class0"/>
   <outline>
     <component base="W"/>
     <component base="acutecomb" xOffset="765" yOffset="434"/>

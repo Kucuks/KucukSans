@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="gravecomb" format="2">
   <unicode hex="0300"/>
-  <anchor x="365" y="1118" name="_anchor_5_0"/>
+  <anchor x="365" y="1118" name="_mark5class0"/>
   <outline>
     <contour>
       <point x="348" y="1283" type="line"/>

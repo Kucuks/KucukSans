@@ -2,9 +2,9 @@
 <glyph name="s" format="2">
   <advance width="970"/>
   <unicode hex="0073"/>
-  <anchor x="485" y="0" name="anchor_1_0"/>
-  <anchor x="492" y="0" name="anchor_2_0"/>
-  <anchor x="485" y="1056" name="anchor_5_0"/>
+  <anchor x="485" y="0" name="mark1class0"/>
+  <anchor x="492" y="0" name="mark2class0"/>
+  <anchor x="485" y="1056" name="mark5class0"/>
   <outline>
     <contour>
       <point x="494" y="-24" type="qcurve"/>

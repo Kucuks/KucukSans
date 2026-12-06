@@ -2,7 +2,7 @@
 <glyph name="AE" format="2">
   <advance width="2148"/>
   <unicode hex="00C6"/>
-  <anchor x="1493" y="1490" name="anchor_5_0"/>
+  <anchor x="1493" y="1490" name="mark5class0"/>
   <outline>
     <contour>
       <point x="-42" y="0" type="line"/>

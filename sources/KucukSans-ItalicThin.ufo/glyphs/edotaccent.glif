@@ -2,10 +2,10 @@
 <glyph name="edotaccent" format="2">
   <advance width="1126"/>
   <unicode hex="0117"/>
-  <anchor x="499" y="0" name="anchor_1_0"/>
-  <anchor x="503" y="0" name="anchor_2_0"/>
-  <anchor x="940" y="198" name="anchor_4_0"/>
-  <anchor x="752" y="1467" name="anchor_5_0"/>
+  <anchor x="499" y="0" name="mark1class0"/>
+  <anchor x="503" y="0" name="mark2class0"/>
+  <anchor x="940" y="198" name="mark4class0"/>
+  <anchor x="752" y="1467" name="mark5class0"/>
   <outline>
     <component base="e"/>
     <component base="uni0307" xOffset="414"/>

@@ -2,9 +2,9 @@
 <glyph name="t.sups" format="2">
   <advance width="584"/>
   <unicode hex="1D57"/>
-  <anchor x="381" y="854" name="anchor_1_0"/>
-  <anchor x="417" y="854" name="anchor_2_0"/>
-  <anchor x="454" y="1613" name="anchor_5_0"/>
+  <anchor x="381" y="854" name="mark1class0"/>
+  <anchor x="417" y="854" name="mark2class0"/>
+  <anchor x="454" y="1613" name="mark5class0"/>
   <outline>
     <contour>
       <point x="321" y="1613" type="line"/>

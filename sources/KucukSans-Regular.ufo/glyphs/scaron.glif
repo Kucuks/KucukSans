@@ -2,9 +2,9 @@
 <glyph name="scaron" format="2">
   <advance width="1078"/>
   <unicode hex="0161"/>
-  <anchor x="551" y="0" name="anchor_1_0"/>
-  <anchor x="548" y="0" name="anchor_2_0"/>
-  <anchor x="551" y="1558" name="anchor_5_0"/>
+  <anchor x="551" y="0" name="mark1class0"/>
+  <anchor x="548" y="0" name="mark2class0"/>
+  <anchor x="551" y="1558" name="mark5class0"/>
   <outline>
     <component base="s"/>
     <component base="uni030C" xOffset="128"/>

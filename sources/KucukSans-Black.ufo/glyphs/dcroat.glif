@@ -2,7 +2,7 @@
 <glyph name="dcroat" format="2">
   <advance width="1316"/>
   <unicode hex="0111"/>
-  <anchor x="482" y="1304" name="anchor_5_0"/>
+  <anchor x="482" y="1304" name="mark5class0"/>
   <outline>
     <component base="d"/>
     <component base="crossbar" xOffset="413" yOffset="559"/>

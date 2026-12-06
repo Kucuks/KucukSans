@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dieresistonos.ss07" format="2">
   <advance width="1583"/>
-  <anchor x="443" y="1586" name="anchor_5_0"/>
+  <anchor x="443" y="1586" name="mark5class0"/>
   <outline>
     <contour>
       <point x="274" y="1256" type="line"/>

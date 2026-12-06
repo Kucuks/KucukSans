@@ -2,9 +2,9 @@
 <glyph name="uni0216" format="2">
   <advance width="1515"/>
   <unicode hex="0216"/>
-  <anchor x="666" y="0" name="anchor_1_0"/>
-  <anchor x="1323" y="501" name="anchor_4_0"/>
-  <anchor x="985" y="1947" name="anchor_5_0"/>
+  <anchor x="666" y="0" name="mark1class0"/>
+  <anchor x="1323" y="501" name="mark4class0"/>
+  <anchor x="985" y="1947" name="mark5class0"/>
   <outline>
     <component base="U"/>
     <component base="breveinvcomb" xOffset="398" yOffset="372"/>

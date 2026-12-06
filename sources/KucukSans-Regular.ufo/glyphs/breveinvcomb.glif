@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="breveinvcomb" format="2">
   <advance width="840"/>
-  <anchor x="420" y="1575" name="anchor_5_0"/>
+  <anchor x="420" y="1575" name="mark5class0"/>
   <outline>
     <contour>
       <point x="420" y="1583" type="qcurve"/>

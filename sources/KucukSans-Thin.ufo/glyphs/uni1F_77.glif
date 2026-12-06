@@ -2,7 +2,7 @@
 <glyph name="uni1F77" format="2">
   <advance width="476"/>
   <unicode hex="1F77"/>
-  <anchor x="223" y="1118" name="anchor_5_0"/>
+  <anchor x="223" y="1118" name="mark5class0"/>
   <outline>
     <component base="iota"/>
     <component base="tonos.top" xOffset="86"/>

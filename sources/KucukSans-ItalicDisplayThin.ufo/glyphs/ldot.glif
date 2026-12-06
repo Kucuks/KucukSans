@@ -2,8 +2,8 @@
 <glyph name="ldot" format="2">
   <advance width="420"/>
   <unicode hex="0140"/>
-  <anchor x="74" y="0" name="anchor_1_0"/>
-  <anchor x="317" y="1490" name="anchor_5_0"/>
+  <anchor x="74" y="0" name="mark1class0"/>
+  <anchor x="317" y="1490" name="mark5class0"/>
   <outline>
     <component base="l.plain"/>
     <component base="period" xOffset="270" yOffset="703"/>

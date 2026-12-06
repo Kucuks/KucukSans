@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1E66.ss07" format="2">
   <advance width="1396"/>
-  <anchor x="615" y="0" name="anchor_1_0"/>
-  <anchor x="612" y="0" name="anchor_2_0"/>
-  <anchor x="855" y="1490" name="anchor_5_0"/>
+  <anchor x="615" y="0" name="mark1class0"/>
+  <anchor x="612" y="0" name="mark2class0"/>
+  <anchor x="855" y="1490" name="mark5class0"/>
   <outline>
     <component base="S"/>
     <component base="carondot.lc.ss07" xOffset="299" yOffset="434"/>

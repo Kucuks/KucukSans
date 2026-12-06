@@ -2,9 +2,9 @@
 <glyph name="ordmasculine" format="2">
   <advance width="949"/>
   <unicode hex="00BA"/>
-  <anchor x="491" y="656" name="anchor_1_0"/>
-  <anchor x="927" y="1073" name="anchor_4_0"/>
-  <anchor x="627" y="1495" name="anchor_5_0"/>
+  <anchor x="491" y="656" name="mark1class0"/>
+  <anchor x="927" y="1073" name="mark4class0"/>
+  <anchor x="627" y="1495" name="mark5class0"/>
   <outline>
     <contour>
       <point x="488" y="638" type="qcurve"/>

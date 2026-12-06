@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="hturn" format="2">
   <advance width="1206"/>
-  <anchor x="696" y="1118" name="anchor_1_0"/>
-  <anchor x="1046" y="1118" name="anchor_2_0"/>
-  <anchor x="691" y="1118" name="anchor_5_0"/>
+  <anchor x="696" y="1118" name="mark1class0"/>
+  <anchor x="1046" y="1118" name="mark2class0"/>
+  <anchor x="691" y="1118" name="mark5class0"/>
   <outline>
     <contour>
       <point x="850" y="448" type="qcurve"/>

@@ -2,9 +2,9 @@
 <glyph name="uni044B" format="2">
   <advance width="1273"/>
   <unicode hex="044B"/>
-  <anchor x="1046" y="0" name="anchor_1_0"/>
-  <anchor x="1069" y="0" name="anchor_4_0"/>
-  <anchor x="635" y="1118" name="anchor_5_0"/>
+  <anchor x="1046" y="0" name="mark1class0"/>
+  <anchor x="1069" y="0" name="mark4class0"/>
+  <anchor x="635" y="1118" name="mark5class0"/>
   <outline>
     <component base="uni044C"/>
     <component base="dotlessi" xOffset="826"/>

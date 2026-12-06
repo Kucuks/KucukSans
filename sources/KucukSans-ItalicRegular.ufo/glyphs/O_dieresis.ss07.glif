@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Odieresis.ss07" format="2">
   <advance width="1557"/>
-  <anchor x="688" y="0" name="anchor_1_0"/>
-  <anchor x="1475" y="911" name="anchor_4_0"/>
-  <anchor x="993" y="1862" name="anchor_5_0"/>
+  <anchor x="688" y="0" name="mark1class0"/>
+  <anchor x="1475" y="911" name="mark4class0"/>
+  <anchor x="993" y="1862" name="mark5class0"/>
   <outline>
     <component base="O"/>
     <component base="uni0308.ss07" xOffset="238" yOffset="372"/>

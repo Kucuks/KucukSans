@@ -2,9 +2,9 @@
 <glyph name="ygrave" format="2">
   <advance width="1110"/>
   <unicode hex="1EF3"/>
-  <anchor x="753" y="0" name="anchor_1_0"/>
-  <anchor x="583" y="0" name="anchor_4_0"/>
-  <anchor x="550" y="1557" name="anchor_5_0"/>
+  <anchor x="753" y="0" name="mark1class0"/>
+  <anchor x="583" y="0" name="mark4class0"/>
+  <anchor x="550" y="1557" name="mark5class0"/>
   <outline>
     <component base="y"/>
     <component base="gravecomb" xOffset="189"/>

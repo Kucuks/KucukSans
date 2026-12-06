@@ -2,7 +2,7 @@
 <glyph name="epsilon" format="2">
   <advance width="1172"/>
   <unicode hex="03B5"/>
-  <anchor x="694" y="1118" name="anchor_5_0"/>
+  <anchor x="694" y="1118" name="mark5class0"/>
   <outline>
     <contour>
       <point x="505" y="-20" type="qcurve"/>

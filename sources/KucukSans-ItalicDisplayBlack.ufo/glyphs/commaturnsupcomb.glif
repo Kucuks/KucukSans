@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="commaturnsupcomb" format="2">
   <advance width="13"/>
-  <anchor x="-494" y="1684" name="anchor_3_0"/>
+  <anchor x="-494" y="1684" name="mark3class0"/>
   <outline>
     <contour>
       <point x="-752" y="1012" type="line"/>

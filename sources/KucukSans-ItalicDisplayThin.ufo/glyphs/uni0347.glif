@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0347" format="2">
   <unicode hex="0347"/>
-  <anchor x="-737" y="0" name="_anchor_1_0"/>
+  <anchor x="-737" y="0" name="_mark1class0"/>
   <outline>
     <component base="equal.sups" xOffset="-1297" yOffset="-1724"/>
   </outline>

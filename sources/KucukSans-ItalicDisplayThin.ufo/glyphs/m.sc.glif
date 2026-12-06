@@ -2,8 +2,8 @@
 <glyph name="m.sc" format="2">
   <advance width="1401"/>
   <unicode hex="1D0D"/>
-  <anchor x="613" y="0" name="anchor_1_0"/>
-  <anchor x="785" y="1056" name="anchor_5_0"/>
+  <anchor x="613" y="0" name="mark1class0"/>
+  <anchor x="785" y="1056" name="mark5class0"/>
   <outline>
     <contour>
       <point x="51" y="0" type="line"/>

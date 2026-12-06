@@ -2,9 +2,9 @@
 <glyph name="omicrontonos" format="2">
   <advance width="1238"/>
   <unicode hex="03CC"/>
-  <anchor x="620" y="0" name="anchor_1_0"/>
-  <anchor x="1190" y="528" name="anchor_4_0"/>
-  <anchor x="620" y="1056" name="anchor_5_0"/>
+  <anchor x="620" y="0" name="mark1class0"/>
+  <anchor x="1190" y="528" name="mark4class0"/>
+  <anchor x="620" y="1056" name="mark5class0"/>
   <outline>
     <component base="o"/>
     <component base="tonos.top" xOffset="262"/>

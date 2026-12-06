@@ -2,8 +2,8 @@
 <glyph name="uni0123" format="2">
   <advance width="1320"/>
   <unicode hex="0123"/>
-  <anchor x="634" y="-416" name="anchor_1_0"/>
-  <anchor x="649" y="1118" name="anchor_5_0"/>
+  <anchor x="634" y="-416" name="mark1class0"/>
+  <anchor x="649" y="1118" name="mark5class0"/>
   <outline>
     <component base="g"/>
     <component base="commaaccentrotate.cn" xOffset="357"/>

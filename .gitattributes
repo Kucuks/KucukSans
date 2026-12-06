@@ -1,0 +1,8 @@
+*.sh text eol=lf
+sources/base/OFL.txt -text
+/OFL.txt text eol=lf
+/ofl/kucuksans/OFL.txt text eol=lf
+/ofl/kucuksans/METADATA.pb text eol=lf
+sources/*.ufo/** text eol=lf
+sources/*.designspace text eol=lf
+sources/config.yaml text eol=lf

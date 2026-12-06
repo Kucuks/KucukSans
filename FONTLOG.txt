@@ -1,5 +1,10 @@
 FONTLOG for Kucuk Sans
 
+2026-12-06 (Kucuk Sans Project Authors) Kucuk Sans Version 1.001
+- Added the variable combining macron below (U+0331) and its mark positioning.
+- Bundled checksum-verified build inputs, corrected UFO mark anchors and exported the full GSUB feature set.
+- Delivered full Unicode coverage in the default self-hosted stylesheet and refreshed the Google Fonts package.
+
 2026-12-06 (Samed Kucuk) Kucuk Sans Version 1.000
 - Initial public release of Kucuk Sans (1.000) — Upright and True Italic (-9.4°) variable font (`wght` 100–900, `opsz` 14–32).
 - Unified subtle superelliptical (squircle) tension across O, o, Q, D, B, P, R, U, C, c, G, b, d, p, q, n, m, h, u, and 0.

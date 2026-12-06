@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.A_frac" format="2">
   <advance width="935"/>
-  <anchor x="466" y="836" name="anchor_1_0"/>
-  <anchor x="873" y="836" name="anchor_4_0"/>
-  <anchor x="466" y="1490" name="anchor_5_0"/>
+  <anchor x="466" y="836" name="mark1class0"/>
+  <anchor x="873" y="836" name="mark4class0"/>
+  <anchor x="466" y="1490" name="mark5class0"/>
   <outline>
     <contour>
       <point x="64" y="836" type="line"/>

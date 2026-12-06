@@ -2,10 +2,10 @@
 <glyph name="e.subs" format="2">
   <advance width="747"/>
   <unicode hex="2091"/>
-  <anchor x="374" y="-326" name="anchor_1_0"/>
-  <anchor x="378" y="-326" name="anchor_2_0"/>
-  <anchor x="671" y="-144" name="anchor_4_0"/>
-  <anchor x="374" y="250" name="anchor_5_0"/>
+  <anchor x="374" y="-326" name="mark1class0"/>
+  <anchor x="378" y="-326" name="mark2class0"/>
+  <anchor x="671" y="-144" name="mark4class0"/>
+  <anchor x="374" y="250" name="mark5class0"/>
   <outline>
     <component base="e.sups" yOffset="-1200"/>
   </outline>

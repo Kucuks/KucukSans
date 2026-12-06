@@ -2,9 +2,9 @@
 <glyph name="Oslashacute" format="2">
   <advance width="1521"/>
   <unicode hex="01FE"/>
-  <anchor x="762" y="0" name="anchor_1_0"/>
-  <anchor x="1370" y="744" name="anchor_4_0"/>
-  <anchor x="766" y="1929" name="anchor_5_0"/>
+  <anchor x="762" y="0" name="mark1class0"/>
+  <anchor x="1370" y="744" name="mark4class0"/>
+  <anchor x="766" y="1929" name="mark5class0"/>
   <outline>
     <component base="O"/>
     <component base="_part.Oslash" xOffset="188"/>

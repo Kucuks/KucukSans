@@ -2,9 +2,9 @@
 <glyph name="cent" format="2">
   <advance width="1188"/>
   <unicode hex="00A2"/>
-  <anchor x="557" y="217" name="anchor_1_0"/>
-  <anchor x="557" y="217" name="anchor_2_0"/>
-  <anchor x="729" y="1273" name="anchor_5_0"/>
+  <anchor x="557" y="217" name="mark1class0"/>
+  <anchor x="557" y="217" name="mark2class0"/>
+  <anchor x="729" y="1273" name="mark5class0"/>
   <outline>
     <contour>
       <point x="478" y="0" type="line"/>

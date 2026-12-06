@@ -2,9 +2,9 @@
 <glyph name="uni1EED" format="2">
   <advance width="1413"/>
   <unicode hex="1EED"/>
-  <anchor x="588" y="0" name="anchor_1_0"/>
-  <anchor x="1129" y="0" name="anchor_4_0"/>
-  <anchor x="756" y="1118" name="anchor_5_0"/>
+  <anchor x="588" y="0" name="mark1class0"/>
+  <anchor x="1129" y="0" name="mark4class0"/>
+  <anchor x="756" y="1118" name="mark5class0"/>
   <outline>
     <component base="uhorn"/>
     <component base="hookabovecomb" xOffset="349"/>

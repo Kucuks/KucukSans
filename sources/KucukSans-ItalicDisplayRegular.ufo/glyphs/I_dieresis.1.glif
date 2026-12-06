@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Idieresis.1" format="2">
   <advance width="696"/>
-  <anchor x="261" y="0" name="anchor_1_0"/>
-  <anchor x="523" y="0" name="anchor_4_0"/>
-  <anchor x="576" y="1924" name="anchor_5_0"/>
+  <anchor x="261" y="0" name="mark1class0"/>
+  <anchor x="523" y="0" name="mark4class0"/>
+  <anchor x="576" y="1924" name="mark5class0"/>
   <outline>
     <component base="I.1"/>
     <component base="uni0308" xOffset="-139" yOffset="434"/>

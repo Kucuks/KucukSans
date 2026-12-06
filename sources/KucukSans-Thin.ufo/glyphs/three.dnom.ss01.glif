@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="three.dnom.ss01" format="2">
   <advance width="718"/>
-  <anchor x="361" y="767" name="anchor_5_0"/>
+  <anchor x="361" y="767" name="mark5class0"/>
   <outline>
     <contour>
       <point x="363" y="-10" type="qcurve"/>

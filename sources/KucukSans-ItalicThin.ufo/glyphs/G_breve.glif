@@ -2,8 +2,8 @@
 <glyph name="Gbreve" format="2">
   <advance width="1504"/>
   <unicode hex="011E"/>
-  <anchor x="660" y="0" name="anchor_1_0"/>
-  <anchor x="972" y="1904" name="anchor_5_0"/>
+  <anchor x="660" y="0" name="mark1class0"/>
+  <anchor x="972" y="1904" name="mark5class0"/>
   <outline>
     <component base="G"/>
     <component base="uni0306" xOffset="461" yOffset="372"/>

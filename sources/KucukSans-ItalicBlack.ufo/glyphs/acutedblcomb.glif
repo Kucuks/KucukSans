@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="acutedblcomb" format="2">
-  <anchor x="-628" y="1676" name="anchor_5_0"/>
+  <anchor x="-628" y="1676" name="mark5class0"/>
   <outline>
     <component base="acutecomb" xOffset="-1096"/>
     <component base="acutecomb" xOffset="-1519"/>

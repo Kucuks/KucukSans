@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1E61.ss07" format="2">
   <advance width="970"/>
-  <anchor x="485" y="0" name="anchor_1_0"/>
-  <anchor x="492" y="0" name="anchor_2_0"/>
-  <anchor x="485" y="1490" name="anchor_5_0"/>
+  <anchor x="485" y="0" name="mark1class0"/>
+  <anchor x="492" y="0" name="mark2class0"/>
+  <anchor x="485" y="1490" name="mark5class0"/>
   <outline>
     <component base="s"/>
     <component base="uni0307.ss07" xOffset="271"/>

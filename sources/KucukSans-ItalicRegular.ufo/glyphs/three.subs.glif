@@ -2,7 +2,7 @@
 <glyph name="three.subs" format="2">
   <advance width="911"/>
   <unicode hex="2083"/>
-  <anchor x="452" y="510" name="anchor_5_0"/>
+  <anchor x="452" y="510" name="mark5class0"/>
   <outline>
     <component base="three.sups" xOffset="-197" yOffset="-1200"/>
   </outline>

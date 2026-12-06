@@ -2,8 +2,8 @@
 <glyph name="Cacute" format="2">
   <advance width="1472"/>
   <unicode hex="0106"/>
-  <anchor x="762" y="0" name="anchor_2_0"/>
-  <anchor x="766" y="1929" name="anchor_5_0"/>
+  <anchor x="762" y="0" name="mark2class0"/>
+  <anchor x="766" y="1929" name="mark5class0"/>
   <outline>
     <component base="C"/>
     <component base="acutecomb" xOffset="548" yOffset="372"/>

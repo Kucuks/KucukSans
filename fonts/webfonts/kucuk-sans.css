@@ -1,82 +1,17 @@
-/* Kucuk Sans 1.000 — Variable Font (Upright & True Italic, wght 100-900, opsz 14-32) */
-/* Subsetted WOFF2 delivery: browsers download only the unicode ranges actually used. */
+/* Kucuk Sans 1.001 — full character coverage and OpenType shaping */
 
-/* normal · latin-tr */
 @font-face {
   font-family: 'Kucuk Sans';
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url('./subsets/kucuk-sans-upright-latin-tr.woff2') format('woff2');
-  unicode-range: U+0000-00FF,U+011E-011F,U+0130-0131,U+015E-015F,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+20AC,U+20BA,U+2122;
+  src: url('./KucukSans-Variable.woff2') format('woff2');
 }
 
-/* normal · latin-ext */
-@font-face {
-  font-family: 'Kucuk Sans';
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url('./subsets/kucuk-sans-upright-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-011D,U+0120-012F,U+0132-015D,U+0160-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20B9,U+20BB-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
-}
-
-/* normal · greek */
-@font-face {
-  font-family: 'Kucuk Sans';
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url('./subsets/kucuk-sans-upright-greek.woff2') format('woff2');
-  unicode-range: U+0370-03FF,U+1F00-1FFF;
-}
-
-/* normal · cyrillic */
-@font-face {
-  font-family: 'Kucuk Sans';
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url('./subsets/kucuk-sans-upright-cyrillic.woff2') format('woff2');
-  unicode-range: U+0400-052F,U+1C80-1C8A,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
-}
-
-/* italic · latin-tr */
 @font-face {
   font-family: 'Kucuk Sans';
   font-style: italic;
   font-weight: 100 900;
   font-display: swap;
-  src: url('./subsets/kucuk-sans-italic-latin-tr.woff2') format('woff2');
-  unicode-range: U+0000-00FF,U+011E-011F,U+0130-0131,U+015E-015F,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+20AC,U+20BA,U+2122;
-}
-
-/* italic · latin-ext */
-@font-face {
-  font-family: 'Kucuk Sans';
-  font-style: italic;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url('./subsets/kucuk-sans-italic-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-011D,U+0120-012F,U+0132-015D,U+0160-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20B9,U+20BB-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
-}
-
-/* italic · greek */
-@font-face {
-  font-family: 'Kucuk Sans';
-  font-style: italic;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url('./subsets/kucuk-sans-italic-greek.woff2') format('woff2');
-  unicode-range: U+0370-03FF,U+1F00-1FFF;
-}
-
-/* italic · cyrillic */
-@font-face {
-  font-family: 'Kucuk Sans';
-  font-style: italic;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url('./subsets/kucuk-sans-italic-cyrillic.woff2') format('woff2');
-  unicode-range: U+0400-052F,U+1C80-1C8A,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+  src: url('./KucukSans-Italic-Variable.woff2') format('woff2');
 }

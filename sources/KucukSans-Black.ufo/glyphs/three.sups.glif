@@ -2,7 +2,7 @@
 <glyph name="three.sups" format="2">
   <advance width="1010"/>
   <unicode hex="00B3"/>
-  <anchor x="503" y="1728" name="anchor_5_0"/>
+  <anchor x="503" y="1728" name="mark5class0"/>
   <outline>
     <contour>
       <point x="496" y="876" type="qcurve"/>

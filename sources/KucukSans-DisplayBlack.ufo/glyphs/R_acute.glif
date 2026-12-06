@@ -2,8 +2,8 @@
 <glyph name="Racute" format="2">
   <advance width="1356"/>
   <unicode hex="0154"/>
-  <anchor x="685" y="0" name="anchor_1_0"/>
-  <anchor x="677" y="1941" name="anchor_5_0"/>
+  <anchor x="685" y="0" name="mark1class0"/>
+  <anchor x="677" y="1941" name="mark5class0"/>
   <outline>
     <component base="R"/>
     <component base="acutecomb" xOffset="456" yOffset="434"/>

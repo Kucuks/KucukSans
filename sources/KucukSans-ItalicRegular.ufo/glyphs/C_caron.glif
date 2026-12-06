@@ -2,8 +2,8 @@
 <glyph name="Ccaron" format="2">
   <advance width="1487"/>
   <unicode hex="010C"/>
-  <anchor x="684" y="-11" name="anchor_2_0"/>
-  <anchor x="1003" y="1930" name="anchor_5_0"/>
+  <anchor x="684" y="-11" name="mark2class0"/>
+  <anchor x="1003" y="1930" name="mark5class0"/>
   <outline>
     <component base="C"/>
     <component base="uni030C" xOffset="416" yOffset="372"/>

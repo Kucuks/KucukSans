@@ -2,8 +2,8 @@
 <glyph name="Nacute" format="2">
   <advance width="1445"/>
   <unicode hex="0143"/>
-  <anchor x="636" y="0" name="anchor_1_0"/>
-  <anchor x="955" y="1949" name="anchor_5_0"/>
+  <anchor x="636" y="0" name="mark1class0"/>
+  <anchor x="955" y="1949" name="mark5class0"/>
   <outline>
     <component base="N"/>
     <component base="acutecomb" xOffset="719" yOffset="434"/>

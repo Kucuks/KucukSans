@@ -2,8 +2,8 @@
 <glyph name="uni1FAE" format="2">
   <advance width="1934"/>
   <unicode hex="1FAE"/>
-  <anchor x="1074" y="0" name="anchor_1_0"/>
-  <anchor x="1318" y="1490" name="anchor_5_0"/>
+  <anchor x="1074" y="0" name="mark1class0"/>
+  <anchor x="1318" y="1490" name="mark5class0"/>
   <outline>
     <component base="uni03A9" xOffset="400"/>
     <component base="uni1FBE" xOffset="955"/>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0495" format="2">
   <advance width="1096"/>
-  <anchor x="585" y="1118" name="anchor_5_0"/>
+  <anchor x="585" y="1118" name="mark5class0"/>
   <outline>
     <contour>
       <point x="377" y="-313" type="line"/>

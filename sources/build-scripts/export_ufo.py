@@ -15,14 +15,14 @@ from fontTools.designspaceLib import (
     InstanceDescriptor,
     SourceDescriptor,
 )
+from fontTools.feaLib.ast import FeatureBlock
+from fontFeatures.ttLib import unparse
 from fontTools.misc.roundTools import otRound
 from fontTools.ttLib import TTFont
 from fontTools.ufoLib import UFOWriter
 from fontTools.varLib.instancer import instantiateVariableFont
 
-FAMILY = "Kucuk Sans"
-POSTSCRIPT_FAMILY = "KucukSans"
-REPO_URL = "https://github.com/Kucuks/KucukSans"
+from build_font import FAMILY, POSTSCRIPT_FAMILY, REPO_URL, VERSION
 
 # User-space -> design-space avar mapping from Kucuk Sans `avar` table
 WGHT_MAP: list[tuple[float, float]] = [
@@ -208,7 +208,7 @@ def _extract_anchors(inst: TTFont) -> dict[str, list[dict[str, Any]]]:
             for gname, mrec in zip(real.MarkCoverage.glyphs, real.MarkArray.MarkRecord):
                 if mrec.MarkAnchor is None:
                     continue
-                aname = f"_anchor_{class_idx}_{mrec.Class}"
+                aname = f"_mark{class_idx}class{mrec.Class}"
                 if aname not in seen[gname]:
                     seen[gname].add(aname)
                     anchors[gname].append({
@@ -220,7 +220,7 @@ def _extract_anchors(inst: TTFont) -> dict[str, list[dict[str, Any]]]:
                 for cid, anch in enumerate(brec.BaseAnchor):
                     if anch is None:
                         continue
-                    aname = f"anchor_{class_idx}_{cid}"
+                    aname = f"mark{class_idx}class{cid}"
                     if aname not in seen[gname]:
                         seen[gname].add(aname)
                         anchors[gname].append({
@@ -232,63 +232,44 @@ def _extract_anchors(inst: TTFont) -> dict[str, list[dict[str, Any]]]:
 
 
 def _build_features_fea(inst: TTFont) -> str:
-    """Generate clean OpenType feature source (`features.fea`) capturing LangSys, GDEF, and key GSUB rules."""
-    lines: list[str] = [
-        "# Kucuk Sans 1.000 — OpenType Layout Features",
-        "languagesystem DFLT dflt;",
-        "languagesystem latn dflt;",
-        "languagesystem latn TRK;",
-        "languagesystem latn AZE;",
-        "languagesystem latn CRT;",
-        "languagesystem grek dflt;",
-        "languagesystem cyrl dflt;",
-        "",
+    """Export GSUB and GDEF, preserving script- and language-specific lookups."""
+    layout = TTFont()
+    layout.setGlyphOrder(inst.getGlyphOrder())
+    for tag in ("GSUB", "GDEF", "name"):
+        if tag in inst:
+            layout[tag] = inst[tag]
+    features = unparse(layout, do_gdef=True).asFeaAST()
+
+    # feaLib rejects script and language statements inside aalt. Its source
+    # can instead list the original single and alternate substitutions.
+    features.statements = [
+        node for node in features.statements
+        if not isinstance(node, FeatureBlock) or node.name != "aalt"
     ]
-
-    # Emit GDEF GlyphClassDef
-    if "GDEF" in inst and inst["GDEF"].table.GlyphClassDef:
-        cdefs = inst["GDEF"].table.GlyphClassDef.classDefs
-        cls_groups: dict[int, list[str]] = {1: [], 2: [], 3: [], 4: []}
-        for g in inst.getGlyphOrder():
-            cid = cdefs.get(g)
-            if cid in cls_groups:
-                cls_groups[cid].append(g)
-        lines.append("table GDEF {")
-        lines.append("  GlyphClassDef")
-        for cid in (1, 2, 3, 4):
-            sep = ";" if cid == 4 else ","
-            members = " ".join(cls_groups[cid])
-            lines.append(f"    [{members}]{sep}")
-        lines.append("} GDEF;")
-        lines.append("")
-
-    # Emit single-substitution GSUB features cleanly (zero, tnum, pnum, case, ss01-ss08, cv01-cv14, sups, subs, numr, dnom)
-    if "GSUB" in inst and inst["GSUB"].table.FeatureList:
-        gsub = inst["GSUB"].table
-        emitted_tags: set[str] = set()
-        for fr in gsub.FeatureList.FeatureRecord:
-            tag = fr.FeatureTag
-            if tag in emitted_tags or tag in {"aalt", "calt", "ccmp", "locl", "frac", "ordn", "salt", "dlig"}:
-                continue
-            rules: list[str] = []
-            seen_lhs: set[str] = set()
-            for li in fr.Feature.LookupListIndex:
-                lk = gsub.LookupList.Lookup[li]
-                if lk.LookupType != 1:
-                    continue
-                for st in lk.SubTable:
-                    for src, dst in sorted(st.mapping.items()):
-                        if src not in seen_lhs:
-                            seen_lhs.add(src)
-                            rules.append(f"  sub {src} by {dst};")
-            if rules:
-                emitted_tags.add(tag)
-                lines.append(f"feature {tag} {{")
-                lines.extend(rules)
-                lines.append(f"}} {tag};")
-                lines.append("")
-
-    return "\n".join(lines)
+    gsub = layout["GSUB"].table
+    lookup_ids = sorted({
+        index
+        for record in gsub.FeatureList.FeatureRecord
+        if record.FeatureTag == "aalt"
+        for index in record.Feature.LookupListIndex
+    })
+    alternate_rules = []
+    for index in lookup_ids:
+        lookup = gsub.LookupList.Lookup[index]
+        for sub in lookup.SubTable:
+            if lookup.LookupType == 1:
+                alternate_rules.extend(f"  sub {source} by {target};" for source, target in sub.mapping.items())
+            elif lookup.LookupType == 3:
+                alternate_rules.extend(
+                    f"  sub {source} from [{' '.join(targets)}];"
+                    for source, targets in sub.alternates.items()
+                )
+            else:
+                raise ValueError(f"Unexpected aalt lookup type: {lookup.LookupType}")
+    source = features.asFea()
+    if alternate_rules:
+        source += "\nfeature aalt {\n" + "\n".join(alternate_rules) + "\n} aalt;\n"
+    return "\n".join(line.rstrip() for line in source.splitlines()).rstrip() + "\n"
 
 
 class _GlyphInfoAdapter:
@@ -333,7 +314,7 @@ def _write_ufo_master(
         "styleMapFamilyName": FAMILY,
         "styleMapStyleName": "italic" if italic else "regular",
         "versionMajor": 1,
-        "versionMinor": 0,
+        "versionMinor": int(VERSION.split(".")[1]),
         "copyright": names.getDebugName(0) or f"Copyright 2026 The {FAMILY} Project Authors ({REPO_URL})",
         "unitsPerEm": int(head.unitsPerEm),
         "descender": int(os2.sTypoDescender),
@@ -350,7 +331,7 @@ def _write_ufo_master(
         "openTypeNameManufacturerURL": REPO_URL,
         "openTypeNameLicense": names.getDebugName(13) or "SIL Open Font License 1.1",
         "openTypeNameLicenseURL": "https://openfontlicense.org",
-        "openTypeNameVersion": "Version 1.000",
+        "openTypeNameVersion": f"Version {VERSION}",
         "openTypeNameDescription": names.getDebugName(10) or f"{FAMILY} variable sans-serif.",
         "openTypeOS2WidthClass": int(os2.usWidthClass),
         "openTypeOS2WeightClass": int(weight_class),
@@ -534,7 +515,7 @@ def export_style(ttf_path: Path, out_sources: Path, italic: bool) -> Path:
 
 def write_gftools_config(out_sources: Path) -> Path:
     """Write official gftools builder `config.yaml` referencing only local UFO/Designspace sources."""
-    config_yaml = f"""# Google Fonts gftools-builder configuration for {FAMILY} 1.000
+    config_yaml = f"""# Google Fonts gftools-builder configuration for {FAMILY} {VERSION}
 sources:
   - {POSTSCRIPT_FAMILY}.designspace
   - {POSTSCRIPT_FAMILY}-Italic.designspace
@@ -630,7 +611,7 @@ stat:
           value: 1
 """
     cfg_path = out_sources / "config.yaml"
-    cfg_path.write_text(config_yaml, encoding="utf-8")
+    cfg_path.write_text(config_yaml, encoding="utf-8", newline="\n")
     print(f"  Wrote {cfg_path.name}")
     return cfg_path
 

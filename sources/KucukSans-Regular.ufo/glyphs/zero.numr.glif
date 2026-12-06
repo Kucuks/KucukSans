@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zero.numr" format="2">
   <advance width="785"/>
-  <anchor x="392" y="1490" name="anchor_5_0"/>
+  <anchor x="392" y="1490" name="mark5class0"/>
   <outline>
     <component base="zero.dnom" yOffset="678"/>
   </outline>

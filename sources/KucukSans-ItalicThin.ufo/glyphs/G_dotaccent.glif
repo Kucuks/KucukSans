@@ -2,8 +2,8 @@
 <glyph name="Gdotaccent" format="2">
   <advance width="1504"/>
   <unicode hex="0120"/>
-  <anchor x="660" y="0" name="anchor_1_0"/>
-  <anchor x="961" y="1839" name="anchor_5_0"/>
+  <anchor x="660" y="0" name="mark1class0"/>
+  <anchor x="961" y="1839" name="mark5class0"/>
   <outline>
     <component base="G"/>
     <component base="uni0307" xOffset="624" yOffset="372"/>

@@ -2,7 +2,7 @@
 <glyph name="threequarters" format="2">
   <advance width="1534"/>
   <unicode hex="00BE"/>
-  <anchor x="530" y="1490" name="anchor_5_0"/>
+  <anchor x="530" y="1490" name="mark5class0"/>
   <outline>
     <component base="three.dnom" xOffset="119" yOffset="723"/>
     <component base="fraction" xOffset="689"/>

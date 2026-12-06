@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="tildecomb" format="2">
   <unicode hex="0303"/>
-  <anchor x="566" y="1056" name="_anchor_5_0"/>
+  <anchor x="566" y="1056" name="_mark5class0"/>
   <outline>
     <contour>
       <point x="729" y="1259" type="qcurve"/>

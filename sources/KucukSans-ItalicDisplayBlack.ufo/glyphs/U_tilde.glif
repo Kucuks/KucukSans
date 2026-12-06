@@ -2,9 +2,9 @@
 <glyph name="Utilde" format="2">
   <advance width="1437"/>
   <unicode hex="0168"/>
-  <anchor x="632" y="0" name="anchor_1_0"/>
-  <anchor x="1351" y="517" name="anchor_4_0"/>
-  <anchor x="949" y="1932" name="anchor_5_0"/>
+  <anchor x="632" y="0" name="mark1class0"/>
+  <anchor x="1351" y="517" name="mark4class0"/>
+  <anchor x="949" y="1932" name="mark5class0"/>
   <outline>
     <component base="U"/>
     <component base="tildecomb" xOffset="277" yOffset="434"/>

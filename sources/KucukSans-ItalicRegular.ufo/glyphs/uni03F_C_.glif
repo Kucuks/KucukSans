@@ -2,7 +2,7 @@
 <glyph name="uni03FC" format="2">
   <advance width="1249"/>
   <unicode hex="03FC"/>
-  <anchor x="742" y="1118" name="anchor_5_0"/>
+  <anchor x="742" y="1118" name="mark5class0"/>
   <outline>
     <component base="rho"/>
     <component base="crossbar" xOffset="-321" yOffset="-931"/>

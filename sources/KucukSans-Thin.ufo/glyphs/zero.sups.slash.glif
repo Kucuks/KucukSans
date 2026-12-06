@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zero.sups.slash" format="2">
   <advance width="838"/>
-  <anchor x="418" y="1683" name="anchor_5_0"/>
+  <anchor x="418" y="1683" name="mark5class0"/>
   <outline>
     <contour>
       <point x="420" y="906" type="qcurve"/>

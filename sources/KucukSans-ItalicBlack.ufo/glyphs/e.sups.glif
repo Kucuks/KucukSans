@@ -2,10 +2,10 @@
 <glyph name="e.sups" format="2">
   <advance width="911"/>
   <unicode hex="1D49"/>
-  <anchor x="524" y="886" name="anchor_1_0"/>
-  <anchor x="523" y="886" name="anchor_2_0"/>
-  <anchor x="910" y="1085" name="anchor_4_0"/>
-  <anchor x="632" y="1540" name="anchor_5_0"/>
+  <anchor x="524" y="886" name="mark1class0"/>
+  <anchor x="523" y="886" name="mark2class0"/>
+  <anchor x="910" y="1085" name="mark4class0"/>
+  <anchor x="632" y="1540" name="mark5class0"/>
   <outline>
     <contour>
       <point x="537" y="872" type="qcurve"/>

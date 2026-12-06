@@ -2,8 +2,8 @@
 <glyph name="Zacute" format="2">
   <advance width="1285"/>
   <unicode hex="0179"/>
-  <anchor x="545" y="0" name="anchor_1_0"/>
-  <anchor x="869" y="1930" name="anchor_5_0"/>
+  <anchor x="545" y="0" name="mark1class0"/>
+  <anchor x="869" y="1930" name="mark5class0"/>
   <outline>
     <component base="Z"/>
     <component base="acutecomb" xOffset="574" yOffset="372"/>

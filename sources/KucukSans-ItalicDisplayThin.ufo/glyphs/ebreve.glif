@@ -2,10 +2,10 @@
 <glyph name="ebreve" format="2">
   <advance width="1001"/>
   <unicode hex="0115"/>
-  <anchor x="438" y="0" name="anchor_1_0"/>
-  <anchor x="436" y="0" name="anchor_2_0"/>
-  <anchor x="895" y="304" name="anchor_4_0"/>
-  <anchor x="688" y="1492" name="anchor_5_0"/>
+  <anchor x="438" y="0" name="mark1class0"/>
+  <anchor x="436" y="0" name="mark2class0"/>
+  <anchor x="895" y="304" name="mark4class0"/>
+  <anchor x="688" y="1492" name="mark5class0"/>
   <outline>
     <component base="e"/>
     <component base="uni0306" xOffset="178"/>

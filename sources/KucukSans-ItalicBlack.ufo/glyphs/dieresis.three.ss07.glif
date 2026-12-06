@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dieresis.three.ss07" format="2">
   <advance width="1790"/>
-  <anchor x="1093" y="1586" name="anchor_5_0"/>
+  <anchor x="1093" y="1586" name="mark5class0"/>
   <outline>
     <contour>
       <point x="399" y="1256" type="line"/>

@@ -2,8 +2,8 @@
 <glyph name="f.sups" format="2">
   <advance width="583"/>
   <unicode hex="1DA0"/>
-  <anchor x="316" y="898" name="anchor_1_0"/>
-  <anchor x="558" y="1746" name="anchor_5_0"/>
+  <anchor x="316" y="898" name="mark1class0"/>
+  <anchor x="558" y="1746" name="mark5class0"/>
   <outline>
     <contour>
       <point x="114" y="644" type="qcurve"/>

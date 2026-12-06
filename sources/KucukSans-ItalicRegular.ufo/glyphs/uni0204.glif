@@ -2,10 +2,10 @@
 <glyph name="uni0204" format="2">
   <advance width="1227"/>
   <unicode hex="0204"/>
-  <anchor x="544" y="0" name="anchor_1_0"/>
-  <anchor x="544" y="0" name="anchor_2_0"/>
-  <anchor x="997" y="0" name="anchor_4_0"/>
-  <anchor x="862" y="1930" name="anchor_5_0"/>
+  <anchor x="544" y="0" name="mark1class0"/>
+  <anchor x="544" y="0" name="mark2class0"/>
+  <anchor x="997" y="0" name="mark4class0"/>
+  <anchor x="862" y="1930" name="mark5class0"/>
   <outline>
     <component base="E"/>
     <component base="uni030F" xOffset="93" yOffset="372"/>

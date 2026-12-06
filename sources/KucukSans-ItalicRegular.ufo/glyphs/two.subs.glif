@@ -2,7 +2,7 @@
 <glyph name="two.subs" format="2">
   <advance width="905"/>
   <unicode hex="2082"/>
-  <anchor x="445" y="510" name="anchor_5_0"/>
+  <anchor x="445" y="510" name="mark5class0"/>
   <outline>
     <component base="two.sups" xOffset="-197" yOffset="-1200"/>
   </outline>

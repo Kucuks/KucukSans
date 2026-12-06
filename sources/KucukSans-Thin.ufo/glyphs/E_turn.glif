@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Eturn" format="2">
   <advance width="1191"/>
-  <anchor x="598" y="0" name="anchor_1_0"/>
-  <anchor x="600" y="0" name="anchor_2_0"/>
-  <anchor x="151" y="1490" name="anchor_4_0"/>
-  <anchor x="631" y="1490" name="anchor_5_0"/>
+  <anchor x="598" y="0" name="mark1class0"/>
+  <anchor x="600" y="0" name="mark2class0"/>
+  <anchor x="151" y="1490" name="mark4class0"/>
+  <anchor x="631" y="1490" name="mark5class0"/>
   <outline>
     <contour>
       <point x="957" y="1490" type="line"/>

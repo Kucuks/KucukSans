@@ -2,9 +2,9 @@
 <glyph name="Yacute" format="2">
   <advance width="1306"/>
   <unicode hex="00DD"/>
-  <anchor x="561" y="0" name="anchor_1_0"/>
-  <anchor x="584" y="0" name="anchor_4_0"/>
-  <anchor x="881" y="1929" name="anchor_5_0"/>
+  <anchor x="561" y="0" name="mark1class0"/>
+  <anchor x="584" y="0" name="mark4class0"/>
+  <anchor x="881" y="1929" name="mark5class0"/>
   <outline>
     <component base="Y"/>
     <component base="acutecomb" xOffset="637" yOffset="372"/>

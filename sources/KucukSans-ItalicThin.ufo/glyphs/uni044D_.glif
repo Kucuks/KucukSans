@@ -2,7 +2,7 @@
 <glyph name="uni044D" format="2">
   <advance width="1093"/>
   <unicode hex="044D"/>
-  <anchor x="614" y="1118" name="anchor_5_0"/>
+  <anchor x="614" y="1118" name="mark5class0"/>
   <outline>
     <contour>
       <point x="406" y="-16" type="qcurve"/>

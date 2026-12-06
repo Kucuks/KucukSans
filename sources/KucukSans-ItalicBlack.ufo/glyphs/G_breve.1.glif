@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Gbreve.1" format="2">
   <advance width="1585"/>
-  <anchor x="686" y="0" name="anchor_1_0"/>
-  <anchor x="1020" y="1954" name="anchor_5_0"/>
+  <anchor x="686" y="0" name="mark1class0"/>
+  <anchor x="1020" y="1954" name="mark5class0"/>
   <outline>
     <component base="G.1"/>
     <component base="uni0306" xOffset="374" yOffset="372"/>

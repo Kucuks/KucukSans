@@ -2,9 +2,9 @@
 <glyph name="icircumflex" format="2">
   <advance width="447"/>
   <unicode hex="00EE"/>
-  <anchor x="222" y="0" name="anchor_1_0"/>
-  <anchor x="245" y="0" name="anchor_4_0"/>
-  <anchor x="222" y="1563" name="anchor_5_0"/>
+  <anchor x="222" y="0" name="mark1class0"/>
+  <anchor x="245" y="0" name="mark4class0"/>
+  <anchor x="222" y="1563" name="mark5class0"/>
   <outline>
     <component base="dotlessi"/>
     <component base="uni0302" xOffset="-210"/>

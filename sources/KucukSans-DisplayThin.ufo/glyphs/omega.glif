@@ -2,8 +2,8 @@
 <glyph name="omega" format="2">
   <advance width="1474"/>
   <unicode hex="03C9"/>
-  <anchor x="736" y="0" name="anchor_1_0"/>
-  <anchor x="736" y="1056" name="anchor_5_0"/>
+  <anchor x="736" y="0" name="mark1class0"/>
+  <anchor x="736" y="1056" name="mark5class0"/>
   <outline>
     <contour>
       <point x="433" y="-12" type="qcurve"/>

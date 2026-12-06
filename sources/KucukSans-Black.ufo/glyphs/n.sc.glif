@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="n.sc" format="2">
   <advance width="1318"/>
-  <anchor x="659" y="0" name="anchor_1_0"/>
-  <anchor x="659" y="1118" name="anchor_5_0"/>
+  <anchor x="659" y="0" name="mark1class0"/>
+  <anchor x="659" y="1118" name="mark5class0"/>
   <outline>
     <contour>
       <point x="106" y="0" type="line"/>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zero.tf.slash" format="2">
   <advance width="1314"/>
-  <anchor x="657" y="1490" name="anchor_5_0"/>
+  <anchor x="657" y="1490" name="mark5class0"/>
   <outline>
     <contour>
       <point x="382" y="138" type="line"/>

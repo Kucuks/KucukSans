@@ -2,9 +2,9 @@
 <glyph name="Ucircumflex" format="2">
   <advance width="1346"/>
   <unicode hex="00DB"/>
-  <anchor x="586" y="0" name="anchor_1_0"/>
-  <anchor x="1198" y="508" name="anchor_4_0"/>
-  <anchor x="904" y="1949" name="anchor_5_0"/>
+  <anchor x="586" y="0" name="mark1class0"/>
+  <anchor x="1198" y="508" name="mark4class0"/>
+  <anchor x="904" y="1949" name="mark5class0"/>
   <outline>
     <component base="U"/>
     <component base="uni0302" xOffset="390" yOffset="434"/>

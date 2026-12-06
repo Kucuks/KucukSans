@@ -2,9 +2,9 @@
 <glyph name="Odieresis" format="2">
   <advance width="1521"/>
   <unicode hex="00D6"/>
-  <anchor x="675" y="0" name="anchor_1_0"/>
-  <anchor x="1522" y="893" name="anchor_4_0"/>
-  <anchor x="989" y="1924" name="anchor_5_0"/>
+  <anchor x="675" y="0" name="mark1class0"/>
+  <anchor x="1522" y="893" name="mark4class0"/>
+  <anchor x="989" y="1924" name="mark5class0"/>
   <outline>
     <component base="O"/>
     <component base="uni0308" xOffset="202" yOffset="434"/>

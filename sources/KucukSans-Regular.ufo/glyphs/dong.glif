@@ -2,7 +2,7 @@
 <glyph name="dong" format="2">
   <advance width="1249"/>
   <unicode hex="20AB"/>
-  <anchor x="580" y="1304" name="anchor_5_0"/>
+  <anchor x="580" y="1304" name="mark5class0"/>
   <outline>
     <component base="d"/>
     <component base="crossbar" xOffset="453" yOffset="559"/>

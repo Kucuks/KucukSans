@@ -2,7 +2,7 @@
 <glyph name="Rho" format="2">
   <advance width="1338"/>
   <unicode hex="03A1"/>
-  <anchor x="655" y="1490" name="anchor_5_0"/>
+  <anchor x="655" y="1490" name="mark5class0"/>
   <outline>
     <component base="P"/>
   </outline>

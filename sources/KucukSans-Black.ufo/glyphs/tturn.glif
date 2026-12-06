@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="tturn" format="2">
   <advance width="818"/>
-  <anchor x="452" y="-268" name="anchor_1_0"/>
-  <anchor x="325" y="1118" name="anchor_2_0"/>
-  <anchor x="393" y="1118" name="anchor_5_0"/>
+  <anchor x="452" y="-268" name="mark1class0"/>
+  <anchor x="325" y="1118" name="mark2class0"/>
+  <anchor x="393" y="1118" name="mark5class0"/>
   <outline>
     <contour>
       <point x="66" y="0" type="line"/>

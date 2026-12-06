@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="G.1" format="2">
   <advance width="1509"/>
-  <anchor x="663" y="6" name="anchor_1_0"/>
-  <anchor x="918" y="1490" name="anchor_5_0"/>
+  <anchor x="663" y="6" name="mark1class0"/>
+  <anchor x="918" y="1490" name="mark5class0"/>
   <outline>
     <contour>
       <point x="623" y="-24" type="qcurve"/>

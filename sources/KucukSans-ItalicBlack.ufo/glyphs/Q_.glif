@@ -2,9 +2,9 @@
 <glyph name="Q" format="2">
   <advance width="1581"/>
   <unicode hex="0051"/>
-  <anchor x="699" y="0" name="anchor_1_0"/>
-  <anchor x="1547" y="892" name="anchor_4_0"/>
-  <anchor x="943" y="1490" name="anchor_5_0"/>
+  <anchor x="699" y="0" name="mark1class0"/>
+  <anchor x="1547" y="892" name="mark4class0"/>
+  <anchor x="943" y="1490" name="mark5class0"/>
   <outline>
     <contour>
       <point x="643" y="552" type="line"/>

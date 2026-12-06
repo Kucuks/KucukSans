@@ -3,7 +3,7 @@
   <advance width="2822"/>
   <unicode hex="2461"/>
   <unicode hex="2781"/>
-  <anchor x="1411" y="1490" name="anchor_5_0"/>
+  <anchor x="1411" y="1490" name="mark5class0"/>
   <outline>
     <component base="uni25EF"/>
     <component base="two" xOffset="771"/>

@@ -2,9 +2,9 @@
 <glyph name="aogonek" format="2">
   <advance width="1116"/>
   <unicode hex="0105"/>
-  <anchor x="442" y="0" name="anchor_1_0"/>
-  <anchor x="890" y="0" name="anchor_4_0"/>
-  <anchor x="613" y="1056" name="anchor_5_0"/>
+  <anchor x="442" y="0" name="mark1class0"/>
+  <anchor x="890" y="0" name="mark4class0"/>
+  <anchor x="613" y="1056" name="mark5class0"/>
   <outline>
     <component base="a"/>
     <component base="ogonek.a" xOffset="705"/>

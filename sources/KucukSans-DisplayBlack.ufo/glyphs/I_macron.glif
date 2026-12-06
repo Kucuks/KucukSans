@@ -2,9 +2,9 @@
 <glyph name="Imacron" format="2">
   <advance width="578"/>
   <unicode hex="012A"/>
-  <anchor x="290" y="0" name="anchor_1_0"/>
-  <anchor x="497" y="0" name="anchor_4_0"/>
-  <anchor x="290" y="1870" name="anchor_5_0"/>
+  <anchor x="290" y="0" name="mark1class0"/>
+  <anchor x="497" y="0" name="mark4class0"/>
+  <anchor x="290" y="1870" name="mark5class0"/>
   <outline>
     <component base="I"/>
     <component base="uni0304" xOffset="-94" yOffset="434"/>

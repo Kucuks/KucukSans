@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1E17" format="2">
   <advance width="1175"/>
-  <anchor x="520" y="0" name="anchor_1_0"/>
-  <anchor x="515" y="0" name="anchor_2_0"/>
-  <anchor x="1023" y="261" name="anchor_4_0"/>
-  <anchor x="702" y="1118" name="anchor_5_0"/>
+  <anchor x="520" y="0" name="mark1class0"/>
+  <anchor x="515" y="0" name="mark2class0"/>
+  <anchor x="1023" y="261" name="mark4class0"/>
+  <anchor x="702" y="1118" name="mark5class0"/>
   <outline>
     <component base="e"/>
     <component base="uni1DC4" xOffset="124"/>

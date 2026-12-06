@@ -2,7 +2,7 @@
 <glyph name="two.sups" format="2">
   <advance width="879"/>
   <unicode hex="00B2"/>
-  <anchor x="620" y="1683" name="anchor_5_0"/>
+  <anchor x="620" y="1683" name="mark5class0"/>
   <outline>
     <contour>
       <point x="207" y="916" type="line"/>

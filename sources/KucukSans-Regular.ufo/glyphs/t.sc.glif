@@ -2,7 +2,7 @@
 <glyph name="t.sc" format="2">
   <advance width="953"/>
   <unicode hex="1D1B"/>
-  <anchor x="476" y="1118" name="anchor_5_0"/>
+  <anchor x="476" y="1118" name="mark5class0"/>
   <outline>
     <contour>
       <point x="388" y="0" type="line"/>

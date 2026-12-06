@@ -2,7 +2,7 @@
 <glyph name="romansix" format="2">
   <advance width="1949"/>
   <unicode hex="2165"/>
-  <anchor x="1675" y="0" name="anchor_4_0"/>
+  <anchor x="1675" y="0" name="mark4class0"/>
   <outline>
     <component base="V"/>
     <component base="I" xOffset="1396"/>

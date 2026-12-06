@@ -2,8 +2,8 @@
 <glyph name="r" format="2">
   <advance width="541"/>
   <unicode hex="0072"/>
-  <anchor x="160" y="0" name="anchor_1_0"/>
-  <anchor x="364" y="1056" name="anchor_5_0"/>
+  <anchor x="160" y="0" name="mark1class0"/>
+  <anchor x="364" y="1056" name="mark5class0"/>
   <outline>
     <contour>
       <point x="137" y="0" type="line"/>

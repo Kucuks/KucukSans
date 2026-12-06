@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni04D9" format="2">
   <advance width="1126"/>
-  <anchor x="455" y="0" name="anchor_1_0"/>
-  <anchor x="622" y="1118" name="anchor_2_0"/>
-  <anchor x="185" y="920" name="anchor_4_0"/>
-  <anchor x="637" y="1118" name="anchor_5_0"/>
+  <anchor x="455" y="0" name="mark1class0"/>
+  <anchor x="622" y="1118" name="mark2class0"/>
+  <anchor x="185" y="920" name="mark4class0"/>
+  <anchor x="637" y="1118" name="mark5class0"/>
   <outline>
     <component base="eturn"/>
   </outline>

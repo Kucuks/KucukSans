@@ -2,8 +2,8 @@
 <glyph name="addresssubject" format="2">
   <advance width="1760"/>
   <unicode hex="2101"/>
-  <anchor x="1297" y="-2" name="anchor_2_0"/>
-  <anchor x="804" y="895" name="anchor_4_0"/>
+  <anchor x="1297" y="-2" name="mark2class0"/>
+  <anchor x="804" y="895" name="mark4class0"/>
   <outline>
     <component base="a.sups" xOffset="6" yOffset="41"/>
     <component base="fraction" xOffset="692"/>

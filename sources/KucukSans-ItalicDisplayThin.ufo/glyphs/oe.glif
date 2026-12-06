@@ -2,7 +2,7 @@
 <glyph name="oe" format="2">
   <advance width="1874"/>
   <unicode hex="0153"/>
-  <anchor x="1310" y="0" name="anchor_2_0"/>
+  <anchor x="1310" y="0" name="mark2class0"/>
   <outline>
     <component base="o"/>
     <component base="e" xOffset="873"/>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="three.numr" format="2">
   <advance width="782"/>
-  <anchor x="402" y="1490" name="anchor_5_0"/>
+  <anchor x="402" y="1490" name="mark5class0"/>
   <outline>
     <component base="three.dnom" yOffset="678"/>
   </outline>

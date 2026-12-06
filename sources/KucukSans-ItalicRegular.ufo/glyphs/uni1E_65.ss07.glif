@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1E65.ss07" format="2">
   <advance width="1077"/>
-  <anchor x="449" y="0" name="anchor_1_0"/>
-  <anchor x="447" y="0" name="anchor_2_0"/>
-  <anchor x="632" y="1118" name="anchor_5_0"/>
+  <anchor x="449" y="0" name="mark1class0"/>
+  <anchor x="447" y="0" name="mark2class0"/>
+  <anchor x="632" y="1118" name="mark5class0"/>
   <outline>
     <component base="s"/>
     <component base="acutedotcomb.lc.ss07" xOffset="380"/>

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1FDB.1" format="2">
   <advance width="1539"/>
-  <anchor x="1024" y="0" name="anchor_1_0"/>
-  <anchor x="1481" y="0" name="anchor_4_0"/>
-  <anchor x="1024" y="1490" name="anchor_5_0"/>
+  <anchor x="1024" y="0" name="mark1class0"/>
+  <anchor x="1481" y="0" name="mark4class0"/>
+  <anchor x="1024" y="1490" name="mark5class0"/>
   <outline>
     <component base="I.1" xOffset="504"/>
     <component base="tonos.top" xOffset="-197" yOffset="-92"/>

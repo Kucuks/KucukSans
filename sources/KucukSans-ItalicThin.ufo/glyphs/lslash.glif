@@ -2,8 +2,8 @@
 <glyph name="lslash" format="2">
   <advance width="447"/>
   <unicode hex="0142"/>
-  <anchor x="132" y="0" name="anchor_1_0"/>
-  <anchor x="375" y="1490" name="anchor_5_0"/>
+  <anchor x="132" y="0" name="mark1class0"/>
+  <anchor x="375" y="1490" name="mark5class0"/>
   <outline>
     <component base="l.plain"/>
     <component base="uni0337.lc" xOffset="30"/>

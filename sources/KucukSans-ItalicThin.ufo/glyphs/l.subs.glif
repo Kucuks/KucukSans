@@ -2,8 +2,8 @@
 <glyph name="l.subs" format="2">
   <advance width="341"/>
   <unicode hex="2097"/>
-  <anchor x="31" y="-284" name="anchor_1_0"/>
-  <anchor x="157" y="483" name="anchor_5_0"/>
+  <anchor x="31" y="-284" name="mark1class0"/>
+  <anchor x="157" y="483" name="mark5class0"/>
   <outline>
     <component base="l.sups" xOffset="-197" yOffset="-1200"/>
   </outline>

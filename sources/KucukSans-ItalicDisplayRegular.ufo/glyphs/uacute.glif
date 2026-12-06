@@ -2,9 +2,9 @@
 <glyph name="uacute" format="2">
   <advance width="1117"/>
   <unicode hex="00FA"/>
-  <anchor x="480" y="0" name="anchor_1_0"/>
-  <anchor x="900" y="0" name="anchor_4_0"/>
-  <anchor x="720" y="1515" name="anchor_5_0"/>
+  <anchor x="480" y="0" name="mark1class0"/>
+  <anchor x="900" y="0" name="mark4class0"/>
+  <anchor x="720" y="1515" name="mark5class0"/>
   <outline>
     <component base="u"/>
     <component base="acutecomb" xOffset="431"/>

@@ -2,9 +2,9 @@
 <glyph name="upsilondieresis" format="2">
   <advance width="1064"/>
   <unicode hex="03CB"/>
-  <anchor x="532" y="0" name="anchor_1_0"/>
-  <anchor x="926" y="368" name="anchor_4_0"/>
-  <anchor x="532" y="1425" name="anchor_5_0"/>
+  <anchor x="532" y="0" name="mark1class0"/>
+  <anchor x="926" y="368" name="mark4class0"/>
+  <anchor x="532" y="1425" name="mark5class0"/>
   <outline>
     <component base="u.1"/>
     <component base="uni0308"/>

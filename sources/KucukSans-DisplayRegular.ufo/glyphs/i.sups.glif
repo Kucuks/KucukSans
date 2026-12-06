@@ -2,9 +2,9 @@
 <glyph name="i.sups" format="2">
   <advance width="361"/>
   <unicode hex="2071"/>
-  <anchor x="181" y="874" name="anchor_1_0"/>
-  <anchor x="263" y="874" name="anchor_4_0"/>
-  <anchor x="181" y="1700" name="anchor_5_0"/>
+  <anchor x="181" y="874" name="mark1class0"/>
+  <anchor x="263" y="874" name="mark4class0"/>
+  <anchor x="181" y="1700" name="mark5class0"/>
   <outline>
     <contour>
       <point x="99" y="874" type="line"/>

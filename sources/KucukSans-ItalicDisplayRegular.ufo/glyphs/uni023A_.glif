@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni023A" format="2">
   <advance width="1332"/>
-  <anchor x="583" y="0" name="anchor_1_0"/>
-  <anchor x="1221" y="0" name="anchor_4_0"/>
-  <anchor x="827" y="1490" name="anchor_5_0"/>
+  <anchor x="583" y="0" name="mark1class0"/>
+  <anchor x="1221" y="0" name="mark4class0"/>
+  <anchor x="827" y="1490" name="mark5class0"/>
   <outline>
     <contour>
       <point x="1292" y="1678" type="line"/>

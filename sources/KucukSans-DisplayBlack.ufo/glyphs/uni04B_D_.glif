@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni04BD" format="2">
   <advance width="1573"/>
-  <anchor x="982" y="0" name="anchor_1_0"/>
-  <anchor x="991" y="0" name="anchor_2_0"/>
-  <anchor x="1525" y="345" name="anchor_4_0"/>
-  <anchor x="982" y="1056" name="anchor_5_0"/>
+  <anchor x="982" y="0" name="mark1class0"/>
+  <anchor x="991" y="0" name="mark2class0"/>
+  <anchor x="1525" y="345" name="mark4class0"/>
+  <anchor x="982" y="1056" name="mark5class0"/>
   <outline>
     <contour>
       <point x="467" y="431" type="line"/>

@@ -2,7 +2,7 @@
 <glyph name="uni20A8" format="2">
   <advance width="2159"/>
   <unicode hex="20A8"/>
-  <anchor x="1666" y="0" name="anchor_2_0"/>
+  <anchor x="1666" y="0" name="mark2class0"/>
   <outline>
     <component base="R"/>
     <component base="s" xOffset="1152"/>

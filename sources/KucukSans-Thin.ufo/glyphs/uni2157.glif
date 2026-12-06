@@ -2,7 +2,7 @@
 <glyph name="uni2157" format="2">
   <advance width="1679"/>
   <unicode hex="2157"/>
-  <anchor x="362" y="1490" name="anchor_5_0"/>
+  <anchor x="362" y="1490" name="mark5class0"/>
   <outline>
     <component base="three.dnom" yOffset="723"/>
     <component base="fraction" xOffset="675"/>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="commabelowcmb" format="2">
   <unicode hex="0326"/>
-  <anchor x="-578" y="0" name="_anchor_1_0"/>
+  <anchor x="-578" y="0" name="_mark1class0"/>
   <outline>
     <contour>
       <point x="-554" y="-146" type="line"/>

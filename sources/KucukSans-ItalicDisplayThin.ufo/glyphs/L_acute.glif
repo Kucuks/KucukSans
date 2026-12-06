@@ -2,8 +2,8 @@
 <glyph name="Lacute" format="2">
   <advance width="1043"/>
   <unicode hex="0139"/>
-  <anchor x="476" y="0" name="anchor_1_0"/>
-  <anchor x="427" y="1949" name="anchor_5_0"/>
+  <anchor x="476" y="0" name="mark1class0"/>
+  <anchor x="427" y="1949" name="mark5class0"/>
   <outline>
     <component base="L"/>
     <component base="acutecomb" xOffset="191" yOffset="434"/>

@@ -2,8 +2,8 @@
 <glyph name="uni214D" format="2">
   <advance width="1844"/>
   <unicode hex="214D"/>
-  <anchor x="1472" y="-1" name="anchor_2_0"/>
-  <anchor x="813" y="893" name="anchor_4_0"/>
+  <anchor x="1472" y="-1" name="mark2class0"/>
+  <anchor x="813" y="893" name="mark4class0"/>
   <outline>
     <component base="_part.A_frac"/>
     <component base="fraction" xOffset="787"/>

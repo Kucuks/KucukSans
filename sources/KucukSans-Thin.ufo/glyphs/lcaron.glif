@@ -2,8 +2,8 @@
 <glyph name="lcaron" format="2">
   <advance width="546"/>
   <unicode hex="013E"/>
-  <anchor x="224" y="0" name="anchor_1_0"/>
-  <anchor x="223" y="1490" name="anchor_5_0"/>
+  <anchor x="224" y="0" name="mark1class0"/>
+  <anchor x="223" y="1490" name="mark5class0"/>
   <outline>
     <component base="l.plain"/>
     <component base="commaaccentright.cn" xOffset="121"/>

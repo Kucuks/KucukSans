@@ -2,9 +2,9 @@
 <glyph name="ohorn" format="2">
   <advance width="1120"/>
   <unicode hex="01A1"/>
-  <anchor x="474" y="0" name="anchor_1_0"/>
-  <anchor x="1044" y="526" name="anchor_4_0"/>
-  <anchor x="646" y="1056" name="anchor_5_0"/>
+  <anchor x="474" y="0" name="mark1class0"/>
+  <anchor x="1044" y="526" name="mark4class0"/>
+  <anchor x="646" y="1056" name="mark5class0"/>
   <outline>
     <contour>
       <point x="628" y="944" type="qcurve"/>

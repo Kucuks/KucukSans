@@ -2,9 +2,9 @@
 <glyph name="a.subs" format="2">
   <advance width="787"/>
   <unicode hex="2090"/>
-  <anchor x="254" y="-326" name="anchor_1_0"/>
-  <anchor x="547" y="-326" name="anchor_4_0"/>
-  <anchor x="347" y="250" name="anchor_5_0"/>
+  <anchor x="254" y="-326" name="mark1class0"/>
+  <anchor x="547" y="-326" name="mark4class0"/>
+  <anchor x="347" y="250" name="mark5class0"/>
   <outline>
     <component base="a.sups" xOffset="-197" yOffset="-1200"/>
   </outline>

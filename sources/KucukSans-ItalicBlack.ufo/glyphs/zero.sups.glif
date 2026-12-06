@@ -2,7 +2,7 @@
 <glyph name="zero.sups" format="2">
   <advance width="1075"/>
   <unicode hex="2070"/>
-  <anchor x="730" y="1728" name="anchor_5_0"/>
+  <anchor x="730" y="1728" name="mark5class0"/>
   <outline>
     <contour>
       <point x="590" y="876" type="qcurve"/>

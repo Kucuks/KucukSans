@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ibar" format="2">
   <advance width="609"/>
-  <anchor x="308" y="0" name="anchor_1_0"/>
-  <anchor x="505" y="0" name="anchor_4_0"/>
-  <anchor x="304" y="1600" name="anchor_5_0"/>
+  <anchor x="308" y="0" name="mark1class0"/>
+  <anchor x="505" y="0" name="mark4class0"/>
+  <anchor x="304" y="1600" name="mark5class0"/>
   <outline>
     <component base="dotlessi"/>
     <component base="uni0307" xOffset="-32"/>

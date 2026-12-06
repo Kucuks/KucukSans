@@ -2,8 +2,8 @@
 <glyph name="Eth" format="2">
   <advance width="1570"/>
   <unicode hex="00D0"/>
-  <anchor x="700" y="0" name="anchor_1_0"/>
-  <anchor x="864" y="1490" name="anchor_5_0"/>
+  <anchor x="700" y="0" name="mark1class0"/>
+  <anchor x="864" y="1490" name="mark5class0"/>
   <outline>
     <component base="D" xOffset="121"/>
     <component base="crossbar_short.uc" xOffset="-36"/>

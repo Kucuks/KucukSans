@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="i.sc" format="2">
   <advance width="736"/>
-  <anchor x="282" y="0" name="anchor_1_0"/>
-  <anchor x="619" y="0" name="anchor_4_0"/>
-  <anchor x="455" y="1056" name="anchor_5_0"/>
+  <anchor x="282" y="0" name="mark1class0"/>
+  <anchor x="619" y="0" name="mark4class0"/>
+  <anchor x="455" y="1056" name="mark5class0"/>
   <outline>
     <contour>
       <point x="-56" y="0" type="line"/>

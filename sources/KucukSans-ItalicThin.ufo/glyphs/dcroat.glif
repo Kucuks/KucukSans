@@ -2,8 +2,8 @@
 <glyph name="dcroat" format="2">
   <advance width="1186"/>
   <unicode hex="0111"/>
-  <anchor x="466" y="0" name="anchor_1_0"/>
-  <anchor x="680" y="1304" name="anchor_5_0"/>
+  <anchor x="466" y="0" name="mark1class0"/>
+  <anchor x="680" y="1304" name="mark5class0"/>
   <outline>
     <component base="d"/>
     <component base="crossbar" xOffset="606" yOffset="559"/>

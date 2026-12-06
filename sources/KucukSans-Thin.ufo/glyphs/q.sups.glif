@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="q.sups" format="2">
   <advance width="824"/>
-  <anchor x="653" y="701" name="anchor_1_0"/>
-  <anchor x="412" y="1499" name="anchor_5_0"/>
+  <anchor x="653" y="701" name="mark1class0"/>
+  <anchor x="412" y="1499" name="mark5class0"/>
   <outline>
     <contour>
       <point x="677" y="701" type="line"/>

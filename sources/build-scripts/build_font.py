@@ -1,4 +1,4 @@
-"""Build canonical Kucuk Sans 1.000 (Upright + True Italic + Web Subsets + Google Fonts Package)."""
+"""Build Kucuk Sans (Upright + True Italic + Web Subsets + Google Fonts Package)."""
 
 from __future__ import annotations
 
@@ -7,6 +7,8 @@ from copy import deepcopy
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
+from re import fullmatch
+from shutil import copyfile
 from unicodedata import category as unicode_category
 
 from fontTools import subset as ft_subset
@@ -28,7 +30,7 @@ from transforms import (
 
 FAMILY = "Kucuk Sans"
 POSTSCRIPT_FAMILY = "KucukSans"
-VERSION = "1.000"
+VERSION = "1.001"
 VENDOR_ID = "KUCK"
 REPO_URL = "https://github.com/Kucuks/KucukSans"
 
@@ -114,22 +116,15 @@ SQUIRCLE_GLYPHS = (
     "zero", "zero.tf", "zero.slash", "zero.tf.slash",
 )
 
-WEB_SUBSETS: list[tuple[str, str]] = [
-    (
-        "latin-tr",
+WEB_SUBSETS = {
+    "latin-tr": (
         "U+0000-00FF,U+011E-011F,U+0130-0131,U+015E-015F,U+2013-2014,"
-        "U+2018-2019,U+201C-201D,U+2022,U+2026,U+20AC,U+20BA,U+2122",
+        "U+2018-2019,U+201C-201D,U+2022,U+2026,U+20AC,U+20BA,U+2122"
     ),
-    (
-        "latin-ext",
-        "U+0100-011D,U+0120-012F,U+0132-015D,U+0160-02BA,U+02BD-02C5,"
-        "U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,"
-        "U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20B9,"
-        "U+20BB-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
-    ),
-    ("greek", "U+0370-03FF,U+1F00-1FFF"),
-    ("cyrillic", "U+0400-052F,U+1C80-1C8A,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F"),
-]
+    "greek": "U+0370-03FF,U+1F00-1FFF",
+    "cyrillic": "U+0400-052F,U+1C80-1C8A,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F",
+}
+SHARED_MARKS = ft_subset.parse_unicodes("U+0300-036F")
 
 
 def refresh_metrics(font: TTFont, affected: set[str]) -> None:
@@ -333,6 +328,54 @@ def add_combining_double_acute(font: TTFont) -> None:
                         cdef.classDefs[new_name] = cdef.classDefs["uni0308"]
 
 
+
+def add_combining_macron_below(font: TTFont) -> None:
+    """Create U+0331 with the macron's variable outline and the bottom mark class."""
+    cmap = font.getBestCmap()
+    name = "uni0331"
+    macron = cmap[0x0304]
+    bottom_mark = cmap[0x0327]
+    glyf = font["glyf"]
+    glyph = deepcopy(glyf[macron])
+    reference = glyf[bottom_mark]
+    dx = otRound((reference.xMin + reference.xMax - glyph.xMin - glyph.xMax) / 2)
+    dy = reference.yMin - glyph.yMin + 55
+    glyph.coordinates.translate((dx, dy))
+    order = [*font.getGlyphOrder(), name]
+    font.setGlyphOrder(order)
+    glyf.glyphOrder = order
+    glyf[name] = glyph
+    glyph.recalcBounds(glyf)
+    font["hmtx"][name] = (0, glyph.xMin)
+    variations = font["gvar"].variations
+    if macron in variations:
+        variations[name] = deepcopy(variations[macron])
+    if "HVAR" in font and font["HVAR"].table.AdvWidthMap:
+        widths = font["HVAR"].table.AdvWidthMap.mapping
+        widths[name] = widths[macron]
+    for table in font["cmap"].tables:
+        if table.isUnicode():
+            table.cmap[0x0331] = name
+
+    gdef = font["GDEF"].table.GlyphClassDef
+    gdef.classDefs[name] = 3
+    for lookup in font["GPOS"].table.LookupList.Lookup:
+        for subtable in lookup.SubTable:
+            lookup_type = subtable.ExtensionLookupType if lookup.LookupType == 9 else lookup.LookupType
+            if lookup_type not in (4, 6):
+                continue
+            table = subtable.ExtSubTable if lookup.LookupType == 9 else subtable
+            coverage = table.MarkCoverage if lookup_type == 4 else table.Mark1Coverage
+            records = table.MarkArray if lookup_type == 4 else table.Mark1Array
+            if bottom_mark not in coverage.glyphs:
+                continue
+            record = deepcopy(records.MarkRecord[coverage.glyphs.index(bottom_mark)])
+            record.MarkAnchor.XCoordinate = otRound((glyph.xMin + glyph.xMax) / 2)
+            record.MarkAnchor.YCoordinate = glyph.yMax
+            coverage.glyphs.append(name)
+            records.MarkRecord.append(record)
+            records.MarkCount = len(records.MarkRecord)
+
 def clean_cmap_and_gdef_for_google_fonts(font: TTFont) -> int:
     """Clean PUA, unpaired case-mapping glyphs, and incomplete African/IPA orthography triggers.
 
@@ -527,11 +570,16 @@ def set_metadata(font: TTFont, italic: bool) -> None:
     font["OS/2"].achVendID = VENDOR_ID
 
 
-def generate_web_subsets(ttf_path: Path, subsets_dir: Path, style_slug: str) -> list[tuple[str, str, str, int]]:
+def generate_web_subsets(ttf_path: Path, subsets_dir: Path, style_slug: str) -> list[tuple[str, int]]:
     """Create unicode-range WOFF2 web subsets from a compiled variable TTF."""
     subsets_dir.mkdir(parents=True, exist_ok=True)
-    results: list[tuple[str, str, str, int]] = []
-    for subset_name, urange in WEB_SUBSETS:
+    results: list[tuple[str, int]] = []
+    with TTFont(ttf_path) as complete_font:
+        codepoints = set(complete_font.getBestCmap())
+    groups = {name: set(ft_subset.parse_unicodes(ranges)) for name, ranges in WEB_SUBSETS.items()}
+    groups["latin-ext"] = codepoints - groups["greek"] - groups["cyrillic"]
+    for subset_name in ("latin-tr", "latin-ext", "greek", "cyrillic"):
+        covered = codepoints & (groups[subset_name] | set(SHARED_MARKS))
         out_file = subsets_dir / f"kucuk-sans-{style_slug}-{subset_name}.woff2"
         options = ft_subset.Options()
         options.flavor = "woff2"
@@ -546,15 +594,17 @@ def generate_web_subsets(ttf_path: Path, subsets_dir: Path, style_slug: str) -> 
 
         font = ft_subset.load_font(str(ttf_path), options)
         subsetter = ft_subset.Subsetter(options=options)
-        subsetter.populate(unicodes=ft_subset.parse_unicodes(urange))
+        subsetter.populate(unicodes=covered)
         subsetter.subset(font)
         ft_subset.save_font(font, str(out_file), options)
         font.close()
-        results.append((subset_name, urange, f"subsets/{out_file.name}", out_file.stat().st_size))
+        results.append((subset_name, out_file.stat().st_size))
     return results
 
 
-def write_google_fonts_package(out_dir: Path, upright_ttf: Path, italic_ttf: Path, base_ofl_text: str) -> None:
+def write_google_fonts_package(
+    out_dir: Path, upright_ttf: Path, italic_ttf: Path, base_ofl_text: str, source_commit: str | None
+) -> None:
     """Create complete Google Fonts PR package (`ofl/kucuksans/`) and upstream repo files (`upstream/`)."""
     gf_root = out_dir / "google-fonts"
     ofl_dir = gf_root / "ofl" / "kucuksans"
@@ -575,14 +625,21 @@ def write_google_fonts_package(out_dir: Path, upright_ttf: Path, italic_ttf: Pat
 
     # Canonical SIL OFL 1.1 body text (single-line combined copyright header + "PERMISSION & CONDITIONS")
     ofl_lines = base_ofl_text.splitlines()
-    ofl_body = "\n".join(ofl_lines[1:]).replace("PERMISSION AND CONDITIONS", "PERMISSION & CONDITIONS").rstrip() + "\n"
+    ofl_body = (
+        "\n".join(ofl_lines[1:])
+        .replace("PERMISSION AND CONDITIONS", "PERMISSION & CONDITIONS")
+        .replace("http://scripts.sil.org/OFL\n", "https://openfontlicense.org\n\n")
+        .replace("fonts, including any derivative works, can be bundled, embedded,\n",
+                 "fonts, including any derivative works, can be bundled, embedded, \n")
+        .rstrip() + "\n"
+    )
     ofl_header = (
         f"Copyright 2026 The {FAMILY} Project Authors ({REPO_URL}); "
         "derived from Inter, Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)\n\n"
     )
     full_ofl = ofl_header + ofl_body.lstrip("\n")
     for target in (out_dir / "OFL.txt", gf_root / "OFL.txt", ofl_dir / "OFL.txt", upstream_dir / "OFL.txt"):
-        target.write_text(full_ofl, encoding="utf-8")
+        target.write_text(full_ofl, encoding="utf-8", newline="\n")
 
     with TTFont(upright_ttf) as _u_font:
         cmap_count = len(_u_font.getBestCmap())
@@ -591,7 +648,8 @@ def write_google_fonts_package(out_dir: Path, upright_ttf: Path, italic_ttf: Pat
         f"Copyright 2026 The {FAMILY} Project Authors ({REPO_URL}); "
         "derived from Inter, Copyright 2016 The Inter Project Authors"
     )
-    # Keep `menu` (mandatory in Google Fonts!) + alphabetically sorted supported subsets
+    # The release manifest pins a commit that already contains the built fonts.
+    revision = f'  commit: "{source_commit}"\n  branch: "main"\n' if source_commit else ""
     metadata_pb = f'''name: "{FAMILY}"
 designer: "Samed Kucuk, Rasmus Andersson"
 license: "OFL"
@@ -624,7 +682,7 @@ subsets: "menu"
 subsets: "vietnamese"
 source {{
   repository_url: "{REPO_URL}"
-  files {{
+{revision}  files {{
     source_file: "fonts/variable/{gf_upright_name}"
     dest_file: "{gf_upright_name}"
   }}
@@ -635,6 +693,14 @@ source {{
   files {{
     source_file: "OFL.txt"
     dest_file: "OFL.txt"
+  }}
+  files {{
+    source_file: "documentation/ARTICLE.en_us.html"
+    dest_file: "article/ARTICLE.en_us.html"
+  }}
+  files {{
+    source_file: "documentation/kucuk-sans-specimen.png"
+    dest_file: "article/kucuk-sans-specimen.png"
   }}
 }}
 axes {{
@@ -649,7 +715,7 @@ axes {{
 }}
 '''
     for target in (gf_root / "METADATA.pb", ofl_dir / "METADATA.pb"):
-        target.write_text(metadata_pb, encoding="utf-8")
+        target.write_text(metadata_pb, encoding="utf-8", newline="\n")
 
     # Per Google Fonts Fontspector (`googlefonts/description/has_article`):
     # when `article/ARTICLE.en_us.html` is present, `DESCRIPTION.en_us.html` MUST NOT exist in ofl/kucuksans/.
@@ -666,10 +732,10 @@ axes {{
 <img src="kucuk-sans-specimen.png" alt="{FAMILY} {VERSION} variable sans-serif specimen" />
 </p>
 <p>
-{FAMILY} is derived from Inter 4.1 by Rasmus Andersson and distributed under the SIL Open Font License 1.1 with no Reserved Font Name. To contribute or explore the editable UFO and Designspace sources, see <a href="{REPO_URL}">{repo_display}</a>.
+{FAMILY} is derived from <a href="https://fonts.google.com/specimen/Inter">Inter</a> 4.1 by Rasmus Andersson and distributed under the SIL Open Font License 1.1. Programmatic outline editing and production used AI coding assistance under Samed Kucuk's art direction. The build scripts, UFOs and Designspace files are available at <a href="{REPO_URL}">{repo_display}</a>.
 </p>
 """
-    (article_dir / "ARTICLE.en_us.html").write_text(article_html, encoding="utf-8")
+    (article_dir / "ARTICLE.en_us.html").write_text(article_html, encoding="utf-8", newline="\n")
 
     # Upstream repository standard files required by Google Fonts Onboarding Guide
     (upstream_dir / "AUTHORS.txt").write_text(
@@ -768,32 +834,25 @@ Adds **{FAMILY}** (Version {VERSION}), a variable architectural-humanist sans-se
     )
 
 
-def write_css(out_dir: Path, upright_subsets, italic_subsets) -> None:
-    lines = [
-        f"/* {FAMILY} {VERSION} — Variable Font (Upright & True Italic, wght 100-900, opsz 14-32) */",
-        "/* Subsetted WOFF2 delivery: browsers download only the unicode ranges actually used. */",
-        "",
-    ]
-    for style, items in (("normal", upright_subsets), ("italic", italic_subsets)):
-        for subset_name, urange, rel_path, _ in items:
-            lines.extend([
-                f"/* {style} · {subset_name} */",
-                "@font-face {",
-                f"  font-family: '{FAMILY}';",
-                f"  font-style: {style};",
-                "  font-weight: 100 900;",
-                "  font-display: swap;",
-                f"  src: url('./{rel_path}') format('woff2');",
-                f"  unicode-range: {urange};",
-                "}",
-                "",
-            ])
-    (out_dir / "kucuk-sans.css").write_text("\n".join(lines), encoding="utf-8")
+def write_css(out_dir: Path) -> None:
+    lines = [f"/* {FAMILY} {VERSION} — full character coverage and OpenType shaping */", ""]
+    for style, suffix in (("normal", ""), ("italic", "-Italic")):
+        lines.extend([
+            "@font-face {",
+            f"  font-family: '{FAMILY}';",
+            f"  font-style: {style};",
+            "  font-weight: 100 900;",
+            "  font-display: swap;",
+            f"  src: url('./{POSTSCRIPT_FAMILY}{suffix}-Variable.woff2') format('woff2');",
+            "}",
+            "",
+        ])
+    (out_dir / "kucuk-sans.css").write_text("\n".join(lines), encoding="utf-8", newline="\n")
 
 
 def write_readme(out_dir: Path, upright_subsets, italic_subsets) -> None:
-    tr_u = next(sz for n, _, _, sz in upright_subsets if n == "latin-tr") // 1024
-    tr_i = next(sz for n, _, _, sz in italic_subsets if n == "latin-tr") // 1024
+    tr_u = next(sz for n, sz in upright_subsets if n == "latin-tr") // 1024
+    tr_i = next(sz for n, sz in italic_subsets if n == "latin-tr") // 1024
     fonts_dir = out_dir / "fonts" if (out_dir / "fonts").exists() else out_dir
     full_u = (fonts_dir / f"{POSTSCRIPT_FAMILY}-Variable.woff2").stat().st_size // 1024
     full_i = (fonts_dir / f"{POSTSCRIPT_FAMILY}-Italic-Variable.woff2").stat().st_size // 1024
@@ -807,7 +866,7 @@ Dosyalar
 --------
 - `KucukSans-Variable.ttf` / `.woff2` ({full_u} KB) — Tam kapsamlı dik değişken font
 - `KucukSans-Italic-Variable.ttf` / `.woff2` ({full_i} KB) — Tam kapsamlı gerçek italik değişken font
-- `subsets/*.woff2` — Web için `unicode-range` alt kümeleri (`latin-tr`: dik ~{tr_u} KB, italik ~{tr_i} KB)
+- `subsets/*.woff2` — İsteğe bağlı WOFF2 alt kümeleri (`latin-tr`: dik ~{tr_u} KB, italik ~{tr_i} KB)
 - `kucuk-sans.css` — Hazır `@font-face` tanımları (`font-weight: 100 900`, `font-display: swap`)
 - `google-fonts/` — Google Fonts başvurusu için hazır `ofl/kucuksans/` ve `upstream/` paketleri
 - `OFL.txt` — SIL Open Font License 1.1
@@ -822,7 +881,7 @@ Tasarım karakteri
 - Google Fonts uyumluluğu: Windows-only `name`, 0 PUA, eşit dik/italik `cmap` (GF Latin Core + Türkçe + Latin + Yunanca + Kiril),
   `14pt`/`28pt` `STAT`, kırpılmayan Windows dikey metrikleri, `TRK/AZE/CRT` LangSys, Windows-1254 codepage, ClearType/symmetric `gasp`.
 """
-    (out_dir / "README.txt").write_text(content, encoding="utf-8")
+    (out_dir / "README.txt").write_text(content, encoding="utf-8", newline="\n")
 
 
 def compile_style(source_path: Path, expected_sha: str, out_dir: Path, italic: bool) -> Path:
@@ -863,6 +922,7 @@ def compile_style(source_path: Path, expected_sha: str, out_dir: Path, italic: b
 
         # 6. Add mandatory GF Latin Core U+030B combining double acute & dead-center `İ` dot
         add_combining_double_acute(font)
+        add_combining_macron_below(font)
         center_Idot_on_sans_I(font, italic=italic)
 
         # 7. Balanced horizontal proportion (0.988) + light breathing tracking (+5/side)
@@ -912,38 +972,59 @@ def compile_style(source_path: Path, expected_sha: str, out_dir: Path, italic: b
 
 def main() -> None:
     folder = Path(__file__).resolve().parent
-    default_base = folder / "inter-4.1"
-    default_out = folder.parent if folder.name == "sources" else folder
+    sources = folder.parent if folder.name == "build-scripts" else folder
+    root = sources.parent
+    default_base = sources / "base"
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--upright", type=Path, default=default_base / "InterVariable.ttf")
-    parser.add_argument("--italic", type=Path, default=default_base / "InterVariable-Italic.ttf")
+    parser.add_argument("--upright", type=Path, default=default_base / "LaflaSans-Variable.ttf")
+    parser.add_argument("--italic", type=Path, default=default_base / "LaflaSans-Italic-Variable.ttf")
     parser.add_argument("--license", type=Path, default=default_base / "OFL.txt")
-    parser.add_argument("--out", type=Path, default=default_out)
+    parser.add_argument("--out", type=Path, default=root / "build")
+    parser.add_argument("--upstream-layout", action="store_true")
+    parser.add_argument("--source-commit", help="40-character Git SHA containing the packaged font files")
     args = parser.parse_args()
 
+    if args.source_commit and not fullmatch(r"[0-9a-f]{40}", args.source_commit):
+        parser.error("--source-commit must be a full lowercase Git SHA")
     license_bytes = args.license.read_bytes()
     if sha256(license_bytes).hexdigest() != LICENSE_SHA256:
         parser.error("OFL.txt checksum does not match the original Inter OFL-1.1 license")
 
-    args.out.mkdir(parents=True, exist_ok=True)
-    fonts_out = args.out / "fonts" if (args.out / "fonts").exists() or folder.name == "sources" else args.out
+    fonts_out = args.out / "fonts"
     fonts_out.mkdir(parents=True, exist_ok=True)
-
     upright_ttf = compile_style(args.upright, UPRIGHT_SHA256, fonts_out, italic=False)
     italic_ttf = compile_style(args.italic, ITALIC_SHA256, fonts_out, italic=True)
-    write_google_fonts_package(args.out, upright_ttf, italic_ttf, license_bytes.decode("utf-8"))
+    write_google_fonts_package(args.out, upright_ttf, italic_ttf, license_bytes.decode("utf-8"), args.source_commit)
 
     subsets_dir = fonts_out / "subsets"
     upright_subsets = generate_web_subsets(upright_ttf, subsets_dir, "upright")
     italic_subsets = generate_web_subsets(italic_ttf, subsets_dir, "italic")
-    write_css(fonts_out, upright_subsets, italic_subsets)
+    write_css(fonts_out)
     write_readme(args.out, upright_subsets, italic_subsets)
+    if args.upstream_layout:
+        variable = fonts_out / "variable"
+        webfonts = fonts_out / "webfonts"
+        variable.mkdir(exist_ok=True)
+        webfonts.mkdir(exist_ok=True)
+        for path in (upright_ttf, italic_ttf):
+            name = path.name.replace("-Variable", "[opsz,wght]")
+            copyfile(path, variable / name)
+            copyfile(path.with_suffix(".woff2"), webfonts / path.with_suffix(".woff2").name)
+        copyfile(fonts_out / "kucuk-sans.css", webfonts / "kucuk-sans.css")
+        (webfonts / "subsets").mkdir(exist_ok=True)
+        for path in subsets_dir.glob("*.woff2"):
+            copyfile(path, webfonts / "subsets" / path.name)
 
-    for label, subs in (("Upright", upright_subsets), ("Italic", italic_subsets)):
-        summary = ", ".join(f"{n}={sz // 1024}KB" for n, _, _, sz in subs)
-        print(f"[{label} subsets] {summary}")
+        family_dir = args.out / "ofl" / "kucuksans"
+        shutil_source = args.out / "google-fonts" / "ofl" / "kucuksans"
+        for path in shutil_source.rglob("*"):
+            if path.is_file():
+                target = family_dir / path.relative_to(shutil_source)
+                target.parent.mkdir(parents=True, exist_ok=True)
+                copyfile(path,target)
+        specimen = root / "documentation" / "kucuk-sans-specimen.png"
+        copyfile(specimen, family_dir / "article" / specimen.name)
 
 
 if __name__ == "__main__":
     main()
-

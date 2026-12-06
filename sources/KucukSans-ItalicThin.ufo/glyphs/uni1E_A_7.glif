@@ -2,9 +2,9 @@
 <glyph name="uni1EA7" format="2">
   <advance width="1187"/>
   <unicode hex="1EA7"/>
-  <anchor x="507" y="0" name="anchor_1_0"/>
-  <anchor x="893" y="0" name="anchor_4_0"/>
-  <anchor x="795" y="1890" name="anchor_5_0"/>
+  <anchor x="507" y="0" name="mark1class0"/>
+  <anchor x="893" y="0" name="mark4class0"/>
+  <anchor x="795" y="1890" name="mark5class0"/>
   <outline>
     <component base="a"/>
     <component base="circumflexgravecomb.cn" xOffset="145"/>

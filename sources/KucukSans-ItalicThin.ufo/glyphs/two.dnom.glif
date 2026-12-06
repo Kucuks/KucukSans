@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="two.dnom" format="2">
   <advance width="746"/>
-  <anchor x="402" y="767" name="anchor_5_0"/>
+  <anchor x="402" y="767" name="mark5class0"/>
   <outline>
     <contour>
       <point x="37" y="0" type="line"/>

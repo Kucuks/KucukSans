@@ -2,8 +2,8 @@
 <glyph name="Zdotaccent" format="2">
   <advance width="1212"/>
   <unicode hex="017B"/>
-  <anchor x="519" y="0" name="anchor_1_0"/>
-  <anchor x="835" y="1928" name="anchor_5_0"/>
+  <anchor x="519" y="0" name="mark1class0"/>
+  <anchor x="835" y="1928" name="mark5class0"/>
   <outline>
     <component base="Z"/>
     <component base="uni0307" xOffset="462" yOffset="434"/>

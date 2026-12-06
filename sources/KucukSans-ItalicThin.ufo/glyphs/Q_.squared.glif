@@ -2,9 +2,9 @@
 <glyph name="Q.squared" format="2">
   <advance width="2804"/>
   <unicode hex="1F140"/>
-  <anchor x="1317" y="60" name="anchor_1_0"/>
-  <anchor x="2063" y="986" name="anchor_4_0"/>
-  <anchor x="1561" y="1550" name="anchor_5_0"/>
+  <anchor x="1317" y="60" name="mark1class0"/>
+  <anchor x="2063" y="986" name="mark4class0"/>
+  <anchor x="1561" y="1550" name="mark5class0"/>
   <outline>
     <component base="uni2B1C"/>
     <component base="Q" xOffset="647" yOffset="60"/>

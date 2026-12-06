@@ -2,10 +2,10 @@
 <glyph name="uni1EC1" format="2">
   <advance width="1189"/>
   <unicode hex="1EC1"/>
-  <anchor x="597" y="0" name="anchor_1_0"/>
-  <anchor x="606" y="0" name="anchor_2_0"/>
-  <anchor x="1140" y="345" name="anchor_4_0"/>
-  <anchor x="597" y="1829" name="anchor_5_0"/>
+  <anchor x="597" y="0" name="mark1class0"/>
+  <anchor x="606" y="0" name="mark2class0"/>
+  <anchor x="1140" y="345" name="mark4class0"/>
+  <anchor x="597" y="1829" name="mark5class0"/>
   <outline>
     <component base="e"/>
     <component base="circumflexgravecomb.cn" xOffset="165"/>

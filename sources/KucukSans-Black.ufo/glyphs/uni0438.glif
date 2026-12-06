@@ -2,7 +2,7 @@
 <glyph name="uni0438" format="2">
   <advance width="1324"/>
   <unicode hex="0438"/>
-  <anchor x="663" y="1118" name="anchor_5_0"/>
+  <anchor x="663" y="1118" name="mark5class0"/>
   <outline>
     <contour>
       <point x="1218" y="0" type="line"/>
