@@ -30,7 +30,7 @@ subsets: "menu"
 subsets: "vietnamese"
 source {
   repository_url: "https://github.com/Kucuks/KucukSans"
-  commit: "64ae1e2bb71ee28473c46559ef030d910233d249"
+  commit: "97d1ae04b4fe06198b6b39db9d178ec6856747ec"
   config_yaml: "sources/config.yaml"
   branch: "main"
   files {
