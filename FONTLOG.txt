@@ -1,5 +1,10 @@
 FONTLOG for Kucuk Sans
 
+2026-12-07 (Kucuks) Kucuk Sans Version 1.003
+- Refined the proportional and tabular numeral 1 across all upright and italic weights.
+- Updated the Kucuk Sans logo and specimens.
+- Bundled the OFL and upstream copyright notice with the self-hosted webfont package.
+
 2026-12-06 (Kucuks) Kucuk Sans Version 1.002
 - Corrected the design credit to Abdulsamed Küçük and the Kucuk Sans copyright and publisher credit to Kucuks.
 

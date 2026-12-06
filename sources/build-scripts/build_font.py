@@ -30,7 +30,7 @@ from transforms import (
 
 FAMILY = "Kucuk Sans"
 POSTSCRIPT_FAMILY = "KucukSans"
-VERSION = "1.002"
+VERSION = "1.003"
 VENDOR_ID = "KUCK"
 REPO_URL = "https://github.com/Kucuks/KucukSans"
 PUBLISHER = "Kucuks"
@@ -634,7 +634,7 @@ def write_google_fonts_package(
         .replace("PERMISSION AND CONDITIONS", "PERMISSION & CONDITIONS")
         .replace("http://scripts.sil.org/OFL\n", "https://openfontlicense.org\n\n")
         .replace("fonts, including any derivative works, can be bundled, embedded,\n",
-                 "fonts, including any derivative works, can be bundled, embedded, \n")
+                 "fonts, including any derivative works, can be bundled, embedded,\n")
         .rstrip() + "\n"
     )
     full_ofl = COPYRIGHT_NOTICE + "\n\n" + ofl_body.lstrip("\n")
@@ -728,7 +728,7 @@ axes {{
 <img src="kucuk-sans-specimen.png" alt="{FAMILY} {VERSION} variable sans-serif specimen" />
 </p>
 <p>
-{FAMILY} is derived from <a href="https://fonts.google.com/specimen/Inter">Inter</a> 4.1 by Rasmus Andersson and distributed under the SIL Open Font License 1.1. Programmatic outline editing and production used AI coding assistance for {PUBLISHER} under {DESIGNER}'s art direction. The build scripts, UFOs and Designspace files are available at <a href="{REPO_URL}">{repo_display}</a>.
+{FAMILY} is derived from <a href="https://fonts.google.com/specimen/Inter">Inter</a> 4.1 by Rasmus Andersson and the Inter Project Authors and distributed under the SIL Open Font License 1.1. Programmatic outline editing and production used AI coding assistance for {PUBLISHER} under {DESIGNER}'s art direction. The build scripts, UFOs and Designspace files are available at <a href="{REPO_URL}">{repo_display}</a>.
 </p>
 """
     (article_dir / "ARTICLE.en_us.html").write_text(article_html, encoding="utf-8", newline="\n")
@@ -776,10 +776,10 @@ axes {{
 - **Continuous Variable Axes:** `wght` (100–900) and `opsz` (14–32) in both Upright and True Italic (`-9.4°`).
 - **Cohesive Architectural Geometry:** Subtle superelliptical tension across all round bowls and arches (`O, Q, D, B, P, R, U, C, G, b, d, p, q, n, m, h, u, 0`), mirrored `M/W` center apexes, parallel forward cuts (`E, F, L, Z, z, G, f, r, t, j`), and curved diagonal legs (`R, K, k, 7`).
 - **Zero-Ambiguity Disambiguation:** Clean sans-serif `I`/`İ` (with mathematically centered dot), tailed lowercase `l`, compact footed `1`, gently narrowed `0` (synced across `.tf` and `.slash`), and smooth `G`/`Ğ` harmony.
-- **Google Fonts Ready:** Windows-only `name` table, 0 PUA codepoints, 100% identical Upright/Italic Unicode coverage ({cmap_count:,} codepoints, GF Latin Core + Turkish + Pan-European + Vietnamese + Greek + Cyrillic), `14pt`/`28pt` Axis Registry `STAT` table, `TRK/AZE/CRT` LangSys, ClearType/symmetric `gasp`, and `OFL-1.1` with no Reserved Font Name.
+- **Coverage and format:** Windows-only `name` table, 0 PUA codepoints, 100% identical Upright/Italic Unicode coverage ({cmap_count:,} codepoints, GF Latin Core + Turkish + Pan-European + Vietnamese + Greek + Cyrillic), `14pt`/`28pt` Axis Registry `STAT` table, `TRK/AZE/CRT` LangSys, ClearType/symmetric `gasp`, and `OFL-1.1` with no Reserved Font Name.
 
 ## License
-Licensed under the **SIL Open Font License 1.1** ([OFL.txt](./OFL.txt)). Derived from [Inter 4.1](https://github.com/rsms/inter) by Rasmus Andersson.
+Licensed under the **SIL Open Font License 1.1** ([OFL.txt](./OFL.txt)). Derived from [Inter 4.1](https://github.com/rsms/inter) by Rasmus Andersson and the Inter Project Authors.
 """,
         encoding="utf-8",
     )
@@ -799,7 +799,7 @@ Bu depo Google Fonts Unified Font Repository (UFR) yapısına uygun olarak düze
 ```bash
 fontspector --profile googlefonts ofl/kucuksans/KucukSans*.ttf ofl/kucuksans/METADATA.pb ofl/kucuksans/OFL.txt ofl/kucuksans/article/ARTICLE.en_us.html
 ```
-- Beklenen: İki TTF dosyasında `0 FAIL`, depo herkese açık (`Public`) yapıldığında `broken_links` kontrolü `PASS`.
+- Google Fonts alt küme tanımları U+0302, U+0331 ve U+0338 için `googlefonts/tofu / missing-subsetted` sonucu üretebilir. Tam fontlar bu işaretleri içerir. [Fontspector #946](https://github.com/fonttools/fontspector/issues/946)
 
 ## 3. `google/fonts` Deposuna Pull Request & Issue Aç
 1. `{REPO_URL}` deposunun **Public** olduğundan emin ol.
@@ -1007,19 +1007,20 @@ def main() -> None:
             copyfile(path, variable / name)
             copyfile(path.with_suffix(".woff2"), webfonts / path.with_suffix(".woff2").name)
         copyfile(fonts_out / "kucuk-sans.css", webfonts / "kucuk-sans.css")
+        copyfile(args.out / "OFL.txt", webfonts / "OFL.txt")
         (webfonts / "subsets").mkdir(exist_ok=True)
         for path in subsets_dir.glob("*.woff2"):
             copyfile(path, webfonts / "subsets" / path.name)
 
         family_dir = args.out / "ofl" / "kucuksans"
         shutil_source = args.out / "google-fonts" / "ofl" / "kucuksans"
+        specimen = root / "documentation" / "kucuk-sans-specimen.png"
+        copyfile(specimen, shutil_source / "article" / specimen.name)
         for path in shutil_source.rglob("*"):
             if path.is_file():
                 target = family_dir / path.relative_to(shutil_source)
                 target.parent.mkdir(parents=True, exist_ok=True)
                 copyfile(path,target)
-        specimen = root / "documentation" / "kucuk-sans-specimen.png"
-        copyfile(specimen, family_dir / "article" / specimen.name)
 
 
 if __name__ == "__main__":

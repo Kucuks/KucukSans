@@ -1,6 +1,6 @@
 # Kucuk Sans Google Fonts submission
 
-Kucuk Sans 1.002 is an upright and italic variable family with weight 100–900 and optical size 14–32. It is an OFL derivative of Inter 4.1, with revised Turkish letters, reading-size forms and numerals. The underlying Inter copyright and license are included in the distribution. AI coding assistance was used for outline editing, validation, export and packaging under Abdulsamed Küçük's direction. The Kucuk Sans contributions are credited to Kucuks in the copyright notice.
+Kucuk Sans 1.003 is an upright and italic variable family with weight 100–900 and optical size 14–32. It is an OFL derivative of Inter 4.1, with revised Turkish letters, reading-size forms and numerals. The underlying Inter copyright and license are included in the distribution. AI coding assistance was used for outline editing, validation, export and packaging under Abdulsamed Küçük's direction. The Kucuk Sans contributions are credited to Kucuks in the copyright notice.
 
 ## Build and verification
 
@@ -14,4 +14,4 @@ The TTFs contain U+0302 COMBINING CIRCUMFLEX ACCENT, U+0331 COMBINING MACRON BEL
 
 ## Submission
 
-Submit a new font issue in the [Google Fonts issue tracker](https://github.com/google/fonts/issues/new?template=1_add-font.md) with the [public upstream repository](https://github.com/Kucuks/KucukSans), the specimen and the disclosed Inter and AI provenance. The Google Fonts team reviews the design and the subset tooling exception before catalog publication.
+The [Google Fonts onboarding issue](https://github.com/google/fonts/issues/11633) links the public upstream repository, the specimen and the Inter and AI provenance. The Google Fonts team reviews the design and the subset tooling exception before catalog publication.

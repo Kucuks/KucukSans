@@ -1,10 +1,12 @@
-<h1><img src="documentation/kucuk-sans-logo.svg" width="408" height="64" alt="Kucuk Sans"></h1>
+# Kucuk Sans
+
+<img src="documentation/kucuk-sans-logo.svg" width="72" height="83" alt="Kucuk Sans logo">
 
 **A variable sans serif for reading on screens.** Kucuk Sans pairs compact letterforms with open counters, a true italic, and Turkish letters designed to sit naturally in the alphabet.
 
 [Get the fonts](#get-the-fonts) · [Build from source](#build-from-source) · [OFL 1.1 license](OFL.txt)
 
-[![Kucuk Sans 1.002 specimen showing nine weights, the Turkish alphabet, numerals, and upright and italic text](documentation/kucuk-sans-specimen.png)](documentation/kucuk-sans-specimen.png)
+[![Kucuk Sans 1.003 specimen showing nine weights, the Turkish alphabet, numerals, and upright and italic text](documentation/kucuk-sans-specimen.png)](documentation/kucuk-sans-specimen.png)
 
 ## Get the fonts
 
@@ -14,7 +16,7 @@
 | Websites | [WOFF2 fonts and CSS](fonts/webfonts) |
 | Typeface development | [Editable UFO and Designspace sources](sources) |
 
-For the web, copy the contents of `fonts/webfonts` to your public `/fonts/kucuk-sans/` directory.
+For the web, copy the contents of `fonts/webfonts`, including its OFL license, to your public `/fonts/kucuk-sans/` directory.
 
 ```html
 <link rel="stylesheet"
