@@ -30,7 +30,7 @@ subsets: "menu"
 subsets: "vietnamese"
 source {
   repository_url: "https://github.com/Kucuks/KucukSans"
-  commit: "fdc4427de8e733490421d6313a853f7b5ef4744e"
+  commit: "8773a2f65884766c348b520234f1c19f88a1b6cb"
   branch: "main"
   files {
     source_file: "fonts/variable/KucukSans[opsz,wght].ttf"
