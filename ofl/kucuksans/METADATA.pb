@@ -1,4 +1,4 @@
-name: "Kucuk Sans"
+﻿name: "Kucuk Sans"
 designer: "Samed Kucuk, Rasmus Andersson"
 license: "OFL"
 category: "SANS_SERIF"
@@ -30,6 +30,9 @@ subsets: "menu"
 subsets: "vietnamese"
 source {
   repository_url: "https://github.com/Kucuks/KucukSans"
+  commit: "64ae1e2bb71ee28473c46559ef030d910233d249"
+  config_yaml: "sources/config.yaml"
+  branch: "main"
   files {
     source_file: "fonts/variable/KucukSans[opsz,wght].ttf"
     dest_file: "KucukSans[opsz,wght].ttf"
