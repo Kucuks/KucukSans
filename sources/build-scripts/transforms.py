@@ -308,50 +308,75 @@ def build_footed_one(
     italic: bool = False,
     compact: bool = False,
 ) -> set[str]:
-    """Rebuild `one` and `one.tf` with BOTH a curved upper beak and a crisp horizontal base foot.
+    """Rebuild `one` and `one.tf` with a constant-thickness sculpted beak and grounded horizontal base foot.
 
-    When `compact=True` (Kucuk Sans 4), uses a slightly trimmer, sleeker base foot and tighter advance.
+    Uses each master's real instantiated advance width (`HVAR`-synced) so sidebearings and silhouette
+    proportions remain crisp, balanced, and optically centered from Thin (100) through Black (900).
     """
+    from math import atan2, cos
+
     affected: set[str] = set()
-    foot_scale = 0.72 if compact else 1.0
-    prop_target_adv = 748 if compact else 980
+    # Balanced proportional advance at Regular (400); HVAR scales smoothly across 100..900 (~840..1012)
+    prop_default_adv = 920 if compact else 980
 
     def _make_one(source: GlyphCoordinates, optical: int, weight: int, is_tf: bool):
         body = list(source[:-4])
-        src_xmin = min(p[0] for p in body)
-        src_xmax = max(p[0] for p in body)
         cap = max(p[1] for p in body)  # 1490
         v_stroke, h_stroke = strokes[(optical, weight)]
         w_norm = (weight - 100.0) / 800.0
         heavy = max(0.0, (weight - 400.0) / 500.0)
+        light = max(0.0, (400.0 - weight) / 300.0)
 
-        stem_w = v_stroke * (1.00 - 0.02 * w_norm)
-        foot_h = h_stroke * (0.94 - 0.04 * heavy)
-        beak_h = h_stroke * (0.94 - 0.04 * heavy)
+        # Stem & horizontal bar thicknesses calibrated to match E, F, L, T, 2, 7 across 100..900
+        stem_w = v_stroke * (1.01 - 0.03 * w_norm)
+        foot_h = h_stroke * (1.03 - 0.06 * heavy)
+        beak_h = h_stroke * (1.00 - 0.05 * heavy)
 
-        # Horizontal layout centered cleanly in advance width
-        adv = source[-3][0] - source[-4][0] if len(source) >= 4 else (1328 if is_tf else prop_target_adv)
-        if not is_tf:
-            adv = prop_target_adv
-        elif adv <= 0:
-            adv = 1328
-        center_x = adv * 0.5 + 10.0
-        stem_l = center_x - stem_w * 0.5
-        stem_r = center_x + stem_w * 0.5
+        # Real instantiated advance width for this exact (opsz, wght) master
+        adv = float(source[-3][0] - source[-4][0]) if len(source) >= 4 else (1328.0 if is_tf else float(prop_default_adv))
+        if adv <= 0:
+            adv = 1328.0 if is_tf else float(prop_default_adv)
 
-        # Crisp balanced horizontal base foot (prevents any confusion with I or l)
-        foot_ext_l = max(100.0 * foot_scale, 0.90 * foot_scale * v_stroke * (1.0 - 0.30 * heavy))
-        foot_ext_r = max(94.0 * foot_scale, 0.84 * foot_scale * v_stroke * (1.0 - 0.30 * heavy))
-        foot_l = max(72.0, stem_l - foot_ext_l)
-        foot_r = min(adv - 72.0, stem_r + foot_ext_r)
+        # Grounded, well-proportioned horizontal base foot (generous in Thin, refined in Black)
+        foot_ext_l = 234.0 - 40.0 * w_norm
+        foot_ext_r = 214.0 - 40.0 * w_norm
+        # Subtle optical centering: shift stem slightly right so overall bbox [foot_l, foot_r] centers in adv
+        total_foot_w = stem_w + foot_ext_l + foot_ext_r
+        max_foot_w = adv - (160.0 - 50.0 * w_norm) if not is_tf else adv - 280.0
+        if total_foot_w > max_foot_w:
+            scale_ext = max(0.55, (max_foot_w - stem_w) / (foot_ext_l + foot_ext_r))
+            foot_ext_l *= scale_ext
+            foot_ext_r *= scale_ext
 
-        # Curved upper beak (friendly humanist entry)
-        beak_l = max(foot_l - 8.0, stem_l - max(156.0, 1.06 * v_stroke * (1.0 - 0.32 * heavy)))
-        beak_top_y = cap * (0.835 + 0.012 * w_norm)
-        beak_bot_y = beak_top_y - beak_h
-        join_in_y = cap - beak_h * 1.15
+        bbox_w = stem_w + foot_ext_l + foot_ext_r
+        foot_l = (adv - bbox_w) * 0.5
+        stem_l = foot_l + foot_ext_l
+        stem_r = stem_l + stem_w
+        foot_r = stem_r + foot_ext_r
 
-        # Clockwise outer contour (14 clean points!)
+        # Confident, constant-thickness sculpted upper beak (aligns gracefully with foot_l)
+        beak_reach = foot_ext_l + (10.0 - 6.0 * heavy)
+        beak_l = stem_l - beak_reach
+        # Natural ~40-44 deg entry slope (never a steep pinched needle at Thin 100!)
+        beak_drop = 228.0 - 20.0 * w_norm
+        beak_top_y = cap - beak_drop
+
+        top_left_x = stem_l + stem_w * (0.04 + 0.03 * light)
+        dx_top = top_left_x - beak_l
+        dy_top = cap - beak_top_y
+
+        # Perpendicular-compensated vertical thickness along the sloped beak (zero neck pinching!)
+        theta = atan2(dy_top, dx_top)
+        cos_t = max(0.62, cos(theta))
+        v_thick_slope = beak_h / cos_t
+        tip_h = beak_h * (1.06 + 0.04 * light)
+        beak_bot_y = beak_top_y - tip_h
+        join_in_y = cap - v_thick_slope * (1.12 - 0.04 * heavy)
+        # Ensure clean vertical separation so underside never flattens or inverts at Black 900
+        join_in_y = min(join_in_y, cap - beak_h * 1.18)
+        join_in_y = max(join_in_y, beak_bot_y + 42.0)
+
+        # Clockwise outer contour (clean 14-point topology across every master!)
         pts: list[tuple[float, float]] = [
             (stem_r, cap),
             (stem_r, foot_h),
@@ -365,45 +390,44 @@ def build_footed_one(
         flgs = array("B", [1] * len(pts))
 
         # Underside curve of beak: (stem_l, join_in_y) -> (beak_l, beak_bot_y)
+        # Matched cubic curvature to the upper contour keeps optical stroke weight uniform from tip to stem!
         p0 = (stem_l, join_in_y)
         p3 = (beak_l, beak_bot_y)
-        dx = stem_l - beak_l
-        dy = join_in_y - beak_bot_y
-        p1 = (stem_l - 0.30 * dx, join_in_y - 0.52 * dy)
-        p2 = (beak_l + 0.42 * dx, beak_bot_y + 0.05 * dy)
+        dx_b = stem_l - beak_l
+        dy_b = join_in_y - beak_bot_y
+        p1 = (stem_l - 0.24 * dx_b, join_in_y - 0.34 * dy_b)
+        p2 = (beak_l + 0.44 * dx_b, beak_bot_y + 0.16 * dy_b)
         append_cubic_as_quads(pts, flgs, p0, p1, p2, p3, splits=1)
 
-        # Vertical left edge of beak tip
+        # Crisp left terminal cut of beak tip
         pts.append((beak_l, beak_top_y))
         flgs.append(1)
 
-        # Upper curve of beak: (beak_l, beak_top_y) -> (stem_l + 0.08*stem_w, cap)
+        # Upper curve of beak: (beak_l, beak_top_y) -> (top_left_x, cap)
         p0 = (beak_l, beak_top_y)
-        p3 = (stem_l + 0.08 * stem_w, cap)
-        dx = p3[0] - beak_l
-        dy = cap - beak_top_y
-        p1 = (beak_l + 0.48 * dx, beak_top_y + 0.14 * dy)
-        p2 = (p3[0] - 0.24 * dx, cap - 0.36 * dy)
+        p3 = (top_left_x, cap)
+        p1 = (beak_l + 0.44 * dx_top, beak_top_y + 0.18 * dy_top)
+        p2 = (top_left_x - 0.24 * dx_top, cap - 0.32 * dy_top)
         append_cubic_as_quads(pts, flgs, p0, p1, p2, p3, splits=1)
 
         if italic:
             sheared = [(x + (y - 745.0) * ITALIC_SHEAR, y) for x, y in pts]
             smin, smax = min(x for x, _ in sheared), max(x for x, _ in sheared)
-            # Center cleanly inside the actual target advance width (not Inter's old right-biased bbox!)
-            target_cx = (adv * 0.5 + 14.0) if not is_tf else ((src_xmin + src_xmax) * 0.5)
+            # Center sheared silhouette cleanly inside this master's real advance width
+            target_cx = adv * 0.5 + (8.0 if not is_tf else 0.0)
             shift = target_cx - (smin + smax) * 0.5
             pts = [(x + shift, y) for x, y in sheared]
 
         coords = GlyphCoordinates((otRound(x), otRound(y)) for x, y in pts)
         return coords, flgs, [len(coords) - 1]
 
-    # Set proportional `one` advance width cleanly so sidebearings match 0, 2, 5, 7
+    # Set proportional `one` default advance cleanly so sidebearings match 0, 2, 5, 7 across all weights
     for gname, is_tf in (("one", False), ("one.tf", True)):
         if gname not in font["glyf"]:
             continue
         if not is_tf:
             _, lsb = font["hmtx"][gname]
-            font["hmtx"][gname] = (prop_target_adv, lsb)
+            font["hmtx"][gname] = (prop_default_adv, lsb)
         refit_outline(font, gname, partial(_make_one, is_tf=is_tf))
         affected.add(gname)
     return affected

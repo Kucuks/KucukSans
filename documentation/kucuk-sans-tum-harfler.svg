@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1218" height="4317" viewBox="0 0 1218 4317" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif" fill-rule="nonzero">
-<title id="title">Kucuk Sans 1.000 · 400 ağırlık</title>
+<title id="title">Kucuk Sans 1.002 · 400 ağırlık</title>
 <desc id="description">Her glif kendi düzenlenebilir SVG yolu ve Unicode koduyla gösterilir.</desc>
 <rect x="0" y="0" width="1218" height="4317" rx="0" fill="#f5f6f3"/>
 <text x="24" y="42" fill="#202831" font-size="26" font-weight="650" text-anchor="start">Kucuk Sans · Harfler ve rakamlar</text>
-<text x="1194" y="42" fill="#55636c" font-size="13" font-weight="400" text-anchor="end">1.000</text>
+<text x="1194" y="42" fill="#55636c" font-size="13" font-weight="400" text-anchor="end">1.002</text>
 <text x="24" y="71" fill="#55636c" font-size="14" font-weight="400" text-anchor="start">902 harf · 400 ağırlık · 33 px</text>
 <text x="24" y="114" fill="#202831" font-size="16" font-weight="650" text-anchor="start">Türkçe ve temel Latin · 64</text>
 <g id="U-0041"><title>LATIN CAPITAL LETTER A</title>
@@ -4528,7 +4528,7 @@
 </g>
 <g id="U-0031"><title>DIGIT ONE</title>
 <rect x="89" y="4231" width="61" height="70" rx="5" fill="#fff"/>
-<path id="harf-0031" fill="#202831" d="M467 1490V150H569V0H192V150H301V1317Q275 1233 248.5 1171Q222 1109 184 1100V1251Q231 1276 261 1350.5Q291 1425 314 1490Z" transform="translate(113.43335 4274) scale(0.01611328 -0.01611328)"/>
+<path id="harf-0031" fill="#202831" d="M508 1490V165H705V0H124V165H340V1245Q299 1208 243.5 1162.5Q188 1117 114 1100V1270Q190 1299 247.5 1368Q305 1437 346 1490Z" transform="translate(112.90161 4274) scale(0.01611328 -0.01611328)"/>
 <text x="119.5" y="4296" fill="#55636c" font-size="9" font-weight="400" text-anchor="middle">U+0031</text>
 </g>
 <g id="U-0032"><title>DIGIT TWO</title>

@@ -4,20 +4,20 @@
   <outline>
     <contour>
       <point x="730" y="1490" type="line"/>
-      <point x="730" y="115" type="line"/>
-      <point x="808" y="115" type="line"/>
-      <point x="808" y="0" type="line"/>
-      <point x="521" y="0" type="line"/>
-      <point x="521" y="115" type="line"/>
-      <point x="604" y="115" type="line"/>
-      <point x="604" y="1358" type="line"/>
-      <point x="583" y="1271"/>
-      <point x="541" y="1142"/>
-      <point x="514" y="1134" type="qcurve"/>
-      <point x="514" y="1249" type="line"/>
-      <point x="550" y="1274"/>
-      <point x="596" y="1425"/>
-      <point x="614" y="1490" type="qcurve"/>
+      <point x="730" y="126" type="line"/>
+      <point x="931" y="126" type="line"/>
+      <point x="931" y="0" type="line"/>
+      <point x="383" y="0" type="line"/>
+      <point x="383" y="126" type="line"/>
+      <point x="604" y="126" type="line"/>
+      <point x="604" y="1304" type="line"/>
+      <point x="562" y="1261"/>
+      <point x="449" y="1156"/>
+      <point x="373" y="1136" type="qcurve"/>
+      <point x="373" y="1267" type="line"/>
+      <point x="451" y="1297"/>
+      <point x="567" y="1436"/>
+      <point x="610" y="1490" type="qcurve"/>
     </contour>
   </outline>
 </glyph>

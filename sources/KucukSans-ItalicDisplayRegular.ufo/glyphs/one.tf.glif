@@ -3,21 +3,21 @@
   <advance width="1314"/>
   <outline>
     <contour>
-      <point x="863" y="1490" type="line"/>
-      <point x="645" y="150" type="line"/>
-      <point x="746" y="150" type="line"/>
-      <point x="721" y="0" type="line"/>
-      <point x="345" y="0" type="line"/>
-      <point x="370" y="150" type="line"/>
-      <point x="478" y="150" type="line"/>
-      <point x="669" y="1317" type="line"/>
-      <point x="628" y="1233"/>
-      <point x="554" y="1109"/>
-      <point x="517" y="1100" type="qcurve"/>
-      <point x="542" y="1251" type="line"/>
-      <point x="592" y="1276"/>
-      <point x="677" y="1425"/>
-      <point x="710" y="1490" type="qcurve"/>
+      <point x="971" y="1490" type="line"/>
+      <point x="754" y="165" type="line"/>
+      <point x="950" y="165" type="line"/>
+      <point x="924" y="0" type="line"/>
+      <point x="343" y="0" type="line"/>
+      <point x="371" y="165" type="line"/>
+      <point x="587" y="165" type="line"/>
+      <point x="763" y="1245" type="line"/>
+      <point x="716" y="1208"/>
+      <point x="591" y="1117"/>
+      <point x="513" y="1100" type="qcurve"/>
+      <point x="541" y="1270" type="line"/>
+      <point x="623" y="1299"/>
+      <point x="760" y="1437"/>
+      <point x="810" y="1490" type="qcurve"/>
     </contour>
   </outline>
 </glyph>
