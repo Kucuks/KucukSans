@@ -1,6 +1,4 @@
-# Kucuk Sans
-
-<img src="documentation/kucuk-sans-logo.svg" width="64" height="64" alt="Curled cat symbol for Kucuk Sans">
+<h1><img src="documentation/kucuk-sans-logo.svg" width="408" height="64" alt="Kucuk Sans"></h1>
 
 **A variable sans serif for reading on screens.** Kucuk Sans pairs compact letterforms with open counters, a true italic, and Turkish letters designed to sit naturally in the alphabet.
 
