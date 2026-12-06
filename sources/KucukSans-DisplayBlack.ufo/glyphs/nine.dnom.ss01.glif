@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nine.dnom.ss01" format="2">
+  <advance width="747"/>
+  <outline>
+    <contour>
+      <point x="365" y="853" type="qcurve"/>
+      <point x="464" y="853"/>
+      <point x="615" y="778"/>
+      <point x="702" y="646"/>
+      <point x="702" y="560" type="qcurve"/>
+      <point x="702" y="487"/>
+      <point x="650" y="360"/>
+      <point x="609" y="295" type="qcurve"/>
+      <point x="419" y="0" type="line"/>
+      <point x="166" y="0" type="line"/>
+      <point x="398" y="365" type="line"/>
+      <point x="458" y="365" type="line"/>
+      <point x="443" y="343"/>
+      <point x="381" y="289"/>
+      <point x="316" y="289" type="qcurve"/>
+      <point x="232" y="289"/>
+      <point x="110" y="354"/>
+      <point x="44" y="476"/>
+      <point x="44" y="559" type="qcurve"/>
+      <point x="44" y="689"/>
+      <point x="224" y="853"/>
+    </contour>
+    <contour>
+      <point x="374" y="672" type="qcurve"/>
+      <point x="328" y="672"/>
+      <point x="268" y="609"/>
+      <point x="268" y="559" type="qcurve"/>
+      <point x="268" y="510"/>
+      <point x="328" y="446"/>
+      <point x="374" y="446" type="qcurve"/>
+      <point x="419" y="446"/>
+      <point x="478" y="510"/>
+      <point x="478" y="559" type="qcurve"/>
+      <point x="478" y="609"/>
+      <point x="419" y="672"/>
+    </contour>
+  </outline>
+</glyph>

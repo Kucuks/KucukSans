@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="two.numr" format="2">
+  <advance width="694"/>
+  <anchor x="515" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="two.dnom" xOffset="119" yOffset="723"/>
+  </outline>
+</glyph>

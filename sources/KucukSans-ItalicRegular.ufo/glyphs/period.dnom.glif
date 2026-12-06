@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period.dnom" format="2">
+  <advance width="475"/>
+  <outline>
+    <contour>
+      <point x="152" y="-10" type="qcurve"/>
+      <point x="107" y="-10"/>
+      <point x="48" y="58"/>
+      <point x="56" y="107" type="qcurve"/>
+      <point x="63" y="149"/>
+      <point x="130" y="205"/>
+      <point x="170" y="205" type="qcurve"/>
+      <point x="217" y="205"/>
+      <point x="273" y="136"/>
+      <point x="266" y="90" type="qcurve"/>
+      <point x="260" y="49"/>
+      <point x="195" y="-10"/>
+    </contour>
+  </outline>
+</glyph>

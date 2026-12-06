@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04B3" format="2">
+  <advance width="1095"/>
+  <anchor x="431" y="0" name="anchor_1_0"/>
+  <anchor x="604" y="1056" name="anchor_5_0"/>
+  <outline>
+    <component base="x"/>
+    <component base="_part.cyrtic" xOffset="797"/>
+  </outline>
+</glyph>

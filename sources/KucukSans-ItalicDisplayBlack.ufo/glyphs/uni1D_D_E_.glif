@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DDE" format="2">
+  <outline>
+    <contour>
+      <point x="-303" y="1344" type="line"/>
+      <point x="-327" y="1202" type="line"/>
+      <point x="-641" y="1202" type="line"/>
+      <point x="-618" y="1344" type="line"/>
+    </contour>
+    <contour>
+      <point x="-472" y="1798" type="line"/>
+      <point x="-569" y="1202" type="line"/>
+      <point x="-746" y="1202" type="line"/>
+      <point x="-649" y="1798" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotedblbase.ss08" format="2">
+  <advance width="731"/>
+  <outline>
+    <component base="comma.ss07" xOffset="-60"/>
+    <component base="comma.ss07" xOffset="232"/>
+  </outline>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveinvcomb" format="2">
+  <advance width="840"/>
+  <anchor x="420" y="1575" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="420" y="1583" type="qcurve"/>
+      <point x="507" y="1583"/>
+      <point x="642" y="1503"/>
+      <point x="721" y="1367"/>
+      <point x="721" y="1282" type="qcurve"/>
+      <point x="591" y="1282" type="line"/>
+      <point x="591" y="1356"/>
+      <point x="488" y="1449"/>
+      <point x="420" y="1449" type="qcurve"/>
+      <point x="352" y="1449"/>
+      <point x="249" y="1356"/>
+      <point x="249" y="1282" type="qcurve"/>
+      <point x="119" y="1282" type="line"/>
+      <point x="119" y="1367"/>
+      <point x="198" y="1503"/>
+      <point x="334" y="1583"/>
+    </contour>
+  </outline>
+</glyph>

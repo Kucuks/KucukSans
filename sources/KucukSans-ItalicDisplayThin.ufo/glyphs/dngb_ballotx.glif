@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dngb_ballotx" format="2">
+  <advance width="1666"/>
+  <unicode hex="2717"/>
+  <outline>
+    <contour>
+      <point x="383" y="262" type="line"/>
+      <point x="357" y="294" type="line"/>
+      <point x="1338" y="1144" type="line"/>
+      <point x="1368" y="1112" type="line"/>
+    </contour>
+    <contour>
+      <point x="1196" y="262" type="line"/>
+      <point x="491" y="1112" type="line"/>
+      <point x="530" y="1144" type="line"/>
+      <point x="1233" y="294" type="line"/>
+    </contour>
+  </outline>
+</glyph>

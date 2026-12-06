@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Fturn" format="2">
+  <advance width="1191"/>
+  <anchor x="574" y="0" name="anchor_1_0"/>
+  <anchor x="890" y="1490" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="1092" y="1490" type="line"/>
+      <point x="1092" y="0" type="line"/>
+      <point x="56" y="0" type="line"/>
+      <point x="56" y="326" type="line"/>
+      <point x="693" y="326" type="line"/>
+      <point x="693" y="662" type="line"/>
+      <point x="120" y="662" type="line"/>
+      <point x="120" y="980" type="line"/>
+      <point x="693" y="980" type="line"/>
+      <point x="693" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

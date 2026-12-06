@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0259" format="2">
+  <advance width="1195"/>
+  <anchor x="499" y="0" name="anchor_1_0"/>
+  <anchor x="653" y="1056" name="anchor_2_0"/>
+  <anchor x="72" y="696" name="anchor_4_0"/>
+  <anchor x="671" y="1056" name="anchor_5_0"/>
+  <outline>
+    <component base="eturn"/>
+  </outline>
+</glyph>

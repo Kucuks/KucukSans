@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l.sups" format="2">
+  <advance width="409"/>
+  <unicode hex="02E1"/>
+  <anchor x="257" y="854" name="anchor_1_0"/>
+  <anchor x="395" y="1696" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="527" y="1696" type="line"/>
+      <point x="389" y="854" type="line"/>
+      <point x="125" y="854" type="line"/>
+      <point x="263" y="1696" type="line"/>
+    </contour>
+  </outline>
+</glyph>

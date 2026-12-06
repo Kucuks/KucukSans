@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aacute" format="2">
+  <advance width="1154"/>
+  <unicode hex="00E1"/>
+  <anchor x="471" y="0" name="anchor_1_0"/>
+  <anchor x="937" y="0" name="anchor_4_0"/>
+  <anchor x="723" y="1515" name="anchor_5_0"/>
+  <outline>
+    <component base="a"/>
+    <component base="acutecomb" xOffset="435"/>
+  </outline>
+</glyph>

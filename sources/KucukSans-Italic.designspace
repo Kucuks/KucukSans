@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="opsz" name="Optical Size" minimum="14" maximum="32" default="14">
+      <labels>
+        <label uservalue="14" name="14pt" elidable="true"/>
+        <label uservalue="28" name="28pt"/>
+      </labels>
+    </axis>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400">
+      <map input="100" output="100"/>
+      <map input="400" output="400"/>
+      <map input="500" output="490"/>
+      <map input="600" output="580"/>
+      <map input="700" output="670"/>
+      <map input="800" output="780"/>
+      <map input="900" output="900"/>
+      <labels>
+        <label uservalue="100" name="Thin"/>
+        <label uservalue="200" name="ExtraLight"/>
+        <label uservalue="300" name="Light"/>
+        <label uservalue="400" name="Regular" elidable="true" linkeduservalue="700"/>
+        <label uservalue="500" name="Medium"/>
+        <label uservalue="600" name="SemiBold"/>
+        <label uservalue="700" name="Bold"/>
+        <label uservalue="800" name="ExtraBold"/>
+        <label uservalue="900" name="Black"/>
+      </labels>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="KucukSans-ItalicThin.ufo" name="KucukSans ItalicThin" familyname="Kucuk Sans" stylename="Thin Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicRegular.ufo" name="KucukSans ItalicRegular" familyname="Kucuk Sans" stylename="Italic">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicRegular.ufo" name="KucukSans ItalicRegular wght200" familyname="Kucuk Sans" stylename="Italic wght200" layer="wght200">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicRegular.ufo" name="KucukSans ItalicRegular wght300" familyname="Kucuk Sans" stylename="Italic wght300" layer="wght300">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicRegular.ufo" name="KucukSans ItalicRegular wght500" familyname="Kucuk Sans" stylename="Italic wght500" layer="wght500">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="490"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicRegular.ufo" name="KucukSans ItalicRegular wght600" familyname="Kucuk Sans" stylename="Italic wght600" layer="wght600">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="580"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicRegular.ufo" name="KucukSans ItalicRegular wght700" familyname="Kucuk Sans" stylename="Italic wght700" layer="wght700">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="670"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicRegular.ufo" name="KucukSans ItalicRegular wght800" familyname="Kucuk Sans" stylename="Italic wght800" layer="wght800">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="780"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicBlack.ufo" name="KucukSans ItalicBlack" familyname="Kucuk Sans" stylename="Black Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicDisplayThin.ufo" name="KucukSans ItalicDisplayThin" familyname="Kucuk Sans" stylename="DisplayThin Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="32"/>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicDisplayRegular.ufo" name="KucukSans ItalicDisplayRegular" familyname="Kucuk Sans" stylename="DisplayRegular Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="32"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicDisplayRegular.ufo" name="KucukSans ItalicDisplayRegular wght200" familyname="Kucuk Sans" stylename="DisplayRegular Italic wght200" layer="wght200">
+      <location>
+        <dimension name="Optical Size" xvalue="32"/>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicDisplayRegular.ufo" name="KucukSans ItalicDisplayRegular wght300" familyname="Kucuk Sans" stylename="DisplayRegular Italic wght300" layer="wght300">
+      <location>
+        <dimension name="Optical Size" xvalue="32"/>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicDisplayRegular.ufo" name="KucukSans ItalicDisplayRegular wght500" familyname="Kucuk Sans" stylename="DisplayRegular Italic wght500" layer="wght500">
+      <location>
+        <dimension name="Optical Size" xvalue="32"/>
+        <dimension name="Weight" xvalue="490"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicDisplayRegular.ufo" name="KucukSans ItalicDisplayRegular wght600" familyname="Kucuk Sans" stylename="DisplayRegular Italic wght600" layer="wght600">
+      <location>
+        <dimension name="Optical Size" xvalue="32"/>
+        <dimension name="Weight" xvalue="580"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicDisplayRegular.ufo" name="KucukSans ItalicDisplayRegular wght700" familyname="Kucuk Sans" stylename="DisplayRegular Italic wght700" layer="wght700">
+      <location>
+        <dimension name="Optical Size" xvalue="32"/>
+        <dimension name="Weight" xvalue="670"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicDisplayRegular.ufo" name="KucukSans ItalicDisplayRegular wght800" familyname="Kucuk Sans" stylename="DisplayRegular Italic wght800" layer="wght800">
+      <location>
+        <dimension name="Optical Size" xvalue="32"/>
+        <dimension name="Weight" xvalue="780"/>
+      </location>
+    </source>
+    <source filename="KucukSans-ItalicDisplayBlack.ufo" name="KucukSans ItalicDisplayBlack" familyname="Kucuk Sans" stylename="DisplayBlack Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="32"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Kucuk Sans Thin Italic" familyname="Kucuk Sans" stylename="Thin Italic" postscriptfontname="KucukSans-ThinItalic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Kucuk Sans ExtraLight Italic" familyname="Kucuk Sans" stylename="ExtraLight Italic" postscriptfontname="KucukSans-ExtraLightItalic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance name="Kucuk Sans Light Italic" familyname="Kucuk Sans" stylename="Light Italic" postscriptfontname="KucukSans-LightItalic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="Kucuk Sans Italic" familyname="Kucuk Sans" stylename="Italic" postscriptfontname="KucukSans-Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Kucuk Sans Medium Italic" familyname="Kucuk Sans" stylename="Medium Italic" postscriptfontname="KucukSans-MediumItalic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="490"/>
+      </location>
+    </instance>
+    <instance name="Kucuk Sans SemiBold Italic" familyname="Kucuk Sans" stylename="SemiBold Italic" postscriptfontname="KucukSans-SemiBoldItalic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="580"/>
+      </location>
+    </instance>
+    <instance name="Kucuk Sans Bold Italic" familyname="Kucuk Sans" stylename="Bold Italic" postscriptfontname="KucukSans-BoldItalic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="670"/>
+      </location>
+    </instance>
+    <instance name="Kucuk Sans ExtraBold Italic" familyname="Kucuk Sans" stylename="ExtraBold Italic" postscriptfontname="KucukSans-ExtraBoldItalic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="780"/>
+      </location>
+    </instance>
+    <instance name="Kucuk Sans Black Italic" familyname="Kucuk Sans" stylename="Black Italic" postscriptfontname="KucukSans-BlackItalic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

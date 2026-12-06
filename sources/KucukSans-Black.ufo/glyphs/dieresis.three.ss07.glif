@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis.three.ss07" format="2">
+  <advance width="1780"/>
+  <anchor x="891" y="1586" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="274" y="1256" type="line"/>
+      <point x="274" y="1586" type="line"/>
+      <point x="593" y="1586" type="line"/>
+      <point x="593" y="1256" type="line"/>
+    </contour>
+    <contour>
+      <point x="731" y="1256" type="line"/>
+      <point x="731" y="1586" type="line"/>
+      <point x="1049" y="1586" type="line"/>
+      <point x="1049" y="1256" type="line"/>
+    </contour>
+    <contour>
+      <point x="1187" y="1256" type="line"/>
+      <point x="1187" y="1586" type="line"/>
+      <point x="1506" y="1586" type="line"/>
+      <point x="1506" y="1256" type="line"/>
+    </contour>
+  </outline>
+</glyph>

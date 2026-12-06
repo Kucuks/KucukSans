@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04A4" format="2">
+  <advance width="2043"/>
+  <anchor x="654" y="0" name="anchor_1_0"/>
+  <anchor x="204" y="0" name="anchor_2_0"/>
+  <anchor x="898" y="1490" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="2156" y="1490" type="line"/>
+      <point x="2102" y="1164" type="line"/>
+      <point x="1454" y="1164" type="line"/>
+      <point x="1169" y="1490" type="line"/>
+    </contour>
+    <contour>
+      <point x="-2" y="0" type="line"/>
+      <point x="242" y="1490" type="line"/>
+      <point x="653" y="1490" type="line"/>
+      <point x="561" y="933" type="line"/>
+      <point x="1051" y="933" type="line"/>
+      <point x="1142" y="1490" type="line"/>
+      <point x="1554" y="1490" type="line"/>
+      <point x="1310" y="0" type="line"/>
+      <point x="898" y="0" type="line"/>
+      <point x="994" y="581" type="line"/>
+      <point x="504" y="581" type="line"/>
+      <point x="409" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

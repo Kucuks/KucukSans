@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessi.double" format="2">
+  <advance width="632"/>
+  <anchor x="398" y="1056" name="anchor_5_0"/>
+  <outline>
+    <component base="dotlessi"/>
+    <component base="dotlessi" xOffset="312"/>
+  </outline>
+</glyph>

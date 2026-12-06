@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightLongArrow2" format="2">
+  <advance width="5374"/>
+  <unicode hex="1F852"/>
+  <outline>
+    <contour>
+      <point x="4469" y="0" type="line"/>
+      <point x="4377" y="112" type="line"/>
+      <point x="4908" y="572" type="line"/>
+      <point x="233" y="572" type="line"/>
+      <point x="260" y="732" type="line"/>
+      <point x="4935" y="732" type="line"/>
+      <point x="4553" y="1192" type="line"/>
+      <point x="4682" y="1304" type="line"/>
+      <point x="5220" y="652" type="line"/>
+    </contour>
+  </outline>
+</glyph>

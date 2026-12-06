@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.sups.ss01" format="2">
+  <advance width="538"/>
+  <outline>
+    <contour>
+      <point x="326" y="874" type="line"/>
+      <point x="418" y="1441" type="line"/>
+      <point x="428" y="1428" type="line"/>
+      <point x="399" y="1428"/>
+      <point x="342" y="1428"/>
+      <point x="280" y="1428"/>
+      <point x="237" y="1428" type="qcurve"/>
+      <point x="258" y="1557" type="line"/>
+      <point x="290" y="1557" type="line"/>
+      <point x="366" y="1557"/>
+      <point x="458" y="1620"/>
+      <point x="478" y="1685" type="qcurve"/>
+      <point x="624" y="1685" type="line"/>
+      <point x="491" y="874" type="line"/>
+    </contour>
+  </outline>
+</glyph>

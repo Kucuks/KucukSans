@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t.sc" format="2">
+  <advance width="954"/>
+  <unicode hex="1D1B"/>
+  <anchor x="568" y="1118" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="297" y="0" type="line"/>
+      <point x="454" y="952" type="line"/>
+      <point x="90" y="952" type="line"/>
+      <point x="117" y="1118" type="line"/>
+      <point x="1020" y="1118" type="line"/>
+      <point x="993" y="952" type="line"/>
+      <point x="631" y="952" type="line"/>
+      <point x="475" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

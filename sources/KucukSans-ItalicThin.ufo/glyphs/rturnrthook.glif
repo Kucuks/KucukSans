@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rturnrthook" format="2">
+  <advance width="669"/>
+  <anchor x="260" y="0" name="anchor_1_0"/>
+  <anchor x="537" y="1118" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="444" y="-418" type="qcurve"/>
+      <point x="354" y="-418"/>
+      <point x="279" y="-322"/>
+      <point x="295" y="-220" type="qcurve"/>
+      <point x="331" y="0" type="line"/>
+      <point x="377" y="0" type="line"/>
+      <point x="341" y="-220" type="line"/>
+      <point x="328" y="-302"/>
+      <point x="381" y="-372"/>
+      <point x="452" y="-372" type="qcurve"/>
+      <point x="464" y="-372"/>
+      <point x="504" y="-372"/>
+      <point x="523" y="-372" type="qcurve"/>
+      <point x="516" y="-418" type="line"/>
+      <point x="505" y="-418"/>
+      <point x="479" y="-418"/>
+      <point x="453" y="-418"/>
+    </contour>
+    <contour>
+      <point x="560" y="1118" type="line"/>
+      <point x="377" y="0" type="line"/>
+      <point x="331" y="0" type="line"/>
+      <point x="360" y="178" type="line"/>
+      <point x="354" y="178" type="line"/>
+      <point x="300" y="91"/>
+      <point x="106" y="-14"/>
+      <point x="-7" y="-14" type="qcurve"/>
+      <point x="-15" y="-14"/>
+      <point x="-22" y="-14"/>
+      <point x="-30" y="-14" type="qcurve"/>
+      <point x="-24" y="32" type="line"/>
+      <point x="-19" y="32"/>
+      <point x="-9" y="32"/>
+      <point x="0" y="32" type="qcurve"/>
+      <point x="97" y="32"/>
+      <point x="264" y="119"/>
+      <point x="375" y="271"/>
+      <point x="391" y="368" type="qcurve"/>
+      <point x="514" y="1118" type="line"/>
+    </contour>
+  </outline>
+</glyph>

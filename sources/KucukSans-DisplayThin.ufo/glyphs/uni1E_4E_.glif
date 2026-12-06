@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E4E" format="2">
+  <advance width="1394"/>
+  <anchor x="698" y="0" name="anchor_1_0"/>
+  <anchor x="1306" y="744" name="anchor_4_0"/>
+  <anchor x="698" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="O"/>
+    <component base="tildedieresiscomb.lc" xOffset="251" yOffset="434"/>
+  </outline>
+</glyph>

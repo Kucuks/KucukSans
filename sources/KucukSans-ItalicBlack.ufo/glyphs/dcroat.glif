@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcroat" format="2">
+  <advance width="1316"/>
+  <unicode hex="0111"/>
+  <anchor x="590" y="0" name="anchor_1_0"/>
+  <anchor x="604" y="1304" name="anchor_5_0"/>
+  <outline>
+    <component base="d"/>
+    <component base="crossbar" xOffset="503" yOffset="559"/>
+  </outline>
+</glyph>

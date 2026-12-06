@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gamma1" format="2">
+  <advance width="1223"/>
+  <outline>
+    <contour>
+      <point x="150" y="1490" type="line"/>
+      <point x="343" y="1490" type="line"/>
+      <point x="648" y="282" type="line"/>
+      <point x="682" y="149"/>
+      <point x="739" y="-30"/>
+      <point x="767" y="-151"/>
+      <point x="759" y="-198" type="qcurve"/>
+      <point x="747" y="-276"/>
+      <point x="665" y="-385"/>
+      <point x="536" y="-442"/>
+      <point x="452" y="-442" type="qcurve"/>
+      <point x="328" y="-442"/>
+      <point x="206" y="-316"/>
+      <point x="226" y="-198" type="qcurve"/>
+      <point x="230" y="-168"/>
+      <point x="258" y="-103"/>
+      <point x="302" y="-24"/>
+      <point x="363" y="76"/>
+      <point x="441" y="202"/>
+      <point x="488" y="282" type="qcurve"/>
+      <point x="1193" y="1490" type="line"/>
+      <point x="1387" y="1490" type="line"/>
+      <point x="575" y="114" type="line"/>
+      <point x="525" y="30"/>
+      <point x="453" y="-88"/>
+      <point x="411" y="-169"/>
+      <point x="406" y="-198" type="qcurve"/>
+      <point x="401" y="-232"/>
+      <point x="440" y="-279"/>
+      <point x="479" y="-280" type="qcurve"/>
+      <point x="517" y="-279"/>
+      <point x="574" y="-230"/>
+      <point x="580" y="-198" type="qcurve"/>
+      <point x="584" y="-169"/>
+      <point x="570" y="-91"/>
+      <point x="537" y="27"/>
+      <point x="513" y="114" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

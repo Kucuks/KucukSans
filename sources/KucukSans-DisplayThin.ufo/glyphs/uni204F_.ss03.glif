@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni204F.ss03" format="2">
+  <advance width="405"/>
+  <outline>
+    <contour>
+      <point x="221" y="-355" type="line"/>
+      <point x="209" y="-295"/>
+      <point x="186" y="-176"/>
+      <point x="163" y="-56"/>
+      <point x="151" y="3" type="qcurve"/>
+      <point x="142" y="48"/>
+      <point x="179" y="96"/>
+      <point x="209" y="96" type="qcurve"/>
+      <point x="235" y="96"/>
+      <point x="267" y="66"/>
+      <point x="267" y="42" type="qcurve"/>
+      <point x="267" y="20"/>
+      <point x="236" y="-12"/>
+      <point x="213" y="-12" type="qcurve"/>
+      <point x="192" y="-12"/>
+      <point x="168" y="20"/>
+      <point x="168" y="42" type="qcurve"/>
+      <point x="195" y="42" type="line"/>
+      <point x="195" y="35"/>
+      <point x="195" y="19"/>
+      <point x="195" y="11" type="qcurve"/>
+      <point x="206" y="-49"/>
+      <point x="230" y="-168"/>
+      <point x="252" y="-287"/>
+      <point x="263" y="-347" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="208" y="900" type="qcurve"/>
+      <point x="185" y="900"/>
+      <point x="152" y="932"/>
+      <point x="152" y="954" type="qcurve"/>
+      <point x="152" y="977"/>
+      <point x="185" y="1008"/>
+      <point x="207" y="1008" type="qcurve"/>
+      <point x="229" y="1008"/>
+      <point x="260" y="977"/>
+      <point x="260" y="955" type="qcurve"/>
+      <point x="260" y="932"/>
+      <point x="229" y="900"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jhookdblbar" format="2">
+  <advance width="536"/>
+  <outline>
+    <component base="integral"/>
+    <component base="crossbar" xOffset="-247" yOffset="-721"/>
+  </outline>
+</glyph>

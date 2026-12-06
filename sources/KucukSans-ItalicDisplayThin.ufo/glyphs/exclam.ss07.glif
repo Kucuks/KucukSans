@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam.ss07" format="2">
+  <advance width="377"/>
+  <outline>
+    <contour>
+      <point x="137" y="354" type="line"/>
+      <point x="323" y="1490" type="line"/>
+      <point x="369" y="1490" type="line"/>
+      <point x="183" y="354" type="line"/>
+    </contour>
+    <contour>
+      <point x="63" y="0" type="line"/>
+      <point x="77" y="80" type="line"/>
+      <point x="155" y="80" type="line"/>
+      <point x="142" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

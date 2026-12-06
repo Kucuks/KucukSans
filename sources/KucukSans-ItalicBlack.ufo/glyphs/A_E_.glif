@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AE" format="2">
+  <advance width="2148"/>
+  <unicode hex="00C6"/>
+  <anchor x="1493" y="1490" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="-42" y="0" type="line"/>
+      <point x="778" y="1490" type="line"/>
+      <point x="2192" y="1490" type="line"/>
+      <point x="2139" y="1164" type="line"/>
+      <point x="1477" y="1164" type="line"/>
+      <point x="1434" y="908" type="line"/>
+      <point x="2041" y="908" type="line"/>
+      <point x="1988" y="582" type="line"/>
+      <point x="1382" y="582" type="line"/>
+      <point x="1340" y="326" type="line"/>
+      <point x="1998" y="326" type="line"/>
+      <point x="1944" y="0" type="line"/>
+      <point x="887" y="0" type="line"/>
+      <point x="1064" y="1080" type="line"/>
+      <point x="963" y="1080" type="line"/>
+      <point x="399" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="359" y="286" type="line"/>
+      <point x="408" y="588" type="line"/>
+      <point x="1218" y="588" type="line"/>
+      <point x="1169" y="286" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FF9" format="2">
+  <advance width="1612"/>
+  <unicode hex="1FF9"/>
+  <anchor x="757" y="0" name="anchor_1_0"/>
+  <anchor x="1503" y="926" name="anchor_4_0"/>
+  <anchor x="1001" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="O" xOffset="88"/>
+    <component base="tonos.top" xOffset="-3" yOffset="-67"/>
+  </outline>
+</glyph>

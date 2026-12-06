@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>five</key>
+    <string>five.glif</string>
+    <key>one</key>
+    <string>one.glif</string>
+    <key>one.tf</key>
+    <string>one.tf.glif</string>
+    <key>two</key>
+    <string>two.glif</string>
+    <key>uni0306</key>
+    <string>uni0306.glif</string>
+    <key>uni0307</key>
+    <string>uni0307.glif</string>
+    <key>uni0308</key>
+    <string>uni0308.glif</string>
+    <key>uni0327</key>
+    <string>uni0327.glif</string>
+  </dict>
+</plist>

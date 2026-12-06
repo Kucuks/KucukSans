@@ -1,0 +1,94 @@
+# Google Fonts gftools-builder configuration for Kucuk Sans 1.000
+sources:
+  - KucukSans.designspace
+  - KucukSans-Italic.designspace
+familyName: "Kucuk Sans"
+axisOrder:
+  - opsz
+  - wght
+buildVariable: true
+buildStatic: false
+buildTTF: false
+buildOTF: false
+buildWebfont: true
+autohintTTF: false
+flattenComponents: false
+decomposeTransformedComponents: false
+cleanUp: true
+stat:
+  KucukSans[opsz,wght].ttf:
+    - name: Optical Size
+      tag: opsz
+      values:
+        - name: 14pt
+          value: 14
+          flags: 2
+        - name: 28pt
+          value: 28
+    - name: Weight
+      tag: wght
+      values:
+        - name: Thin
+          value: 100
+        - name: ExtraLight
+          value: 200
+        - name: Light
+          value: 300
+        - name: Regular
+          value: 400
+          linkedValue: 700
+          flags: 2
+        - name: Medium
+          value: 500
+        - name: SemiBold
+          value: 600
+        - name: Bold
+          value: 700
+        - name: ExtraBold
+          value: 800
+        - name: Black
+          value: 900
+    - name: Italic
+      tag: ital
+      values:
+        - name: Roman
+          value: 0
+          linkedValue: 1
+          flags: 2
+  KucukSans-Italic[opsz,wght].ttf:
+    - name: Optical Size
+      tag: opsz
+      values:
+        - name: 14pt
+          value: 14
+          flags: 2
+        - name: 28pt
+          value: 28
+    - name: Weight
+      tag: wght
+      values:
+        - name: Thin
+          value: 100
+        - name: ExtraLight
+          value: 200
+        - name: Light
+          value: 300
+        - name: Regular
+          value: 400
+          linkedValue: 700
+          flags: 2
+        - name: Medium
+          value: 500
+        - name: SemiBold
+          value: 600
+        - name: Bold
+          value: 700
+        - name: ExtraBold
+          value: 800
+        - name: Black
+          value: 900
+    - name: Italic
+      tag: ital
+      values:
+        - name: Italic
+          value: 1

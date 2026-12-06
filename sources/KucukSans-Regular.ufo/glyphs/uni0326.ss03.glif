@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0326.ss03" format="2">
+  <anchor x="282" y="0" name="_anchor_1_0"/>
+  <outline>
+    <contour>
+      <point x="210" y="-643" type="qcurve"/>
+      <point x="171" y="-560" type="line"/>
+      <point x="245" y="-520"/>
+      <point x="319" y="-418"/>
+      <point x="319" y="-309" type="qcurve"/>
+      <point x="319" y="-305"/>
+      <point x="319" y="-300"/>
+      <point x="319" y="-297" type="qcurve"/>
+      <point x="336" y="-297" type="line"/>
+      <point x="336" y="-327"/>
+      <point x="297" y="-383"/>
+      <point x="265" y="-383" type="qcurve"/>
+      <point x="219" y="-383"/>
+      <point x="155" y="-317"/>
+      <point x="155" y="-264" type="qcurve"/>
+      <point x="155" y="-210"/>
+      <point x="225" y="-143"/>
+      <point x="279" y="-143" type="qcurve"/>
+      <point x="341" y="-143"/>
+      <point x="415" y="-233"/>
+      <point x="415" y="-313" type="qcurve"/>
+      <point x="415" y="-443"/>
+      <point x="293" y="-603"/>
+    </contour>
+  </outline>
+</glyph>

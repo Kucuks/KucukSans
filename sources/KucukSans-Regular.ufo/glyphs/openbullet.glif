@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="openbullet" format="2">
+  <advance width="1148"/>
+  <unicode hex="25E6"/>
+  <outline>
+    <contour>
+      <point x="574" y="274" type="qcurve"/>
+      <point x="487" y="274"/>
+      <point x="343" y="360"/>
+      <point x="258" y="506"/>
+      <point x="258" y="594" type="qcurve"/>
+      <point x="258" y="682"/>
+      <point x="343" y="827"/>
+      <point x="487" y="914"/>
+      <point x="574" y="914" type="qcurve"/>
+      <point x="662" y="914"/>
+      <point x="805" y="827"/>
+      <point x="890" y="682"/>
+      <point x="890" y="594" type="qcurve"/>
+      <point x="890" y="506"/>
+      <point x="805" y="360"/>
+      <point x="662" y="274"/>
+    </contour>
+    <contour>
+      <point x="574" y="405" type="qcurve"/>
+      <point x="651" y="405"/>
+      <point x="761" y="515"/>
+      <point x="761" y="594" type="qcurve"/>
+      <point x="761" y="672"/>
+      <point x="651" y="783"/>
+      <point x="574" y="783" type="qcurve"/>
+      <point x="497" y="783"/>
+      <point x="387" y="672"/>
+      <point x="387" y="594" type="qcurve"/>
+      <point x="387" y="515"/>
+      <point x="497" y="405"/>
+    </contour>
+  </outline>
+</glyph>

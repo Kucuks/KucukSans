@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotdblsubcomb" format="2">
+  <advance width="1206"/>
+  <outline>
+    <component base="uni0308" xOffset="-283" yOffset="-1722"/>
+  </outline>
+</glyph>

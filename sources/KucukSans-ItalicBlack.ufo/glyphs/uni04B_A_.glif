@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04BA" format="2">
+  <advance width="1455"/>
+  <anchor x="632" y="0" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="873" y="987" type="qcurve"/>
+      <point x="1031" y="987"/>
+      <point x="1261" y="882"/>
+      <point x="1365" y="654"/>
+      <point x="1334" y="468" type="qcurve"/>
+      <point x="1257" y="0" type="line"/>
+      <point x="858" y="0" type="line"/>
+      <point x="928" y="428" type="line"/>
+      <point x="941" y="502"/>
+      <point x="919" y="609"/>
+      <point x="826" y="667"/>
+      <point x="731" y="667" type="qcurve"/>
+      <point x="632" y="667"/>
+      <point x="476" y="618"/>
+      <point x="430" y="591" type="qcurve"/>
+      <point x="465" y="801" type="line"/>
+      <point x="569" y="914"/>
+      <point x="755" y="987"/>
+    </contour>
+    <contour>
+      <point x="652" y="1490" type="line"/>
+      <point x="408" y="0" type="line"/>
+      <point x="9" y="0" type="line"/>
+      <point x="253" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

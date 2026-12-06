@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="two.subs" format="2">
+  <advance width="971"/>
+  <unicode hex="2082"/>
+  <anchor x="482" y="528" name="anchor_5_0"/>
+  <outline>
+    <component base="two.sups" xOffset="-197" yOffset="-1200"/>
+  </outline>
+</glyph>

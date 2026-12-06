@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lslash" format="2">
+  <advance width="1253"/>
+  <unicode hex="0141"/>
+  <anchor x="697" y="0" name="anchor_1_0"/>
+  <anchor x="395" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="L" xOffset="99"/>
+    <component base="slashshort.uc" yOffset="-43"/>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twodotenleader.ss07" format="2">
+  <advance width="800"/>
+  <outline>
+    <component base="period.ss07"/>
+    <component base="period.ss07" xOffset="395"/>
+  </outline>
+</glyph>

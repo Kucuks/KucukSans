@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threeeighths" format="2">
+  <advance width="1628"/>
+  <unicode hex="215C"/>
+  <anchor x="353" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="three.dnom" yOffset="723"/>
+    <component base="fraction" xOffset="666"/>
+    <component base="eight.dnom" xOffset="938"/>
+  </outline>
+</glyph>

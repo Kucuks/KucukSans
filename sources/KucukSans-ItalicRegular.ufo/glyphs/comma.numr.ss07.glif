@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="comma.numr.ss07" format="2">
+  <advance width="475"/>
+  <outline>
+    <component base="comma.dnom.ss07" xOffset="107" yOffset="650"/>
+  </outline>
+</glyph>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnsupcomb" format="2">
+  <anchor x="-426" y="1684" name="anchor_3_0"/>
+  <outline>
+    <contour>
+      <point x="-640" y="986" type="line"/>
+      <point x="-608" y="1170" type="line"/>
+      <point x="-597" y="1235"/>
+      <point x="-532" y="1378"/>
+      <point x="-431" y="1510"/>
+      <point x="-367" y="1560" type="qcurve"/>
+      <point x="-266" y="1484" type="line"/>
+      <point x="-323" y="1412"/>
+      <point x="-397" y="1260"/>
+      <point x="-412" y="1172" type="qcurve"/>
+      <point x="-444" y="986" type="line"/>
+    </contour>
+  </outline>
+</glyph>

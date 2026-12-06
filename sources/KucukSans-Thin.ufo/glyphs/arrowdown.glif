@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowdown" format="2">
+  <advance width="1698"/>
+  <unicode hex="2193"/>
+  <outline>
+    <contour>
+      <point x="1493" y="636" type="line"/>
+      <point x="849" y="-16" type="line"/>
+      <point x="205" y="636" type="line"/>
+      <point x="236" y="670" type="line"/>
+      <point x="679" y="222" type="line"/>
+      <point x="706" y="195"/>
+      <point x="761" y="133"/>
+      <point x="816" y="71"/>
+      <point x="842" y="41" type="qcurve"/>
+      <point x="833" y="41" type="line"/>
+      <point x="831" y="71"/>
+      <point x="828" y="135"/>
+      <point x="826" y="200"/>
+      <point x="826" y="230" type="qcurve"/>
+      <point x="826" y="1490" type="line"/>
+      <point x="872" y="1490" type="line"/>
+      <point x="872" y="230" type="line"/>
+      <point x="872" y="200"/>
+      <point x="871" y="135"/>
+      <point x="868" y="71"/>
+      <point x="866" y="41" type="qcurve"/>
+      <point x="858" y="41" type="line"/>
+      <point x="877" y="63"/>
+      <point x="918" y="110"/>
+      <point x="958" y="156"/>
+      <point x="999" y="201"/>
+      <point x="1020" y="222" type="qcurve"/>
+      <point x="1459" y="670" type="line"/>
+    </contour>
+  </outline>
+</glyph>

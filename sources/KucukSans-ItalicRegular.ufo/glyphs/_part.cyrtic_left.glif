@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.cyrtic_left" format="2">
+  <advance width="363"/>
+  <outline>
+    <contour>
+      <point x="90" y="-320" type="line"/>
+      <point x="-88" y="-320" type="line"/>
+      <point x="-10" y="166" type="line"/>
+      <point x="243" y="166" type="line"/>
+      <point x="216" y="0" type="line"/>
+      <point x="142" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

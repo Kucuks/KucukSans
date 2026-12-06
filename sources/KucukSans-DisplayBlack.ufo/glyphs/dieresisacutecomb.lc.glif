@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresisacutecomb.lc" format="2">
+  <advance width="1293"/>
+  <outline>
+    <contour>
+      <point x="862" y="1132" type="qcurve"/>
+      <point x="775" y="1132"/>
+      <point x="664" y="1238"/>
+      <point x="664" y="1321" type="qcurve"/>
+      <point x="664" y="1404"/>
+      <point x="775" y="1510"/>
+      <point x="862" y="1510" type="qcurve"/>
+      <point x="950" y="1510"/>
+      <point x="1060" y="1404"/>
+      <point x="1060" y="1321" type="qcurve"/>
+      <point x="1060" y="1238"/>
+      <point x="950" y="1132"/>
+    </contour>
+    <contour>
+      <point x="399" y="1132" type="qcurve"/>
+      <point x="312" y="1132"/>
+      <point x="200" y="1238"/>
+      <point x="200" y="1321" type="qcurve"/>
+      <point x="200" y="1404"/>
+      <point x="312" y="1510"/>
+      <point x="399" y="1510" type="qcurve"/>
+      <point x="487" y="1510"/>
+      <point x="599" y="1404"/>
+      <point x="599" y="1321" type="qcurve"/>
+      <point x="599" y="1238"/>
+      <point x="487" y="1132"/>
+    </contour>
+    <contour>
+      <point x="524" y="1552" type="line"/>
+      <point x="702" y="1845" type="line"/>
+      <point x="1030" y="1845" type="line"/>
+      <point x="758" y="1552" type="line"/>
+    </contour>
+  </outline>
+</glyph>

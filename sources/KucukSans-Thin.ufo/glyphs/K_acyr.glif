@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kacyr" format="2">
+  <advance width="1265"/>
+  <unicode hex="041A"/>
+  <anchor x="643" y="1490" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="234" y="0" type="line"/>
+      <point x="234" y="1490" type="line"/>
+      <point x="280" y="1490" type="line"/>
+      <point x="280" y="785" type="line"/>
+      <point x="552" y="785" type="line"/>
+      <point x="1115" y="1490" type="line"/>
+      <point x="1172" y="1490" type="line"/>
+      <point x="592" y="762" type="line"/>
+      <point x="1195" y="0" type="line"/>
+      <point x="1138" y="0" type="line"/>
+      <point x="552" y="739" type="line"/>
+      <point x="280" y="739" type="line"/>
+      <point x="280" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

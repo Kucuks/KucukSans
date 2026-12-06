@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="egrave" format="2">
+  <advance width="1189"/>
+  <unicode hex="00E8"/>
+  <anchor x="597" y="0" name="anchor_1_0"/>
+  <anchor x="606" y="0" name="anchor_2_0"/>
+  <anchor x="1140" y="345" name="anchor_4_0"/>
+  <anchor x="597" y="1507" name="anchor_5_0"/>
+  <outline>
+    <component base="e"/>
+    <component base="gravecomb" xOffset="118"/>
+  </outline>
+</glyph>

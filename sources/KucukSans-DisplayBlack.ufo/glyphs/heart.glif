@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="heart" format="2">
+  <advance width="2048"/>
+  <unicode hex="2665"/>
+  <outline>
+    <contour>
+      <point x="1024" y="-24" type="line"/>
+      <point x="285" y="724" type="line"/>
+      <point x="197" y="814"/>
+      <point x="138" y="1051"/>
+      <point x="197" y="1287"/>
+      <point x="285" y="1374" type="qcurve"/>
+      <point x="375" y="1463"/>
+      <point x="606" y="1522"/>
+      <point x="836" y="1463"/>
+      <point x="926" y="1374" type="qcurve"/>
+      <point x="1024" y="1278" type="line"/>
+      <point x="1121" y="1374" type="line"/>
+      <point x="1212" y="1463"/>
+      <point x="1442" y="1522"/>
+      <point x="1673" y="1463"/>
+      <point x="1762" y="1374" type="qcurve"/>
+      <point x="1849" y="1287"/>
+      <point x="1909" y="1051"/>
+      <point x="1850" y="814"/>
+      <point x="1761" y="724" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

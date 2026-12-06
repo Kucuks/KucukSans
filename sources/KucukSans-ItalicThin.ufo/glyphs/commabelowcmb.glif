@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commabelowcmb" format="2">
+  <unicode hex="0326"/>
+  <anchor x="-673" y="0" name="_anchor_1_0"/>
+  <outline>
+    <contour>
+      <point x="-672" y="-146" type="line"/>
+      <point x="-686" y="-228" type="line"/>
+      <point x="-693" y="-272"/>
+      <point x="-728" y="-359"/>
+      <point x="-784" y="-451"/>
+      <point x="-827" y="-504" type="qcurve"/>
+      <point x="-863" y="-478" type="line"/>
+      <point x="-816" y="-420"/>
+      <point x="-745" y="-299"/>
+      <point x="-732" y="-228" type="qcurve"/>
+      <point x="-718" y="-146" type="line"/>
+    </contour>
+  </outline>
+</glyph>

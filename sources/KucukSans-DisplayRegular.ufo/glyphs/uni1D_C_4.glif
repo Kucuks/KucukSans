@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DC4" format="2">
+  <anchor x="415" y="1056" name="_anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="689" y="1398" type="line"/>
+      <point x="689" y="1258" type="line"/>
+      <point x="143" y="1258" type="line"/>
+      <point x="143" y="1398" type="line"/>
+    </contour>
+    <contour>
+      <point x="344" y="1520" type="line"/>
+      <point x="482" y="1794" type="line"/>
+      <point x="674" y="1794" type="line"/>
+      <point x="484" y="1520" type="line"/>
+    </contour>
+  </outline>
+</glyph>

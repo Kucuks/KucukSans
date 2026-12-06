@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni20DB.ss07" format="2">
+  <outline>
+    <component base="period.ss07" xOffset="218" yOffset="1337"/>
+    <component base="period.ss07" xOffset="613" yOffset="1337"/>
+    <component base="period.ss07" xOffset="1008" yOffset="1337"/>
+  </outline>
+</glyph>

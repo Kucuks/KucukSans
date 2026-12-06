@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="X.squared" format="2">
+  <advance width="2804"/>
+  <unicode hex="1F147"/>
+  <anchor x="1307" y="-6" name="anchor_1_0"/>
+  <anchor x="1552" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="uni2B1C"/>
+    <component base="X" xOffset="601"/>
+  </outline>
+</glyph>

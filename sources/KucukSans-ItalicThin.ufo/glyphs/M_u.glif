@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Mu" format="2">
+  <advance width="1820"/>
+  <unicode hex="039C"/>
+  <anchor x="818" y="0" name="anchor_1_0"/>
+  <anchor x="1062" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="M"/>
+  </outline>
+</glyph>

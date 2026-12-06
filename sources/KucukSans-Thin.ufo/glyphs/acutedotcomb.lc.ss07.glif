@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutedotcomb.lc.ss07" format="2">
+  <advance width="362"/>
+  <outline>
+    <contour>
+      <point x="44" y="1254" type="line"/>
+      <point x="260" y="1536" type="line"/>
+      <point x="317" y="1536" type="line"/>
+      <point x="92" y="1254" type="line"/>
+    </contour>
+    <contour>
+      <point x="78" y="1616" type="line"/>
+      <point x="78" y="1731" type="line"/>
+      <point x="141" y="1731" type="line"/>
+      <point x="141" y="1616" type="line"/>
+    </contour>
+  </outline>
+</glyph>

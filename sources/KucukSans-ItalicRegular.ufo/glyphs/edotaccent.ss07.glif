@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="edotaccent.ss07" format="2">
+  <advance width="1175"/>
+  <anchor x="520" y="0" name="anchor_1_0"/>
+  <anchor x="515" y="0" name="anchor_2_0"/>
+  <anchor x="1023" y="261" name="anchor_4_0"/>
+  <anchor x="763" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="e"/>
+    <component base="uni0307.ss07" xOffset="360"/>
+  </outline>
+</glyph>

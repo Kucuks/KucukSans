@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="primerev" format="2">
+  <advance width="461"/>
+  <unicode hex="2035"/>
+  <outline>
+    <contour>
+      <point x="357" y="951" type="line"/>
+      <point x="226" y="951" type="line"/>
+      <point x="106" y="1490" type="line"/>
+      <point x="303" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

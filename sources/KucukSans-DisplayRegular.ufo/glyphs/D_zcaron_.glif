@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dzcaron_" format="2">
+  <advance width="2374"/>
+  <outline>
+    <component base="D"/>
+    <component base="z" xOffset="1395"/>
+    <component base="uni030C" xOffset="1482"/>
+  </outline>
+</glyph>

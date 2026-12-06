@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="comma.numr" format="2">
+  <advance width="478"/>
+  <outline>
+    <contour>
+      <point x="132" y="403" type="line"/>
+      <point x="230" y="853" type="line"/>
+      <point x="280" y="853" type="line"/>
+      <point x="172" y="403" type="line"/>
+    </contour>
+  </outline>
+</glyph>

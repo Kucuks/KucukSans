@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="three.squared" format="2">
+  <advance width="2804"/>
+  <anchor x="1545" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="uni2B1C"/>
+    <component base="three" xOffset="733"/>
+  </outline>
+</glyph>

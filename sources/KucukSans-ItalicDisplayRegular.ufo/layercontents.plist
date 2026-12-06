@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <array>
+    <array>
+      <string>public.default</string>
+      <string>glyphs</string>
+    </array>
+    <array>
+      <string>wght200</string>
+      <string>glyphs.wght200</string>
+    </array>
+    <array>
+      <string>wght300</string>
+      <string>glyphs.wght300</string>
+    </array>
+    <array>
+      <string>wght500</string>
+      <string>glyphs.wght500</string>
+    </array>
+    <array>
+      <string>wght600</string>
+      <string>glyphs.wght600</string>
+    </array>
+    <array>
+      <string>wght700</string>
+      <string>glyphs.wght700</string>
+    </array>
+    <array>
+      <string>wght800</string>
+      <string>glyphs.wght800</string>
+    </array>
+  </array>
+</plist>

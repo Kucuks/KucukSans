@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zrthook" format="2">
+  <advance width="1203"/>
+  <anchor x="608" y="0" name="anchor_1_0"/>
+  <anchor x="604" y="1118" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="1106" y="-441" type="qcurve"/>
+      <point x="897" y="-441"/>
+      <point x="689" y="-257"/>
+      <point x="689" y="-73" type="qcurve"/>
+      <point x="689" y="0" type="line"/>
+      <point x="1086" y="0" type="line"/>
+      <point x="1086" y="-73" type="line"/>
+      <point x="1086" y="-118"/>
+      <point x="1130" y="-153"/>
+      <point x="1188" y="-153" type="qcurve"/>
+      <point x="1216" y="-153"/>
+      <point x="1272" y="-148"/>
+      <point x="1301" y="-144" type="qcurve"/>
+      <point x="1301" y="-417" type="line"/>
+      <point x="1258" y="-429"/>
+      <point x="1160" y="-441"/>
+    </contour>
+    <contour>
+      <point x="117" y="0" type="line"/>
+      <point x="117" y="222" type="line"/>
+      <point x="600" y="806" type="line"/>
+      <point x="600" y="812" type="line"/>
+      <point x="133" y="812" type="line"/>
+      <point x="133" y="1118" type="line"/>
+      <point x="1068" y="1118" type="line"/>
+      <point x="1068" y="872" type="line"/>
+      <point x="629" y="312" type="line"/>
+      <point x="629" y="306" type="line"/>
+      <point x="1086" y="306" type="line"/>
+      <point x="1086" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

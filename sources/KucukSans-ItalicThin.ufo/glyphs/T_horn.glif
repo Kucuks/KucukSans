@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thorn" format="2">
+  <advance width="1205"/>
+  <unicode hex="00DE"/>
+  <outline>
+    <contour>
+      <point x="366" y="1490" type="line"/>
+      <point x="410" y="1490" type="line"/>
+      <point x="165" y="0" type="line"/>
+      <point x="123" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="329" y="1132" type="line"/>
+      <point x="706" y="1132" type="line"/>
+      <point x="844" y="1132"/>
+      <point x="1017" y="1028"/>
+      <point x="1087" y="853"/>
+      <point x="1070" y="748" type="qcurve"/>
+      <point x="1052" y="634"/>
+      <point x="931" y="459"/>
+      <point x="725" y="361"/>
+      <point x="580" y="360" type="qcurve"/>
+      <point x="202" y="360" type="line"/>
+      <point x="214" y="408" type="line"/>
+      <point x="591" y="408" type="line"/>
+      <point x="707" y="408"/>
+      <point x="887" y="483"/>
+      <point x="1004" y="633"/>
+      <point x="1023" y="744" type="qcurve"/>
+      <point x="1042" y="854"/>
+      <point x="972" y="1006"/>
+      <point x="810" y="1086"/>
+      <point x="694" y="1086" type="qcurve"/>
+      <point x="319" y="1086" type="line"/>
+    </contour>
+  </outline>
+</glyph>

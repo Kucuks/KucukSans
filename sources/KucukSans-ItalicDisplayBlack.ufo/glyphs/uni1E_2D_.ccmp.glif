@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E2D.ccmp" format="2">
+  <advance width="577"/>
+  <anchor x="202" y="0" name="anchor_1_0"/>
+  <anchor x="401" y="0" name="anchor_4_0"/>
+  <anchor x="375" y="1056" name="anchor_5_0"/>
+  <outline>
+    <component base="dotlessi"/>
+    <component base="tildecomb" xOffset="-488" yOffset="-1624"/>
+  </outline>
+</glyph>

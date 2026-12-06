@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildemidcomb" format="2">
+  <outline>
+    <component base="tildecomb" xOffset="-972" yOffset="-850"/>
+  </outline>
+</glyph>

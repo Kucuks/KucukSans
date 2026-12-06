@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="h.subs" format="2">
+  <advance width="772"/>
+  <unicode hex="2095"/>
+  <anchor x="386" y="-326" name="anchor_1_0"/>
+  <anchor x="180" y="-326" name="anchor_2_0"/>
+  <anchor x="180" y="486" name="anchor_5_0"/>
+  <outline>
+    <component base="h.sups" yOffset="-1200"/>
+  </outline>
+</glyph>

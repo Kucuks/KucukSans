@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="scaron" format="2">
+  <advance width="971"/>
+  <unicode hex="0161"/>
+  <anchor x="400" y="0" name="anchor_1_0"/>
+  <anchor x="407" y="0" name="anchor_2_0"/>
+  <anchor x="643" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="s"/>
+    <component base="uni030C" xOffset="86"/>
+  </outline>
+</glyph>

@@ -1,0 +1,4 @@
+# List of contributors to the Kucuk Sans project.
+
+Samed Kucuk <samedkucuk@outlook.com>
+Rasmus Andersson <https://rsms.me/>

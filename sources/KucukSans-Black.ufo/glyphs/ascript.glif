@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ascript" format="2">
+  <advance width="1316"/>
+  <anchor x="654" y="0" name="anchor_1_0"/>
+  <anchor x="1212" y="0" name="anchor_4_0"/>
+  <anchor x="668" y="1118" name="anchor_5_0"/>
+  <outline>
+    <component base="a.1"/>
+  </outline>
+</glyph>

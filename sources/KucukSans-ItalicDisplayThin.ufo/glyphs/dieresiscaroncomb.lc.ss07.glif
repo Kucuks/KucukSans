@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscaroncomb.lc.ss07" format="2">
+  <advance width="1066"/>
+  <outline>
+    <contour>
+      <point x="527" y="1794" type="line"/>
+      <point x="700" y="1559" type="line"/>
+      <point x="954" y="1794" type="line"/>
+      <point x="1012" y="1794" type="line"/>
+      <point x="1012" y="1793" type="line"/>
+      <point x="716" y="1520" type="line"/>
+      <point x="672" y="1520" type="line"/>
+      <point x="469" y="1793" type="line"/>
+      <point x="469" y="1794" type="line"/>
+    </contour>
+    <contour>
+      <point x="447" y="1291" type="line"/>
+      <point x="459" y="1364" type="line"/>
+      <point x="512" y="1364" type="line"/>
+      <point x="501" y="1291" type="line"/>
+    </contour>
+    <contour>
+      <point x="815" y="1291" type="line"/>
+      <point x="828" y="1364" type="line"/>
+      <point x="880" y="1364" type="line"/>
+      <point x="869" y="1291" type="line"/>
+    </contour>
+  </outline>
+</glyph>

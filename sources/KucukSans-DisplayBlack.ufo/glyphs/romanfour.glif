@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="romanfour" format="2">
+  <advance width="2097"/>
+  <unicode hex="2163"/>
+  <anchor x="497" y="0" name="anchor_4_0"/>
+  <outline>
+    <component base="I"/>
+    <component base="V" xOffset="568"/>
+  </outline>
+</glyph>

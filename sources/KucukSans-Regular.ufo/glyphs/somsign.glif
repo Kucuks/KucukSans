@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="somsign" format="2">
+  <advance width="1026"/>
+  <unicode hex="20C0"/>
+  <outline>
+    <contour>
+      <point x="108" y="155" type="line"/>
+      <point x="922" y="155" type="line"/>
+      <point x="922" y="0" type="line"/>
+      <point x="108" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="752" y="573" type="qcurve"/>
+      <point x="868" y="458" type="line"/>
+      <point x="807" y="399"/>
+      <point x="647" y="331"/>
+      <point x="554" y="331" type="qcurve"/>
+      <point x="433" y="331"/>
+      <point x="232" y="448"/>
+      <point x="113" y="646"/>
+      <point x="113" y="766" type="qcurve"/>
+      <point x="113" y="887"/>
+      <point x="232" y="1084"/>
+      <point x="433" y="1201"/>
+      <point x="554" y="1201" type="qcurve"/>
+      <point x="646" y="1201"/>
+      <point x="807" y="1133"/>
+      <point x="868" y="1074" type="qcurve"/>
+      <point x="753" y="958" type="line"/>
+      <point x="709" y="1000"/>
+      <point x="610" y="1041"/>
+      <point x="554" y="1041" type="qcurve"/>
+      <point x="478" y="1041"/>
+      <point x="353" y="967"/>
+      <point x="279" y="843"/>
+      <point x="279" y="766" type="qcurve"/>
+      <point x="279" y="690"/>
+      <point x="353" y="565"/>
+      <point x="478" y="491"/>
+      <point x="554" y="491" type="qcurve"/>
+      <point x="612" y="491"/>
+      <point x="710" y="532"/>
+    </contour>
+  </outline>
+</glyph>

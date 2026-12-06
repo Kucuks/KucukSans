@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="v.sups" format="2">
+  <advance width="776"/>
+  <unicode hex="1D5B"/>
+  <anchor x="387" y="916" name="anchor_1_0"/>
+  <anchor x="387" y="1499" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="360" y="916" type="line"/>
+      <point x="82" y="1499" type="line"/>
+      <point x="131" y="1499" type="line"/>
+      <point x="320" y="1110" type="line"/>
+      <point x="341" y="1066"/>
+      <point x="377" y="976"/>
+      <point x="396" y="932" type="qcurve"/>
+      <point x="380" y="932" type="line"/>
+      <point x="400" y="976"/>
+      <point x="433" y="1066"/>
+      <point x="455" y="1110" type="qcurve"/>
+      <point x="645" y="1499" type="line"/>
+      <point x="693" y="1499" type="line"/>
+      <point x="416" y="916" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni20F0" format="2">
+  <unicode hex="20F0"/>
+  <anchor x="-588" y="1304" name="_anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="-667" y="1256" type="line"/>
+      <point x="-659" y="1502" type="line"/>
+      <point x="-869" y="1374" type="line"/>
+      <point x="-950" y="1512" type="line"/>
+      <point x="-734" y="1632" type="line"/>
+      <point x="-950" y="1748" type="line"/>
+      <point x="-869" y="1890" type="line"/>
+      <point x="-661" y="1760" type="line"/>
+      <point x="-667" y="2008" type="line"/>
+      <point x="-507" y="2008" type="line"/>
+      <point x="-513" y="1760" type="line"/>
+      <point x="-306" y="1890" type="line"/>
+      <point x="-225" y="1748" type="line"/>
+      <point x="-438" y="1632" type="line"/>
+      <point x="-225" y="1516" type="line"/>
+      <point x="-306" y="1374" type="line"/>
+      <point x="-513" y="1502" type="line"/>
+      <point x="-507" y="1256" type="line"/>
+    </contour>
+  </outline>
+</glyph>

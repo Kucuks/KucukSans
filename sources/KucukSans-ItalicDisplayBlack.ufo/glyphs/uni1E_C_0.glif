@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1EC0" format="2">
+  <advance width="1283"/>
+  <unicode hex="1EC0"/>
+  <anchor x="568" y="0" name="anchor_1_0"/>
+  <anchor x="566" y="0" name="anchor_2_0"/>
+  <anchor x="1140" y="0" name="anchor_4_0"/>
+  <anchor x="939" y="2263" name="anchor_5_0"/>
+  <outline>
+    <component base="E"/>
+    <component base="circumflexgravecomb.cn" xOffset="295" yOffset="434"/>
+  </outline>
+</glyph>

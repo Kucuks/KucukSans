@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omicrontonos" format="2">
+  <advance width="1602"/>
+  <unicode hex="038C"/>
+  <anchor x="840" y="0" name="anchor_1_0"/>
+  <anchor x="1448" y="744" name="anchor_4_0"/>
+  <anchor x="840" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="O" xOffset="80"/>
+    <component base="tonos.top" xOffset="8" yOffset="-67"/>
+  </outline>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="largerighthook" format="2">
+  <advance width="1148"/>
+  <outline>
+    <contour>
+      <point x="361" y="-135" type="line"/>
+      <point x="361" y="217" type="line"/>
+      <point x="467" y="217" type="line"/>
+      <point x="558" y="217"/>
+      <point x="665" y="310"/>
+      <point x="665" y="389" type="qcurve"/>
+      <point x="665" y="468"/>
+      <point x="558" y="560"/>
+      <point x="467" y="560" type="qcurve"/>
+      <point x="377" y="560"/>
+      <point x="270" y="468"/>
+      <point x="270" y="389" type="qcurve"/>
+      <point x="68" y="389" type="line"/>
+      <point x="68" y="545"/>
+      <point x="174" y="785"/>
+      <point x="381" y="920"/>
+      <point x="531" y="920" type="qcurve"/>
+      <point x="680" y="920"/>
+      <point x="928" y="785"/>
+      <point x="1080" y="545"/>
+      <point x="1080" y="389" type="qcurve"/>
+      <point x="1080" y="233"/>
+      <point x="923" y="-3"/>
+      <point x="647" y="-135"/>
+      <point x="467" y="-135" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

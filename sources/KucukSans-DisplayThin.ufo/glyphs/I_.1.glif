@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="I.1" format="2">
+  <advance width="513"/>
+  <anchor x="254" y="0" name="anchor_1_0"/>
+  <anchor x="433" y="0" name="anchor_4_0"/>
+  <anchor x="254" y="1490" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="74" y="0" type="line"/>
+      <point x="74" y="46" type="line"/>
+      <point x="232" y="46" type="line"/>
+      <point x="232" y="1444" type="line"/>
+      <point x="74" y="1444" type="line"/>
+      <point x="74" y="1490" type="line"/>
+      <point x="437" y="1490" type="line"/>
+      <point x="437" y="1444" type="line"/>
+      <point x="277" y="1444" type="line"/>
+      <point x="277" y="46" type="line"/>
+      <point x="437" y="46" type="line"/>
+      <point x="437" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

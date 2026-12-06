@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seagullsubcomb" format="2">
+  <advance width="30"/>
+  <outline>
+    <contour>
+      <point x="-519" y="-350" type="qcurve"/>
+      <point x="-677" y="-350" type="line"/>
+      <point x="-678" y="-231"/>
+      <point x="-514" y="-94"/>
+      <point x="-393" y="-94" type="qcurve"/>
+      <point x="-272" y="-94"/>
+      <point x="-107" y="-231"/>
+      <point x="-107" y="-350" type="qcurve"/>
+      <point x="-266" y="-350" type="line"/>
+      <point x="-267" y="-288"/>
+      <point x="-333" y="-226"/>
+      <point x="-393" y="-226" type="qcurve"/>
+      <point x="-453" y="-226"/>
+      <point x="-520" y="-288"/>
+    </contour>
+    <contour>
+      <point x="-930" y="-350" type="qcurve"/>
+      <point x="-1087" y="-350" type="line"/>
+      <point x="-1088" y="-231"/>
+      <point x="-926" y="-94"/>
+      <point x="-803" y="-94" type="qcurve"/>
+      <point x="-683" y="-94"/>
+      <point x="-519" y="-231"/>
+      <point x="-519" y="-350" type="qcurve"/>
+      <point x="-677" y="-350" type="line"/>
+      <point x="-678" y="-288"/>
+      <point x="-744" y="-226"/>
+      <point x="-803" y="-226" type="qcurve"/>
+      <point x="-864" y="-226"/>
+      <point x="-931" y="-288"/>
+    </contour>
+  </outline>
+</glyph>

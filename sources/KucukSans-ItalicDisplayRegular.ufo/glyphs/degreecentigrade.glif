@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="degreecentigrade" format="2">
+  <advance width="2327"/>
+  <unicode hex="2103"/>
+  <anchor x="1523" y="0" name="anchor_2_0"/>
+  <anchor x="1766" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="degree"/>
+    <component base="C" xOffset="856"/>
+  </outline>
+</glyph>

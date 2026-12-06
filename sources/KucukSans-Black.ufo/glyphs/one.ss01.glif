@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.ss01" format="2">
+  <advance width="903"/>
+  <outline>
+    <contour>
+      <point x="405" y="0" type="line"/>
+      <point x="405" y="1061" type="line"/>
+      <point x="426" y="1047" type="line"/>
+      <point x="392" y="995"/>
+      <point x="280" y="935"/>
+      <point x="155" y="910"/>
+      <point x="97" y="910" type="qcurve"/>
+      <point x="97" y="1228" type="line"/>
+      <point x="115" y="1228" type="line"/>
+      <point x="200" y="1228"/>
+      <point x="344" y="1295"/>
+      <point x="445" y="1414"/>
+      <point x="465" y="1490" type="qcurve"/>
+      <point x="803" y="1490" type="line"/>
+      <point x="803" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

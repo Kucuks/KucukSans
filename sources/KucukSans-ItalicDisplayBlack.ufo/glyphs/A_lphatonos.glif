@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphatonos" format="2">
+  <advance width="1556"/>
+  <unicode hex="0386"/>
+  <anchor x="694" y="0" name="anchor_1_0"/>
+  <anchor x="1468" y="0" name="anchor_4_0"/>
+  <anchor x="938" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="A"/>
+    <component base="tonos.top" xOffset="-250" yOffset="-17"/>
+  </outline>
+</glyph>

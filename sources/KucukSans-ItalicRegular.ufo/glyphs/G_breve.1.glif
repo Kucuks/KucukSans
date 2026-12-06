@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gbreve.1" format="2">
+  <advance width="1528"/>
+  <anchor x="677" y="0" name="anchor_1_0"/>
+  <anchor x="997" y="1930" name="anchor_5_0"/>
+  <outline>
+    <component base="G.1"/>
+    <component base="uni0306" xOffset="445" yOffset="372"/>
+  </outline>
+</glyph>

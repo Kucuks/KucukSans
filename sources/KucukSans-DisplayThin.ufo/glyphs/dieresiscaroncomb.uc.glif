@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscaroncomb.uc" format="2">
+  <advance width="1065"/>
+  <outline>
+    <component base="dieresiscaroncomb.lc" yOffset="434"/>
+  </outline>
+</glyph>

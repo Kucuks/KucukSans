@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="comma.dnom.ss03" format="2">
+  <advance width="478"/>
+  <outline>
+    <contour>
+      <point x="211" y="-353" type="qcurve"/>
+      <point x="168" y="-345" type="line"/>
+      <point x="185" y="-256"/>
+      <point x="220" y="-76"/>
+      <point x="236" y="13" type="qcurve"/>
+      <point x="236" y="21"/>
+      <point x="236" y="37"/>
+      <point x="236" y="44" type="qcurve"/>
+      <point x="263" y="44" type="line"/>
+      <point x="263" y="22"/>
+      <point x="240" y="-10"/>
+      <point x="217" y="-10" type="qcurve"/>
+      <point x="196" y="-10"/>
+      <point x="164" y="22"/>
+      <point x="164" y="44" type="qcurve"/>
+      <point x="164" y="68"/>
+      <point x="197" y="98"/>
+      <point x="221" y="98" type="qcurve"/>
+      <point x="253" y="98"/>
+      <point x="289" y="50"/>
+      <point x="280" y="5" type="qcurve"/>
+      <point x="263" y="-84"/>
+      <point x="227" y="-264"/>
+    </contour>
+  </outline>
+</glyph>

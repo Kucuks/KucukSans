@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="semicolon.ss03" format="2">
+  <advance width="455"/>
+  <outline>
+    <component base="quoteright.ss03" xOffset="-218" yOffset="-1278"/>
+    <component base="period" xOffset="133" yOffset="784"/>
+  </outline>
+</glyph>

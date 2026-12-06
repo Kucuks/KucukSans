@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FDA.1" format="2">
+  <advance width="1290"/>
+  <anchor x="759" y="0" name="anchor_1_0"/>
+  <anchor x="1151" y="0" name="anchor_4_0"/>
+  <anchor x="1003" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="I.1" xOffset="395"/>
+    <component base="uni1FEF" xOffset="-144" yOffset="14"/>
+  </outline>
+</glyph>

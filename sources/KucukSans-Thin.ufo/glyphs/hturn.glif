@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturn" format="2">
+  <advance width="1191"/>
+  <anchor x="596" y="1118" name="anchor_1_0"/>
+  <anchor x="968" y="1118" name="anchor_2_0"/>
+  <anchor x="596" y="1118" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="946" y="368" type="qcurve"/>
+      <point x="946" y="1118" type="line"/>
+      <point x="991" y="1118" type="line"/>
+      <point x="991" y="-372" type="line"/>
+      <point x="946" y="-372" type="line"/>
+      <point x="946" y="240" type="line"/>
+      <point x="957" y="240" type="line"/>
+      <point x="922" y="112"/>
+      <point x="712" y="-16"/>
+      <point x="586" y="-16" type="qcurve"/>
+      <point x="473" y="-16"/>
+      <point x="299" y="81"/>
+      <point x="201" y="254"/>
+      <point x="201" y="368" type="qcurve"/>
+      <point x="201" y="1118" type="line"/>
+      <point x="246" y="1118" type="line"/>
+      <point x="246" y="368" type="line"/>
+      <point x="246" y="216"/>
+      <point x="435" y="30"/>
+      <point x="586" y="30" type="qcurve"/>
+      <point x="689" y="30"/>
+      <point x="851" y="117"/>
+      <point x="946" y="270"/>
+    </contour>
+  </outline>
+</glyph>

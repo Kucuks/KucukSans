@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicron" format="2">
+  <advance width="1055"/>
+  <unicode hex="03BF"/>
+  <anchor x="442" y="0" name="anchor_1_0"/>
+  <anchor x="984" y="528" name="anchor_4_0"/>
+  <anchor x="614" y="1056" name="anchor_5_0"/>
+  <outline>
+    <component base="o"/>
+  </outline>
+</glyph>

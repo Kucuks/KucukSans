@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni01D6" format="2">
+  <advance width="1117"/>
+  <anchor x="480" y="0" name="anchor_1_0"/>
+  <anchor x="900" y="0" name="anchor_4_0"/>
+  <anchor x="645" y="1056" name="anchor_5_0"/>
+  <outline>
+    <component base="u"/>
+    <component base="dieresismacroncomb.lc" xOffset="-7"/>
+  </outline>
+</glyph>

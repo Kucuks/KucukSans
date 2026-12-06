@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="carondot.lc.ss07" format="2">
+  <advance width="828"/>
+  <outline>
+    <contour>
+      <point x="427" y="1477" type="line"/>
+      <point x="540" y="1311" type="line"/>
+      <point x="709" y="1477" type="line"/>
+      <point x="879" y="1477" type="line"/>
+      <point x="879" y="1476" type="line"/>
+      <point x="605" y="1219" type="line"/>
+      <point x="441" y="1219" type="line"/>
+      <point x="259" y="1476" type="line"/>
+      <point x="259" y="1477" type="line"/>
+    </contour>
+    <contour>
+      <point x="477" y="1552" type="line"/>
+      <point x="509" y="1744" type="line"/>
+      <point x="688" y="1744" type="line"/>
+      <point x="657" y="1552" type="line"/>
+    </contour>
+  </outline>
+</glyph>

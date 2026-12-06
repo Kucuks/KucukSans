@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eturn" format="2">
+  <advance width="1183"/>
+  <anchor x="570" y="0" name="anchor_1_0"/>
+  <anchor x="574" y="0" name="anchor_2_0"/>
+  <anchor x="73" y="1490" name="anchor_4_0"/>
+  <anchor x="569" y="1490" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="1031" y="1490" type="line"/>
+      <point x="1031" y="0" type="line"/>
+      <point x="74" y="0" type="line"/>
+      <point x="74" y="160" type="line"/>
+      <point x="854" y="160" type="line"/>
+      <point x="854" y="647" type="line"/>
+      <point x="132" y="647" type="line"/>
+      <point x="132" y="807" type="line"/>
+      <point x="854" y="807" type="line"/>
+      <point x="854" y="1330" type="line"/>
+      <point x="74" y="1330" type="line"/>
+      <point x="74" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

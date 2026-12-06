@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Y.squared" format="2">
+  <advance width="2804"/>
+  <unicode hex="1F148"/>
+  <anchor x="1324" y="0" name="anchor_1_0"/>
+  <anchor x="1418" y="0" name="anchor_4_0"/>
+  <anchor x="1568" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="uni2B1C"/>
+    <component base="Y" xOffset="724"/>
+  </outline>
+</glyph>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexhookcomb.cn" format="2">
+  <advance width="706"/>
+  <outline>
+    <contour>
+      <point x="140" y="1191" type="line"/>
+      <point x="81" y="1191" type="line"/>
+      <point x="81" y="1192" type="line"/>
+      <point x="330" y="1465" type="line"/>
+      <point x="373" y="1465" type="line"/>
+      <point x="624" y="1192" type="line"/>
+      <point x="624" y="1191" type="line"/>
+      <point x="567" y="1191" type="line"/>
+      <point x="352" y="1426" type="line"/>
+    </contour>
+    <contour>
+      <point x="541" y="1490" type="line"/>
+      <point x="491" y="1490" type="line"/>
+      <point x="558" y="1586" type="line"/>
+      <point x="600" y="1650"/>
+      <point x="572" y="1718"/>
+      <point x="500" y="1718" type="qcurve"/>
+      <point x="397" y="1718" type="line"/>
+      <point x="397" y="1764" type="line"/>
+      <point x="500" y="1764" type="line"/>
+      <point x="566" y="1764"/>
+      <point x="636" y="1711"/>
+      <point x="636" y="1624"/>
+      <point x="598" y="1571" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

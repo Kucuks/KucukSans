@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni019A.ss02" format="2">
+  <advance width="901"/>
+  <anchor x="421" y="0" name="anchor_1_0"/>
+  <anchor x="610" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="l.ss02" xOffset="164"/>
+    <component base="crossbar" xOffset="-37" yOffset="43"/>
+  </outline>
+</glyph>

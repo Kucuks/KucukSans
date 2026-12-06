@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fiveeighths" format="2">
+  <advance width="1679"/>
+  <unicode hex="215D"/>
+  <outline>
+    <component base="five.dnom" xOffset="119" yOffset="723"/>
+    <component base="fraction" xOffset="681"/>
+    <component base="eight.dnom" xOffset="953"/>
+  </outline>
+</glyph>

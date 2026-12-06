@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lmidtilde.ss02" format="2">
+  <advance width="1028"/>
+  <anchor x="552" y="0" name="anchor_1_0"/>
+  <anchor x="496" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="l.ss02" xOffset="206"/>
+    <component base="_tildecross.cn" xOffset="17" yOffset="20"/>
+  </outline>
+</glyph>

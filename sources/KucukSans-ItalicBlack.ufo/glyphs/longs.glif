@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="longs" format="2">
+  <advance width="766"/>
+  <unicode hex="017F"/>
+  <anchor x="613" y="1538" name="anchor_5_0"/>
+  <outline>
+    <component base="_part.f_base" xOffset="-80"/>
+  </outline>
+</glyph>

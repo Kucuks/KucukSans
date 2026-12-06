@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omegatonos" format="2">
+  <advance width="1460"/>
+  <unicode hex="038F"/>
+  <anchor x="666" y="0" name="anchor_1_0"/>
+  <anchor x="910" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="uni03A9" xOffset="53"/>
+    <component base="tonos.top" xOffset="7"/>
+  </outline>
+</glyph>

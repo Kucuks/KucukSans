@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcrosstail" format="2">
+  <advance width="461"/>
+  <anchor x="233" y="-460" name="anchor_1_0"/>
+  <anchor x="241" y="0" name="anchor_4_0"/>
+  <anchor x="458" y="1467" name="anchor_5_0"/>
+  <outline>
+    <component base="jcrosstail.ccmp" xOffset="2"/>
+    <component base="uni0307" xOffset="122"/>
+  </outline>
+</glyph>

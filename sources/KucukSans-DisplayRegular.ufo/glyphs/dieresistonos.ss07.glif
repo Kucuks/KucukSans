@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresistonos.ss07" format="2">
+  <advance width="1307"/>
+  <anchor x="368" y="1490" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="278" y="1298" type="line"/>
+      <point x="278" y="1490" type="line"/>
+      <point x="458" y="1490" type="line"/>
+      <point x="458" y="1298" type="line"/>
+    </contour>
+    <contour>
+      <point x="848" y="1298" type="line"/>
+      <point x="848" y="1490" type="line"/>
+      <point x="1027" y="1490" type="line"/>
+      <point x="1027" y="1298" type="line"/>
+    </contour>
+    <contour>
+      <point x="570" y="1328" type="line"/>
+      <point x="607" y="1626" type="line"/>
+      <point x="776" y="1626" type="line"/>
+      <point x="688" y="1328" type="line"/>
+    </contour>
+  </outline>
+</glyph>

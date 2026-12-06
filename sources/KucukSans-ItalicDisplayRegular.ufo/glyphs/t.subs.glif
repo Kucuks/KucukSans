@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t.subs" format="2">
+  <advance width="508"/>
+  <unicode hex="209C"/>
+  <anchor x="152" y="-326" name="anchor_1_0"/>
+  <anchor x="171" y="-326" name="anchor_2_0"/>
+  <anchor x="217" y="406" name="anchor_5_0"/>
+  <outline>
+    <component base="t.sups" xOffset="-197" yOffset="-1200"/>
+  </outline>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quoteleft.ss03" format="2">
+  <advance width="482"/>
+  <outline>
+    <contour>
+      <point x="487" y="1525" type="qcurve"/>
+      <point x="517" y="1435" type="line"/>
+      <point x="458" y="1405"/>
+      <point x="376" y="1338"/>
+      <point x="324" y="1238"/>
+      <point x="311" y="1156" type="qcurve"/>
+      <point x="311" y="1154"/>
+      <point x="310" y="1150"/>
+      <point x="310" y="1148" type="qcurve"/>
+      <point x="286" y="1148" type="line"/>
+      <point x="291" y="1180"/>
+      <point x="343" y="1219"/>
+      <point x="380" y="1219" type="qcurve"/>
+      <point x="425" y="1219"/>
+      <point x="478" y="1150"/>
+      <point x="470" y="1098" type="qcurve"/>
+      <point x="462" y="1045"/>
+      <point x="377" y="974"/>
+      <point x="319" y="974" type="qcurve"/>
+      <point x="259" y="974"/>
+      <point x="192" y="1072"/>
+      <point x="208" y="1165" type="qcurve"/>
+      <point x="224" y="1260"/>
+      <point x="308" y="1400"/>
+      <point x="424" y="1497"/>
+    </contour>
+  </outline>
+</glyph>

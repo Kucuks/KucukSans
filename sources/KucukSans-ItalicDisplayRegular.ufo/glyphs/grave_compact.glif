@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="grave_compact" format="2">
+  <advance width="497"/>
+  <anchor x="491" y="1515" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="389" y="1241" type="line"/>
+      <point x="245" y="1515" type="line"/>
+      <point x="437" y="1515" type="line"/>
+      <point x="530" y="1241" type="line"/>
+    </contour>
+  </outline>
+</glyph>

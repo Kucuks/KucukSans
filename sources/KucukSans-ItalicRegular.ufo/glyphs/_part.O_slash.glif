@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.Oslash" format="2">
+  <advance width="1176"/>
+  <outline>
+    <contour>
+      <point x="41" y="-46" type="line"/>
+      <point x="-73" y="44" type="line"/>
+      <point x="1198" y="1536" type="line"/>
+      <point x="1310" y="1445" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1EED.1" format="2">
+  <advance width="1147"/>
+  <anchor x="532" y="0" name="anchor_1_0"/>
+  <anchor x="926" y="368" name="anchor_4_0"/>
+  <anchor x="532" y="1056" name="anchor_5_0"/>
+  <outline>
+    <component base="uhorn.1"/>
+    <component base="hookabovecomb" xOffset="307"/>
+  </outline>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Xi" format="2">
+  <advance width="1215"/>
+  <unicode hex="039E"/>
+  <outline>
+    <contour>
+      <point x="79" y="0" type="line"/>
+      <point x="79" y="160" type="line"/>
+      <point x="1137" y="160" type="line"/>
+      <point x="1137" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="160" y="683" type="line"/>
+      <point x="160" y="843" type="line"/>
+      <point x="1056" y="843" type="line"/>
+      <point x="1056" y="683" type="line"/>
+    </contour>
+    <contour>
+      <point x="87" y="1330" type="line"/>
+      <point x="87" y="1490" type="line"/>
+      <point x="1129" y="1490" type="line"/>
+      <point x="1129" y="1330" type="line"/>
+    </contour>
+  </outline>
+</glyph>

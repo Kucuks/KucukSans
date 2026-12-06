@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gcursive" format="2">
+  <advance width="1153"/>
+  <anchor x="406" y="-432" name="anchor_1_0"/>
+  <anchor x="637" y="1056" name="anchor_5_0"/>
+  <outline>
+    <component base="g"/>
+  </outline>
+</glyph>

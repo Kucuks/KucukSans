@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcaron" format="2">
+  <advance width="420"/>
+  <unicode hex="013E"/>
+  <anchor x="160" y="0" name="anchor_1_0"/>
+  <anchor x="159" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="l.plain"/>
+    <component base="commaaccentright.cn" xOffset="121"/>
+  </outline>
+</glyph>

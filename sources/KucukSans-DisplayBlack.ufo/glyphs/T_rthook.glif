@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Trthook" format="2">
+  <advance width="1338"/>
+  <anchor x="668" y="0" name="anchor_1_0"/>
+  <anchor x="670" y="0" name="anchor_2_0"/>
+  <anchor x="670" y="1490" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="862" y="-418" type="qcurve"/>
+      <point x="653" y="-418"/>
+      <point x="463" y="-228"/>
+      <point x="463" y="-38" type="qcurve"/>
+      <point x="463" y="200" type="line"/>
+      <point x="874" y="200" type="line"/>
+      <point x="874" y="-8" type="line"/>
+      <point x="874" y="-52"/>
+      <point x="917" y="-96"/>
+      <point x="958" y="-96" type="qcurve"/>
+      <point x="1003" y="-96"/>
+      <point x="1075" y="-96"/>
+      <point x="1091" y="-96" type="qcurve"/>
+      <point x="1091" y="-418" type="line"/>
+      <point x="1061" y="-418"/>
+      <point x="929" y="-418"/>
+    </contour>
+    <contour>
+      <point x="46" y="1138" type="line"/>
+      <point x="46" y="1490" type="line"/>
+      <point x="1292" y="1490" type="line"/>
+      <point x="1292" y="1138" type="line"/>
+      <point x="874" y="1138" type="line"/>
+      <point x="874" y="0" type="line"/>
+      <point x="463" y="0" type="line"/>
+      <point x="463" y="1138" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilon2" format="2">
+  <advance width="1577"/>
+  <outline>
+    <contour>
+      <point x="83" y="666" type="qcurve"/>
+      <point x="112" y="836"/>
+      <point x="287" y="1078"/>
+      <point x="415" y="1152" type="qcurve"/>
+      <point x="417" y="1164" type="line"/>
+      <point x="164" y="1164" type="line"/>
+      <point x="218" y="1490" type="line"/>
+      <point x="841" y="1490" type="line"/>
+      <point x="776" y="1082" type="line"/>
+      <point x="704" y="1056"/>
+      <point x="590" y="945"/>
+      <point x="513" y="794"/>
+      <point x="498" y="706" type="qcurve"/>
+      <point x="481" y="598"/>
+      <point x="534" y="430"/>
+      <point x="663" y="335"/>
+      <point x="755" y="334" type="qcurve"/>
+      <point x="850" y="335"/>
+      <point x="1010" y="430"/>
+      <point x="1119" y="598"/>
+      <point x="1137" y="706" type="qcurve"/>
+      <point x="1151" y="794"/>
+      <point x="1122" y="945"/>
+      <point x="1045" y="1056"/>
+      <point x="983" y="1082" type="qcurve"/>
+      <point x="1049" y="1490" type="line"/>
+      <point x="1672" y="1490" type="line"/>
+      <point x="1618" y="1164" type="line"/>
+      <point x="1365" y="1164" type="line"/>
+      <point x="1363" y="1152" type="line"/>
+      <point x="1469" y="1078"/>
+      <point x="1566" y="836"/>
+      <point x="1537" y="666" type="qcurve"/>
+      <point x="1513" y="516"/>
+      <point x="1365" y="265"/>
+      <point x="1140" y="81"/>
+      <point x="858" y="-20"/>
+      <point x="698" y="-20" type="qcurve"/>
+      <point x="538" y="-20"/>
+      <point x="289" y="81"/>
+      <point x="125" y="265"/>
+      <point x="59" y="516"/>
+    </contour>
+  </outline>
+</glyph>

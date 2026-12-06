@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni01D7" format="2">
+  <advance width="1433"/>
+  <anchor x="716" y="0" name="anchor_1_0"/>
+  <anchor x="1289" y="506" name="anchor_4_0"/>
+  <anchor x="716" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="U"/>
+    <component base="dieresisacutecomb.lc" xOffset="150" yOffset="434"/>
+  </outline>
+</glyph>

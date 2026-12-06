@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f.i" format="2">
+  <advance width="806"/>
+  <anchor x="399" y="0" name="anchor_1_0"/>
+  <anchor x="455" y="1552" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="200" y="0" type="line"/>
+      <point x="200" y="1150" type="line"/>
+      <point x="200" y="1288"/>
+      <point x="297" y="1470"/>
+      <point x="475" y="1560"/>
+      <point x="595" y="1560" type="qcurve"/>
+      <point x="639" y="1560"/>
+      <point x="724" y="1551"/>
+      <point x="775" y="1542" type="qcurve"/>
+      <point x="752" y="1247" type="line"/>
+      <point x="743" y="1250"/>
+      <point x="707" y="1254"/>
+      <point x="691" y="1254" type="qcurve"/>
+      <point x="635" y="1254"/>
+      <point x="596" y="1206"/>
+      <point x="596" y="1166" type="qcurve"/>
+      <point x="596" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="25" y="826" type="line"/>
+      <point x="46" y="1118" type="line"/>
+      <point x="1134" y="1118" type="line"/>
+      <point x="1134" y="826" type="line"/>
+    </contour>
+  </outline>
+</glyph>

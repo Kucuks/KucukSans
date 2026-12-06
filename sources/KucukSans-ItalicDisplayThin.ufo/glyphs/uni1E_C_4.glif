@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1EC4" format="2">
+  <advance width="1142"/>
+  <unicode hex="1EC4"/>
+  <anchor x="530" y="0" name="anchor_1_0"/>
+  <anchor x="527" y="0" name="anchor_2_0"/>
+  <anchor x="976" y="0" name="anchor_4_0"/>
+  <anchor x="774" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="E"/>
+    <component base="circumflextildecomb.cn" xOffset="332" yOffset="434"/>
+  </outline>
+</glyph>

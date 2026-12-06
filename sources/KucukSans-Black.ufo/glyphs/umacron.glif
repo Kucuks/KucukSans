@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="umacron" format="2">
+  <advance width="1324"/>
+  <unicode hex="016B"/>
+  <anchor x="679" y="0" name="anchor_1_0"/>
+  <anchor x="1220" y="0" name="anchor_4_0"/>
+  <anchor x="664" y="1532" name="anchor_5_0"/>
+  <outline>
+    <component base="u"/>
+    <component base="uni0304" xOffset="247"/>
+  </outline>
+</glyph>

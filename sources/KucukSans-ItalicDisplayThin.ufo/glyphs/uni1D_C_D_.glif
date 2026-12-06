@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DCD" format="2">
+  <outline>
+    <contour>
+      <point x="172" y="1518" type="line"/>
+      <point x="1084" y="1282" type="line"/>
+      <point x="1078" y="1254" type="line"/>
+      <point x="1038" y="1246" type="line"/>
+      <point x="152" y="1476" type="line"/>
+      <point x="-810" y="1246" type="line"/>
+      <point x="-859" y="1254" type="line"/>
+      <point x="-854" y="1282" type="line"/>
+      <point x="135" y="1518" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tau" format="2">
+  <advance width="1203"/>
+  <unicode hex="03A4"/>
+  <anchor x="513" y="0" name="anchor_1_0"/>
+  <anchor x="514" y="0" name="anchor_2_0"/>
+  <anchor x="757" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="T"/>
+  </outline>
+</glyph>

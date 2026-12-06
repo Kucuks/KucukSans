@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iota" format="2">
+  <advance width="693"/>
+  <unicode hex="03B9"/>
+  <anchor x="397" y="1118" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="411" y="-6" type="qcurve"/>
+      <point x="204" y="-6"/>
+      <point x="41" y="153"/>
+      <point x="69" y="326" type="qcurve"/>
+      <point x="198" y="1118" type="line"/>
+      <point x="595" y="1118" type="line"/>
+      <point x="471" y="364" type="line"/>
+      <point x="467" y="330"/>
+      <point x="498" y="294"/>
+      <point x="534" y="294" type="qcurve"/>
+      <point x="553" y="294"/>
+      <point x="577" y="297"/>
+      <point x="584" y="300" type="qcurve"/>
+      <point x="596" y="24" type="line"/>
+      <point x="571" y="15"/>
+      <point x="476" y="-6"/>
+    </contour>
+  </outline>
+</glyph>

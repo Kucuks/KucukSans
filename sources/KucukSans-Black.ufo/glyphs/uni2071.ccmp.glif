@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2071.ccmp" format="2">
+  <advance width="726"/>
+  <outline>
+    <contour>
+      <point x="487" y="1374" type="line"/>
+      <point x="487" y="562" type="line"/>
+      <point x="244" y="562" type="line"/>
+      <point x="244" y="1374" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="comma.dnom" format="2">
+  <advance width="613"/>
+  <outline>
+    <contour>
+      <point x="-55" y="-341" type="line"/>
+      <point x="103" y="192" type="line"/>
+      <point x="403" y="192" type="line"/>
+      <point x="151" y="-341" type="line"/>
+    </contour>
+  </outline>
+</glyph>

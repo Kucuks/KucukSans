@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ldot" format="2">
+  <advance width="1114"/>
+  <unicode hex="013F"/>
+  <anchor x="528" y="0" name="anchor_1_0"/>
+  <anchor x="705" y="847" name="anchor_5_0"/>
+  <outline>
+    <component base="L" xOffset="-6"/>
+    <component base="uni0307" xOffset="367" yOffset="-620"/>
+  </outline>
+</glyph>

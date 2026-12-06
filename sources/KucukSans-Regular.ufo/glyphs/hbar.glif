@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar" format="2">
+  <advance width="1206"/>
+  <unicode hex="0127"/>
+  <anchor x="603" y="0" name="anchor_1_0"/>
+  <anchor x="249" y="0" name="anchor_2_0"/>
+  <anchor x="250" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="h"/>
+    <component base="crossbar" xOffset="-129" yOffset="559"/>
+  </outline>
+</glyph>

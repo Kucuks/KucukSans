@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l.ss02" format="2">
+  <advance width="718"/>
+  <anchor x="359" y="0" name="anchor_1_0"/>
+  <anchor x="305" y="1490" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="495" y="-6" type="qcurve"/>
+      <point x="285" y="-6"/>
+      <point x="106" y="148"/>
+      <point x="106" y="326" type="qcurve"/>
+      <point x="106" y="1490" type="line"/>
+      <point x="503" y="1490" type="line"/>
+      <point x="503" y="354" type="line"/>
+      <point x="503" y="322"/>
+      <point x="546" y="289"/>
+      <point x="582" y="289" type="qcurve"/>
+      <point x="602" y="289"/>
+      <point x="631" y="303"/>
+      <point x="648" y="324" type="qcurve"/>
+      <point x="669" y="33" type="line"/>
+      <point x="649" y="19"/>
+      <point x="568" y="-6"/>
+    </contour>
+  </outline>
+</glyph>

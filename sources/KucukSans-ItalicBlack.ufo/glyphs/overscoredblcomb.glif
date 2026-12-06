@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="overscoredblcomb" format="2">
+  <advance width="24"/>
+  <outline>
+    <contour>
+      <point x="-51" y="1666" type="line"/>
+      <point x="-72" y="1518" type="line"/>
+      <point x="-1006" y="1518" type="line"/>
+      <point x="-983" y="1666" type="line"/>
+    </contour>
+    <contour>
+      <point x="3" y="1978" type="line"/>
+      <point x="-21" y="1832" type="line"/>
+      <point x="-956" y="1832" type="line"/>
+      <point x="-932" y="1978" type="line"/>
+    </contour>
+  </outline>
+</glyph>

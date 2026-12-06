@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rturn" format="2">
+  <advance width="889"/>
+  <anchor x="362" y="0" name="anchor_1_0"/>
+  <anchor x="677" y="1118" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="874" y="1118" type="line"/>
+      <point x="691" y="0" type="line"/>
+      <point x="306" y="0" type="line"/>
+      <point x="340" y="214" type="line"/>
+      <point x="328" y="214" type="line"/>
+      <point x="279" y="96"/>
+      <point x="130" y="-14"/>
+      <point x="42" y="-14" type="qcurve"/>
+      <point x="17" y="-14"/>
+      <point x="-34" y="-5"/>
+      <point x="-56" y="2" type="qcurve"/>
+      <point x="0" y="344" type="line"/>
+      <point x="29" y="334"/>
+      <point x="112" y="324"/>
+      <point x="143" y="324" type="qcurve"/>
+      <point x="203" y="324"/>
+      <point x="302" y="377"/>
+      <point x="370" y="472"/>
+      <point x="381" y="536" type="qcurve"/>
+      <point x="477" y="1118" type="line"/>
+    </contour>
+  </outline>
+</glyph>

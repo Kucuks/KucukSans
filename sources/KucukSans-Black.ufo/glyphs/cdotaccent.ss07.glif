@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cdotaccent.ss07" format="2">
+  <advance width="1230"/>
+  <anchor x="638" y="0" name="anchor_1_0"/>
+  <anchor x="638" y="0" name="anchor_2_0"/>
+  <anchor x="638" y="1586" name="anchor_5_0"/>
+  <outline>
+    <component base="c"/>
+    <component base="uni0307.ss07" xOffset="302"/>
+  </outline>
+</glyph>

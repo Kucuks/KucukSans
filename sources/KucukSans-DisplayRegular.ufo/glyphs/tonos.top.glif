@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonos.top" format="2">
+  <advance width="486"/>
+  <outline>
+    <contour>
+      <point x="133" y="1192" type="line"/>
+      <point x="172" y="1490" type="line"/>
+      <point x="340" y="1490" type="line"/>
+      <point x="252" y="1192" type="line"/>
+    </contour>
+  </outline>
+</glyph>

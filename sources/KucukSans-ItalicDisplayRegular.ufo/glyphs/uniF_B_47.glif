@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFB47" format="2">
+  <advance width="672"/>
+  <unicode hex="02DF"/>
+  <outline>
+    <contour>
+      <point x="289" y="1160" type="line"/>
+      <point x="208" y="1260" type="line"/>
+      <point x="657" y="1652" type="line"/>
+      <point x="740" y="1554" type="line"/>
+    </contour>
+    <contour>
+      <point x="576" y="1158" type="line"/>
+      <point x="260" y="1554" type="line"/>
+      <point x="372" y="1656" type="line"/>
+      <point x="692" y="1260" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni214D" format="2">
+  <advance width="2087"/>
+  <unicode hex="214D"/>
+  <anchor x="1546" y="-13" name="anchor_2_0"/>
+  <anchor x="919" y="836" name="anchor_4_0"/>
+  <outline>
+    <component base="_part.A_frac"/>
+    <component base="fraction" xOffset="885"/>
+    <component base="s.sups" xOffset="1035" yOffset="-899"/>
+  </outline>
+</glyph>

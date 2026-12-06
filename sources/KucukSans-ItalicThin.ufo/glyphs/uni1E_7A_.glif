@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E7A" format="2">
+  <advance width="1465"/>
+  <anchor x="640" y="0" name="anchor_1_0"/>
+  <anchor x="1252" y="504" name="anchor_4_0"/>
+  <anchor x="884" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="U"/>
+    <component base="macrondieresiscomb.lc" xOffset="393" yOffset="372"/>
+  </outline>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotereversed.ss08" format="2">
+  <advance width="687"/>
+  <outline>
+    <contour>
+      <point x="576" y="752" type="line"/>
+      <point x="532" y="752" type="line"/>
+      <point x="351" y="752"/>
+      <point x="202" y="932"/>
+      <point x="232" y="1114" type="qcurve"/>
+      <point x="294" y="1490" type="line"/>
+      <point x="698" y="1490" type="line"/>
+      <point x="634" y="1106" type="line"/>
+      <point x="388" y="1106" type="line"/>
+      <point x="443" y="1166" type="line"/>
+      <point x="431" y="1096" type="line"/>
+      <point x="418" y="1014"/>
+      <point x="475" y="943"/>
+      <point x="555" y="943" type="qcurve"/>
+      <point x="608" y="943" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eta" format="2">
+  <advance width="1444"/>
+  <unicode hex="0397"/>
+  <anchor x="635" y="0" name="anchor_1_0"/>
+  <anchor x="157" y="0" name="anchor_2_0"/>
+  <anchor x="879" y="1490" name="anchor_5_0"/>
+  <outline>
+    <component base="H"/>
+  </outline>
+</glyph>

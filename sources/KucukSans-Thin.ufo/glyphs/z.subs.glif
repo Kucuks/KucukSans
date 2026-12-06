@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="z.subs" format="2">
+  <advance width="757"/>
+  <anchor x="355" y="-284" name="anchor_1_0"/>
+  <anchor x="366" y="299" name="anchor_5_0"/>
+  <outline>
+    <component base="z.sups" yOffset="-1200"/>
+  </outline>
+</glyph>

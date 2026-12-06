@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E67" format="2">
+  <advance width="1078"/>
+  <anchor x="551" y="0" name="anchor_1_0"/>
+  <anchor x="548" y="0" name="anchor_2_0"/>
+  <anchor x="551" y="1118" name="anchor_5_0"/>
+  <outline>
+    <component base="s"/>
+    <component base="carondot.lc" xOffset="137"/>
+  </outline>
+</glyph>

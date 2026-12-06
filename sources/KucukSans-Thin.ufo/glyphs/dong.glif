@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dong" format="2">
+  <advance width="1186"/>
+  <unicode hex="20AB"/>
+  <anchor x="558" y="1304" name="anchor_5_0"/>
+  <outline>
+    <component base="d"/>
+    <component base="crossbar" xOffset="516" yOffset="559"/>
+    <component base="underscore" xOffset="116" yOffset="-243"/>
+  </outline>
+</glyph>

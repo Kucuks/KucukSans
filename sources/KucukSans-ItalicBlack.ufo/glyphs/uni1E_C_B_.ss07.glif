@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ECB.ss07" format="2">
+  <advance width="610"/>
+  <anchor x="217" y="0" name="anchor_1_0"/>
+  <anchor x="414" y="0" name="anchor_4_0"/>
+  <anchor x="473" y="1586" name="anchor_5_0"/>
+  <outline>
+    <component base="dotlessi"/>
+    <component base="uni0307.ss07" xOffset="-32"/>
+    <component base="uni0307.ss07" xOffset="-310" yOffset="-1714"/>
+  </outline>
+</glyph>

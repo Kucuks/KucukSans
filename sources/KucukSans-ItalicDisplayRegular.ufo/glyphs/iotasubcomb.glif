@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotasubcomb" format="2">
+  <outline>
+    <contour>
+      <point x="-788" y="-70" type="line"/>
+      <point x="-640" y="-70" type="line"/>
+      <point x="-683" y="-338" type="line"/>
+      <point x="-689" y="-375"/>
+      <point x="-670" y="-416"/>
+      <point x="-646" y="-416" type="qcurve"/>
+      <point x="-635" y="-416"/>
+      <point x="-609" y="-413"/>
+      <point x="-602" y="-414" type="qcurve"/>
+      <point x="-620" y="-514" type="line"/>
+      <point x="-626" y="-517"/>
+      <point x="-666" y="-527"/>
+      <point x="-697" y="-526" type="qcurve"/>
+      <point x="-770" y="-527"/>
+      <point x="-849" y="-438"/>
+      <point x="-831" y="-340" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

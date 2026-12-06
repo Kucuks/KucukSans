@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slongdotaccent.ss07" format="2">
+  <advance width="643"/>
+  <anchor x="607" y="1921" name="anchor_5_0"/>
+  <outline>
+    <component base="_part.f_base" xOffset="-73"/>
+    <component base="uni0307.ss07" xOffset="204" yOffset="431"/>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pipe" format="2">
+  <advance width="548"/>
+  <outline>
+    <contour>
+      <point x="506" y="1488" type="line"/>
+      <point x="262" y="0" type="line"/>
+      <point x="102" y="0" type="line"/>
+      <point x="347" y="1488" type="line"/>
+    </contour>
+  </outline>
+</glyph>

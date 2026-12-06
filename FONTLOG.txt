@@ -1,0 +1,16 @@
+FONTLOG for Kucuk Sans
+
+2026-12-06 (Samed Kucuk) Kucuk Sans Version 1.000
+- Initial public release of Kucuk Sans (1.000) — Upright and True Italic (-9.4°) variable font (`wght` 100–900, `opsz` 14–32).
+- Unified subtle superelliptical (squircle) tension across O, o, Q, D, B, P, R, U, C, c, G, b, d, p, q, n, m, h, u, and 0.
+- Mirrored architectural center apex geometry on M (+56) and W (-56).
+- Parallel forward terminal cuts across E, F, L, Z, z, G, f, r, t, and j; symmetrical bevel on T; angled top on t.
+- Clean smooth-bottomed G matching Ğ; clean sans-serif I with mathematically centered İ dot (+5.5% diacritic boost).
+- Compact footed numeral 1 (centered across Upright and Italic) and gently narrowed 0 synced across proportional, tabular, and slashed variants.
+- Low-point-count quadratic B-spline rebuilds of 2 (29 pts) and 5 (31 pts) across Upright and True Italic (-9.4°).
+- Added explicit TRK/AZE/CRT LangSys in GSUB/GPOS, Windows-1254 codepage bit, targeted kerning calibration, symmetric/ClearType gasp table, and Windows-only name table.
+- Stripped PUA and incomplete minority/IPA mappings from cmap so Upright and Italic share 100% identical clean Unicode coverage (1,505 codepoints), including GF Latin Core U+030B.
+- Validated 0 geometry errors across all (opsz x wght) masters and Fontspector `googlefonts` profile compliance.
+
+2016–2024 (Rasmus Andersson & The Inter Project Authors) Inter 4.1
+- Upstream OFL-1.1 typeface base.

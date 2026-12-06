@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="approxequal.case.tf" format="2">
+  <advance width="1314"/>
+  <outline>
+    <component base="approxequal" xOffset="43" yOffset="163"/>
+  </outline>
+</glyph>

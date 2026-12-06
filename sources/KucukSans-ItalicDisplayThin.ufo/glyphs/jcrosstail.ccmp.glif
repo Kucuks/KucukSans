@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcrosstail.ccmp" format="2">
+  <advance width="332"/>
+  <anchor x="-99" y="-460" name="anchor_1_0"/>
+  <anchor x="180" y="0" name="anchor_4_0"/>
+  <anchor x="331" y="1056" name="anchor_5_0"/>
+  <outline>
+    <contour>
+      <point x="-107" y="-418" type="qcurve"/>
+      <point x="-163" y="-418"/>
+      <point x="-255" y="-358"/>
+      <point x="-302" y="-255"/>
+      <point x="-291" y="-192" type="qcurve"/>
+      <point x="-281" y="-129"/>
+      <point x="-198" y="-26"/>
+      <point x="-72" y="35"/>
+      <point x="-1" y="34" type="qcurve"/>
+      <point x="327" y="34" type="line"/>
+      <point x="319" y="-14" type="line"/>
+      <point x="-8" y="-12" type="line"/>
+      <point x="-96" y="-11"/>
+      <point x="-234" y="-117"/>
+      <point x="-245" y="-192" type="qcurve"/>
+      <point x="-258" y="-267"/>
+      <point x="-165" y="-372"/>
+      <point x="-100" y="-372" type="qcurve"/>
+      <point x="-10" y="-372"/>
+      <point x="100" y="-256"/>
+      <point x="114" y="-168" type="qcurve"/>
+      <point x="151" y="50" type="line"/>
+      <point x="197" y="50" type="line"/>
+      <point x="162" y="-168" type="line"/>
+      <point x="153" y="-222"/>
+      <point x="106" y="-313"/>
+      <point x="37" y="-381"/>
+      <point x="-53" y="-418"/>
+    </contour>
+    <contour>
+      <point x="138" y="0" type="line"/>
+      <point x="310" y="1056" type="line"/>
+      <point x="357" y="1056" type="line"/>
+      <point x="183" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>
