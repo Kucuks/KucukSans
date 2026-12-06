@@ -7,7 +7,7 @@ Bu depo Google Fonts Unified Font Repository (UFR) yapısına uygun olarak düze
 - Kök dosyalar: `OFL.txt`, `AUTHORS.txt`, `CONTRIBUTORS.txt`, `FONTLOG.txt`, `README.md`
 - Derlenmiş değişken fontlar: `fonts/variable/KucukSans[opsz,wght].ttf` ve `fonts/variable/KucukSans-Italic[opsz,wght].ttf`
 - Bağımsız düzenlenebilir UFO + Designspace kaynakları: `sources/config.yaml`, `sources/KucukSans.designspace`, `sources/KucukSans-Italic.designspace` ve 12 `.ufo` master klasörü (`gftools builder sources/config.yaml` ile yerel dış bağımlılık olmadan derlenebilir)
-- Google Fonts PR klasörü: `ofl/kucuksans/` (`METADATA.pb`, `OFL.txt`, `article/ARTICLE.en_us.html`, `article/images/kucuk-sans-specimen.png`, TTF dosyaları)
+- Google Fonts PR klasörü: `ofl/kucuksans/` (`METADATA.pb`, `OFL.txt`, `article/ARTICLE.en_us.html`, `article/kucuk-sans-specimen.png`, TTF dosyaları)
 
 ## 2. Resmi Fontspector / FontBakery Kontrolü
 ```bash

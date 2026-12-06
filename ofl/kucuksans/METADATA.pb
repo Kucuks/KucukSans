@@ -1,4 +1,4 @@
-﻿name: "Kucuk Sans"
+name: "Kucuk Sans"
 designer: "Samed Kucuk, Rasmus Andersson"
 license: "OFL"
 category: "SANS_SERIF"

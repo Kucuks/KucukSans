@@ -1,4 +1,4 @@
-﻿"""Build canonical Kucuk Sans 1.000 (Upright + True Italic + Web Subsets + Google Fonts Package)."""
+"""Build canonical Kucuk Sans 1.000 (Upright + True Italic + Web Subsets + Google Fonts Package)."""
 
 from __future__ import annotations
 
@@ -663,7 +663,7 @@ axes {{
 {FAMILY} is a balanced architectural-humanist variable sans-serif engineered for crisp screen legibility, long-form digital reading, and pan-European and Turkish typography. Built with continuous Weight (100–900) and Optical Size (14–32) axes in both Upright and True Italic styles, it unites subtle superelliptical bowls, symmetrical M and W center geometry, smooth G and Ğ harmony, parallel forward terminal cuts, curved diagonal legs on R, K, k, and 7, a tailed lowercase l, and a compact footed numeral 1.
 </p>
 <p>
-<img src="images/kucuk-sans-specimen.png" alt="{FAMILY} {VERSION} variable sans-serif specimen" />
+<img src="kucuk-sans-specimen.png" alt="{FAMILY} {VERSION} variable sans-serif specimen" />
 </p>
 <p>
 {FAMILY} is derived from Inter 4.1 by Rasmus Andersson and distributed under the SIL Open Font License 1.1 with no Reserved Font Name. To contribute or explore the editable UFO and Designspace sources, see <a href="{REPO_URL}">{repo_display}</a>.
