@@ -2,11 +2,8 @@
 <glyph name="Udieresis" format="2">
   <advance width="1515"/>
   <unicode hex="00DC"/>
-  <anchor x="666" y="0" name="mark1class0"/>
-  <anchor x="1323" y="501" name="mark4class0"/>
-  <anchor x="979" y="1910" name="mark5class0"/>
   <outline>
     <component base="U"/>
-    <component base="uni0308" xOffset="215" yOffset="372"/>
+    <component base="uni0308" xOffset="249" yOffset="372"/>
   </outline>
 </glyph>

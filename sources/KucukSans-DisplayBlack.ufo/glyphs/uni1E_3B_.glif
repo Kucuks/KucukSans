@@ -1,10 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1E3B" format="2">
-  <advance width="662"/>
-  <anchor x="287" y="0" name="mark1class0"/>
-  <anchor x="288" y="1490" name="mark5class0"/>
+  <advance width="688"/>
   <outline>
     <component base="l"/>
-    <component base="uni0304" xOffset="-98" yOffset="-1573"/>
+    <component base="uni0304" xOffset="-120" yOffset="-1573"/>
   </outline>
 </glyph>

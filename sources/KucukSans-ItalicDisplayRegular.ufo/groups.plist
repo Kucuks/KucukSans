@@ -3613,13 +3613,13 @@
     </array>
     <key>public.kern2.l1_c68</key>
     <array>
-      <string>one</string>
-      <string>one.ss01</string>
+      <string>questiondown</string>
+      <string>uni2E18</string>
     </array>
     <key>public.kern2.l1_c69</key>
     <array>
-      <string>questiondown</string>
-      <string>uni2E18</string>
+      <string>quotedblright.ss08</string>
+      <string>quoteright.ss08</string>
     </array>
     <key>public.kern2.l1_c7</key>
     <array>
@@ -3672,47 +3672,46 @@
     </array>
     <key>public.kern2.l1_c70</key>
     <array>
-      <string>quotedblright.ss08</string>
-      <string>quoteright.ss08</string>
-    </array>
-    <key>public.kern2.l1_c71</key>
-    <array>
       <string>registered</string>
       <string>uni2117</string>
     </array>
-    <key>public.kern2.l1_c72</key>
+    <key>public.kern2.l1_c71</key>
     <array>
       <string>three</string>
       <string>three.1</string>
     </array>
-    <key>public.kern2.l1_c73</key>
+    <key>public.kern2.l1_c72</key>
     <array>
       <string>v.sups</string>
       <string>y.sups</string>
     </array>
-    <key>public.kern2.l1_c74</key>
+    <key>public.kern2.l1_c73</key>
     <array>
       <string>Eth</string>
     </array>
-    <key>public.kern2.l1_c75</key>
+    <key>public.kern2.l1_c74</key>
     <array>
       <string>backslash</string>
     </array>
-    <key>public.kern2.l1_c76</key>
+    <key>public.kern2.l1_c75</key>
     <array>
       <string>dollar</string>
     </array>
-    <key>public.kern2.l1_c77</key>
+    <key>public.kern2.l1_c76</key>
     <array>
       <string>eight</string>
     </array>
-    <key>public.kern2.l1_c78</key>
+    <key>public.kern2.l1_c77</key>
     <array>
       <string>eight.numr</string>
     </array>
-    <key>public.kern2.l1_c79</key>
+    <key>public.kern2.l1_c78</key>
     <array>
       <string>equal.sups</string>
+    </array>
+    <key>public.kern2.l1_c79</key>
+    <array>
+      <string>f.sups</string>
     </array>
     <key>public.kern2.l1_c8</key>
     <array>
@@ -3764,31 +3763,31 @@
     </array>
     <key>public.kern2.l1_c80</key>
     <array>
-      <string>f.sups</string>
+      <string>fraction</string>
     </array>
     <key>public.kern2.l1_c81</key>
     <array>
-      <string>fraction</string>
+      <string>gamma</string>
     </array>
     <key>public.kern2.l1_c82</key>
     <array>
-      <string>gamma</string>
+      <string>i.sups</string>
     </array>
     <key>public.kern2.l1_c83</key>
     <array>
-      <string>i.sups</string>
+      <string>integral</string>
     </array>
     <key>public.kern2.l1_c84</key>
     <array>
-      <string>integral</string>
+      <string>j.sups</string>
     </array>
     <key>public.kern2.l1_c85</key>
     <array>
-      <string>j.sups</string>
+      <string>lambda</string>
     </array>
     <key>public.kern2.l1_c86</key>
     <array>
-      <string>lambda</string>
+      <string>one.ss01</string>
     </array>
     <key>public.kern2.l1_c87</key>
     <array>
@@ -3912,51 +3911,51 @@
       <string>four.dnom</string>
       <string>four.dnom.ss01</string>
     </array>
-    <key>public.kern2.l2_c32</key>
+    <key>public.kern2.l2_c31</key>
     <array>
       <string>one.dnom</string>
       <string>one.dnom.ss01</string>
     </array>
-    <key>public.kern2.l2_c33</key>
+    <key>public.kern2.l2_c32</key>
     <array>
       <string>one.numr</string>
       <string>one.numr.ss01</string>
     </array>
-    <key>public.kern2.l2_c34</key>
+    <key>public.kern2.l2_c33</key>
     <array>
       <string>one.sups</string>
       <string>one.sups.ss01</string>
     </array>
-    <key>public.kern2.l2_c36</key>
+    <key>public.kern2.l2_c35</key>
     <array>
       <string>quotedblleft.ss08</string>
       <string>quoteleft.ss08</string>
     </array>
-    <key>public.kern2.l2_c37</key>
+    <key>public.kern2.l2_c36</key>
     <array>
       <string>quotedblreversed.ss08</string>
       <string>quotereversed.ss08</string>
     </array>
-    <key>public.kern2.l2_c40</key>
+    <key>public.kern2.l2_c39</key>
     <array>
       <string>six.dnom.ss01</string>
       <string>six.numr.ss01</string>
     </array>
-    <key>public.kern2.l2_c42</key>
+    <key>public.kern2.l2_c41</key>
     <array>
       <string>three.dnom</string>
       <string>three.dnom.ss01</string>
     </array>
-    <key>public.kern2.l2_c43</key>
+    <key>public.kern2.l2_c42</key>
     <array>
       <string>three.sups</string>
       <string>three.sups.ss01</string>
     </array>
-    <key>public.kern2.l2_c47</key>
+    <key>public.kern2.l2_c46</key>
     <array>
       <string>eight.dnom</string>
     </array>
-    <key>public.kern2.l2_c51</key>
+    <key>public.kern2.l2_c50</key>
     <array>
       <string>nine.sups.ss01</string>
     </array>

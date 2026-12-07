@@ -1,10 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Idotaccent" format="2">
-  <advance width="388"/>
+  <advance width="412"/>
   <unicode hex="0130"/>
-  <anchor x="107" y="0" name="mark1class0"/>
-  <anchor x="129" y="0" name="mark4class0"/>
-  <anchor x="411" y="1859" name="mark5class0"/>
   <outline>
     <component base="I"/>
     <component base="uni0307" xOffset="140" yOffset="434"/>

@@ -560,6 +560,24 @@
     <dict>
       <key>Dcroat</key>
       <integer>68</integer>
+      <key>I</key>
+      <integer>20</integer>
+      <key>Idotaccent</key>
+      <integer>26</integer>
+      <key>J</key>
+      <integer>24</integer>
+      <key>b</key>
+      <integer>18</integer>
+      <key>d</key>
+      <integer>18</integer>
+      <key>f</key>
+      <integer>24</integer>
+      <key>h</key>
+      <integer>18</integer>
+      <key>k</key>
+      <integer>18</integer>
+      <key>l</key>
+      <integer>20</integer>
       <key>uni0197</key>
       <integer>68</integer>
     </dict>
@@ -3655,8 +3673,6 @@
       <integer>-103</integer>
       <key>notequal.case.tf</key>
       <integer>-103</integer>
-      <key>one</key>
-      <integer>-159</integer>
       <key>one.ss01</key>
       <integer>-159</integer>
       <key>openbullet</key>
@@ -3790,8 +3806,6 @@
       <integer>-39</integer>
       <key>musicalnotedbl</key>
       <integer>-39</integer>
-      <key>one</key>
-      <integer>-68</integer>
       <key>one.ss01</key>
       <integer>-68</integer>
       <key>parenright</key>
@@ -5066,8 +5080,6 @@
       <integer>-103</integer>
       <key>nu</key>
       <integer>-103</integer>
-      <key>one</key>
-      <integer>-159</integer>
       <key>one.ss01</key>
       <integer>-159</integer>
       <key>openbullet</key>
@@ -5541,8 +5553,6 @@
       <integer>-39</integer>
       <key>musicalnotedbl</key>
       <integer>-39</integer>
-      <key>one</key>
-      <integer>-68</integer>
       <key>one.ss01</key>
       <integer>-68</integer>
       <key>parenright</key>
@@ -5871,6 +5881,8 @@
       <integer>-19</integer>
       <key>five</key>
       <integer>-29</integer>
+      <key>four</key>
+      <integer>-40</integer>
       <key>gravecomb</key>
       <integer>-276</integer>
       <key>nine</key>
@@ -5878,7 +5890,7 @@
       <key>nine.ss01</key>
       <integer>-130</integer>
       <key>one</key>
-      <integer>-198</integer>
+      <integer>-50</integer>
       <key>one.ss01</key>
       <integer>-198</integer>
       <key>paragraph</key>
@@ -5915,6 +5927,8 @@
       <integer>-19</integer>
       <key>three.1</key>
       <integer>-19</integer>
+      <key>two</key>
+      <integer>-50</integer>
       <key>uni1E8E</key>
       <integer>-68</integer>
       <key>uni1EF4</key>
@@ -5978,8 +5992,6 @@
       <integer>-14</integer>
       <key>nine.ss01</key>
       <integer>-130</integer>
-      <key>one</key>
-      <integer>-198</integer>
       <key>one.ss01</key>
       <integer>-198</integer>
       <key>paragraph</key>
@@ -6065,8 +6077,6 @@
       <integer>-14</integer>
       <key>nine.ss01</key>
       <integer>-130</integer>
-      <key>one</key>
-      <integer>-198</integer>
       <key>one.ss01</key>
       <integer>-198</integer>
       <key>paragraph</key>
@@ -7609,8 +7619,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -7652,8 +7660,6 @@
       <integer>-14</integer>
       <key>nine.ss01</key>
       <integer>-130</integer>
-      <key>one</key>
-      <integer>-198</integer>
       <key>one.ss01</key>
       <integer>-198</integer>
       <key>paragraph</key>
@@ -7739,8 +7745,6 @@
       <integer>-14</integer>
       <key>nine.ss01</key>
       <integer>-130</integer>
-      <key>one</key>
-      <integer>-198</integer>
       <key>one.ss01</key>
       <integer>-198</integer>
       <key>paragraph</key>
@@ -7975,8 +7979,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -8544,8 +8546,6 @@
       <integer>-68</integer>
       <key>nine.ss01</key>
       <integer>-79</integer>
-      <key>one</key>
-      <integer>-80</integer>
       <key>one.ss01</key>
       <integer>-80</integer>
       <key>paragraph</key>
@@ -8583,8 +8583,6 @@
       <integer>-68</integer>
       <key>nine.ss01</key>
       <integer>-79</integer>
-      <key>one</key>
-      <integer>-80</integer>
       <key>one.ss01</key>
       <integer>-80</integer>
       <key>paragraph</key>
@@ -8626,8 +8624,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -8667,8 +8663,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -9092,8 +9086,6 @@
       <integer>-68</integer>
       <key>musicalnotedbl</key>
       <integer>-68</integer>
-      <key>one</key>
-      <integer>-80</integer>
       <key>one.ss01</key>
       <integer>-80</integer>
       <key>public.kern2.l2_c60</key>
@@ -9160,8 +9152,6 @@
       <integer>-68</integer>
       <key>musicalnotedbl</key>
       <integer>-68</integer>
-      <key>one</key>
-      <integer>-80</integer>
       <key>one.ss01</key>
       <integer>-80</integer>
       <key>public.kern2.l2_c60</key>
@@ -10023,33 +10013,25 @@
       <key>Dcroat</key>
       <integer>68</integer>
       <key>a</key>
-      <integer>-14</integer>
+      <integer>-4</integer>
       <key>c</key>
-      <integer>-14</integer>
+      <integer>-4</integer>
       <key>ccedilla</key>
-      <integer>-14</integer>
+      <integer>-4</integer>
       <key>d</key>
-      <integer>-14</integer>
+      <integer>-4</integer>
       <key>e</key>
-      <integer>-14</integer>
-      <key>f</key>
-      <integer>-10</integer>
+      <integer>-4</integer>
       <key>g</key>
-      <integer>-14</integer>
+      <integer>-4</integer>
       <key>gbreve</key>
-      <integer>-14</integer>
-      <key>l</key>
-      <integer>-12</integer>
+      <integer>-4</integer>
       <key>o</key>
-      <integer>-14</integer>
+      <integer>-4</integer>
       <key>odieresis</key>
-      <integer>-14</integer>
+      <integer>-4</integer>
       <key>q</key>
-      <integer>-14</integer>
-      <key>scedilla</key>
-      <integer>-10</integer>
-      <key>t</key>
-      <integer>-10</integer>
+      <integer>-4</integer>
       <key>uni0197</key>
       <integer>68</integer>
     </dict>
@@ -10087,8 +10069,6 @@
       <key>Tbar</key>
       <integer>-115</integer>
       <key>gamma</key>
-      <integer>-115</integer>
-      <key>one</key>
       <integer>-115</integer>
       <key>one.ss01</key>
       <integer>-115</integer>
@@ -10525,8 +10505,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -11010,8 +10988,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -11051,8 +11027,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -11512,8 +11486,12 @@
     <dict>
       <key>Dcroat</key>
       <integer>68</integer>
+      <key>comma</key>
+      <integer>-50</integer>
       <key>eight.numr</key>
       <integer>-1</integer>
+      <key>period</key>
+      <integer>-55</integer>
       <key>seven</key>
       <integer>-10</integer>
       <key>uni0197</key>
@@ -11545,8 +11523,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -11586,8 +11562,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -11836,8 +11810,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -11888,8 +11860,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -11965,6 +11935,8 @@
       <integer>-19</integer>
       <key>five</key>
       <integer>-29</integer>
+      <key>four</key>
+      <integer>-40</integer>
       <key>gravecomb</key>
       <integer>-276</integer>
       <key>nine</key>
@@ -11972,7 +11944,7 @@
       <key>nine.ss01</key>
       <integer>-130</integer>
       <key>one</key>
-      <integer>-198</integer>
+      <integer>-55</integer>
       <key>one.ss01</key>
       <integer>-198</integer>
       <key>paragraph</key>
@@ -12009,6 +11981,8 @@
       <integer>-19</integer>
       <key>three.1</key>
       <integer>-19</integer>
+      <key>two</key>
+      <integer>-55</integer>
       <key>uni1E8E</key>
       <integer>-68</integer>
       <key>uni1EF4</key>
@@ -12065,8 +12039,6 @@
       <integer>-14</integer>
       <key>nine.ss01</key>
       <integer>-130</integer>
-      <key>one</key>
-      <integer>-198</integer>
       <key>one.ss01</key>
       <integer>-198</integer>
       <key>paragraph</key>
@@ -12402,8 +12374,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -12558,12 +12528,12 @@
       <integer>-68</integer>
       <key>public.kern2.l1_c6</key>
       <integer>10</integer>
-      <key>public.kern2.l1_c68</key>
-      <integer>-68</integer>
-      <key>public.kern2.l1_c70</key>
+      <key>public.kern2.l1_c69</key>
       <integer>-69</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>-139</integer>
+      <key>public.kern2.l1_c86</key>
+      <integer>-68</integer>
       <key>public.kern2.l1_c95</key>
       <integer>-1</integer>
       <key>public.kern2.l1_c99</key>
@@ -12621,7 +12591,7 @@
       <integer>-103</integer>
       <key>public.kern2.l1_c7</key>
       <integer>32</integer>
-      <key>public.kern2.l1_c78</key>
+      <key>public.kern2.l1_c77</key>
       <integer>92</integer>
       <key>public.kern2.l1_c92</key>
       <integer>-68</integer>
@@ -12653,7 +12623,7 @@
       <integer>-68</integer>
       <key>public.kern2.l1_c50</key>
       <integer>-126</integer>
-      <key>public.kern2.l1_c86</key>
+      <key>public.kern2.l1_c85</key>
       <integer>-80</integer>
       <key>public.kern2.l1_c89</key>
       <integer>-68</integer>
@@ -12666,16 +12636,16 @@
       <integer>-23</integer>
       <key>public.kern2.l1_c66</key>
       <integer>-48</integer>
-      <key>public.kern2.l1_c73</key>
+      <key>public.kern2.l1_c72</key>
       <integer>10</integer>
-      <key>public.kern2.l1_c80</key>
+      <key>public.kern2.l1_c79</key>
       <integer>19</integer>
       <key>public.kern2.l1_c93</key>
       <integer>19</integer>
     </dict>
     <key>public.kern1.l1_c105</key>
     <dict>
-      <key>public.kern2.l1_c73</key>
+      <key>public.kern2.l1_c72</key>
       <integer>-18</integer>
     </dict>
     <key>public.kern1.l1_c106</key>
@@ -12784,11 +12754,11 @@
       <integer>-103</integer>
       <key>public.kern2.l1_c64</key>
       <integer>-80</integer>
+      <key>public.kern2.l1_c69</key>
+      <integer>20</integer>
       <key>public.kern2.l1_c7</key>
       <integer>40</integer>
-      <key>public.kern2.l1_c70</key>
-      <integer>20</integer>
-      <key>public.kern2.l1_c86</key>
+      <key>public.kern2.l1_c85</key>
       <integer>-120</integer>
       <key>public.kern2.l1_c92</key>
       <integer>-115</integer>
@@ -12807,11 +12777,11 @@
       <integer>-17</integer>
       <key>public.kern2.l1_c66</key>
       <integer>-24</integer>
-      <key>public.kern2.l1_c73</key>
+      <key>public.kern2.l1_c72</key>
       <integer>36</integer>
-      <key>public.kern2.l1_c80</key>
+      <key>public.kern2.l1_c79</key>
       <integer>-12</integer>
-      <key>public.kern2.l1_c85</key>
+      <key>public.kern2.l1_c84</key>
       <integer>12</integer>
       <key>public.kern2.l1_c88</key>
       <integer>-12</integer>
@@ -12844,7 +12814,7 @@
       <integer>-103</integer>
       <key>public.kern2.l1_c22</key>
       <integer>89</integer>
-      <key>public.kern2.l1_c86</key>
+      <key>public.kern2.l1_c85</key>
       <integer>-50</integer>
     </dict>
     <key>public.kern1.l1_c114</key>
@@ -12971,7 +12941,7 @@
       <integer>-184</integer>
       <key>public.kern2.l1_c65</key>
       <integer>-126</integer>
-      <key>public.kern2.l1_c71</key>
+      <key>public.kern2.l1_c70</key>
       <integer>-17</integer>
       <key>public.kern2.l1_c8</key>
       <integer>-80</integer>
@@ -12993,9 +12963,9 @@
       <integer>-31</integer>
       <key>public.kern2.l1_c66</key>
       <integer>-28</integer>
-      <key>public.kern2.l1_c79</key>
+      <key>public.kern2.l1_c78</key>
       <integer>-40</integer>
-      <key>public.kern2.l1_c80</key>
+      <key>public.kern2.l1_c79</key>
       <integer>18</integer>
       <key>public.kern2.l1_c93</key>
       <integer>18</integer>
@@ -13088,9 +13058,9 @@
       <integer>-17</integer>
       <key>public.kern2.l1_c8</key>
       <integer>-188</integer>
-      <key>public.kern2.l1_c82</key>
+      <key>public.kern2.l1_c81</key>
       <integer>-206</integer>
-      <key>public.kern2.l1_c86</key>
+      <key>public.kern2.l1_c85</key>
       <integer>-68</integer>
       <key>public.kern2.l1_c87</key>
       <integer>-264</integer>
@@ -13133,14 +13103,14 @@
       <integer>-79</integer>
       <key>public.kern2.l1_c62</key>
       <integer>-59</integer>
-      <key>public.kern2.l1_c68</key>
-      <integer>-184</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>-347</integer>
-      <key>public.kern2.l1_c82</key>
+      <key>public.kern2.l1_c81</key>
       <integer>-103</integer>
-      <key>public.kern2.l1_c84</key>
+      <key>public.kern2.l1_c83</key>
       <integer>128</integer>
+      <key>public.kern2.l1_c86</key>
+      <integer>-184</integer>
       <key>public.kern2.l1_c90</key>
       <integer>-30</integer>
     </dict>
@@ -13177,9 +13147,9 @@
       <integer>-103</integer>
       <key>public.kern2.l1_c7</key>
       <integer>20</integer>
-      <key>public.kern2.l1_c71</key>
+      <key>public.kern2.l1_c70</key>
       <integer>-17</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>-92</integer>
       <key>public.kern2.l1_c99</key>
       <integer>-20</integer>
@@ -13253,14 +13223,14 @@
       <integer>-100</integer>
       <key>public.kern2.l1_c50</key>
       <integer>-92</integer>
-      <key>public.kern2.l1_c68</key>
-      <integer>-80</integer>
-      <key>public.kern2.l1_c70</key>
+      <key>public.kern2.l1_c69</key>
       <integer>-30</integer>
-      <key>public.kern2.l1_c71</key>
+      <key>public.kern2.l1_c70</key>
       <integer>-17</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>-103</integer>
+      <key>public.kern2.l1_c86</key>
+      <integer>-80</integer>
     </dict>
     <key>public.kern1.l1_c20</key>
     <dict>
@@ -13302,7 +13272,7 @@
       <integer>-92</integer>
       <key>public.kern2.l1_c64</key>
       <integer>-103</integer>
-      <key>public.kern2.l1_c70</key>
+      <key>public.kern2.l1_c69</key>
       <integer>20</integer>
     </dict>
     <key>public.kern1.l1_c23</key>
@@ -13323,7 +13293,7 @@
       <integer>-40</integer>
       <key>public.kern2.l1_c6</key>
       <integer>-20</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>-34</integer>
     </dict>
     <key>public.kern1.l1_c24</key>
@@ -13352,9 +13322,9 @@
       <integer>-80</integer>
       <key>public.kern2.l1_c64</key>
       <integer>-103</integer>
-      <key>public.kern2.l1_c71</key>
+      <key>public.kern2.l1_c70</key>
       <integer>-30</integer>
-      <key>public.kern2.l1_c76</key>
+      <key>public.kern2.l1_c75</key>
       <integer>-40</integer>
       <key>public.kern2.l1_c8</key>
       <integer>-68</integer>
@@ -13381,7 +13351,7 @@
       <integer>-218</integer>
       <key>public.kern2.l1_c4</key>
       <integer>-79</integer>
-      <key>public.kern2.l1_c82</key>
+      <key>public.kern2.l1_c81</key>
       <integer>-103</integer>
     </dict>
     <key>public.kern1.l1_c26</key>
@@ -13402,7 +13372,7 @@
       <integer>-103</integer>
       <key>public.kern2.l1_c62</key>
       <integer>-126</integer>
-      <key>public.kern2.l1_c78</key>
+      <key>public.kern2.l1_c77</key>
       <integer>92</integer>
       <key>public.kern2.l1_c89</key>
       <integer>200</integer>
@@ -13439,13 +13409,13 @@
       <integer>-80</integer>
       <key>public.kern2.l1_c64</key>
       <integer>-80</integer>
-      <key>public.kern2.l1_c71</key>
+      <key>public.kern2.l1_c70</key>
       <integer>-14</integer>
-      <key>public.kern2.l1_c72</key>
+      <key>public.kern2.l1_c71</key>
       <integer>-40</integer>
-      <key>public.kern2.l1_c76</key>
+      <key>public.kern2.l1_c75</key>
       <integer>-30</integer>
-      <key>public.kern2.l1_c77</key>
+      <key>public.kern2.l1_c76</key>
       <integer>-40</integer>
       <key>public.kern2.l1_c95</key>
       <integer>80</integer>
@@ -13506,9 +13476,9 @@
       <integer>-68</integer>
       <key>public.kern2.l1_c62</key>
       <integer>-218</integer>
-      <key>public.kern2.l1_c71</key>
+      <key>public.kern2.l1_c70</key>
       <integer>-11</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>-68</integer>
       <key>public.kern2.l1_c92</key>
       <integer>-80</integer>
@@ -13564,18 +13534,18 @@
       <integer>-126</integer>
       <key>public.kern2.l1_c67</key>
       <integer>-178</integer>
-      <key>public.kern2.l1_c68</key>
-      <integer>-92</integer>
+      <key>public.kern2.l1_c69</key>
+      <integer>-69</integer>
       <key>public.kern2.l1_c7</key>
       <integer>-45</integer>
       <key>public.kern2.l1_c70</key>
-      <integer>-69</integer>
-      <key>public.kern2.l1_c71</key>
       <integer>-163</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>-137</integer>
-      <key>public.kern2.l1_c78</key>
+      <key>public.kern2.l1_c77</key>
       <integer>-310</integer>
+      <key>public.kern2.l1_c86</key>
+      <integer>-92</integer>
       <key>public.kern2.l1_c99</key>
       <integer>-367</integer>
     </dict>
@@ -13617,7 +13587,7 @@
       <integer>-45</integer>
       <key>public.kern2.l1_c5</key>
       <integer>-45</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>-45</integer>
       <key>public.kern2.l1_c95</key>
       <integer>200</integer>
@@ -13647,7 +13617,7 @@
       <integer>-80</integer>
       <key>public.kern2.l1_c28</key>
       <integer>80</integer>
-      <key>public.kern2.l1_c84</key>
+      <key>public.kern2.l1_c83</key>
       <integer>80</integer>
     </dict>
     <key>public.kern1.l1_c37</key>
@@ -13696,13 +13666,13 @@
       <integer>-80</integer>
       <key>public.kern2.l1_c64</key>
       <integer>-80</integer>
+      <key>public.kern2.l1_c69</key>
+      <integer>40</integer>
       <key>public.kern2.l1_c7</key>
       <integer>-69</integer>
-      <key>public.kern2.l1_c70</key>
-      <integer>40</integer>
-      <key>public.kern2.l1_c78</key>
+      <key>public.kern2.l1_c77</key>
       <integer>46</integer>
-      <key>public.kern2.l1_c84</key>
+      <key>public.kern2.l1_c83</key>
       <integer>10</integer>
       <key>public.kern2.l1_c92</key>
       <integer>-57</integer>
@@ -13719,7 +13689,7 @@
       <integer>159</integer>
       <key>public.kern2.l1_c7</key>
       <integer>10</integer>
-      <key>public.kern2.l1_c74</key>
+      <key>public.kern2.l1_c73</key>
       <integer>68</integer>
       <key>public.kern2.l1_c95</key>
       <integer>199</integer>
@@ -13746,10 +13716,10 @@
       <integer>-20</integer>
       <key>public.kern2.l1_c64</key>
       <integer>-68</integer>
+      <key>public.kern2.l1_c69</key>
+      <integer>20</integer>
       <key>public.kern2.l1_c7</key>
       <integer>30</integer>
-      <key>public.kern2.l1_c70</key>
-      <integer>20</integer>
     </dict>
     <key>public.kern1.l1_c4</key>
     <dict>
@@ -13815,22 +13785,22 @@
       <integer>-68</integer>
       <key>public.kern2.l1_c67</key>
       <integer>-99</integer>
-      <key>public.kern2.l1_c68</key>
-      <integer>-159</integer>
+      <key>public.kern2.l1_c69</key>
+      <integer>-227</integer>
       <key>public.kern2.l1_c7</key>
       <integer>-69</integer>
       <key>public.kern2.l1_c70</key>
-      <integer>-227</integer>
-      <key>public.kern2.l1_c71</key>
       <integer>-143</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>-198</integer>
-      <key>public.kern2.l1_c78</key>
+      <key>public.kern2.l1_c77</key>
       <integer>-184</integer>
-      <key>public.kern2.l1_c81</key>
+      <key>public.kern2.l1_c80</key>
       <integer>-30</integer>
-      <key>public.kern2.l1_c82</key>
+      <key>public.kern2.l1_c81</key>
       <integer>-103</integer>
+      <key>public.kern2.l1_c86</key>
+      <integer>-159</integer>
       <key>public.kern2.l1_c87</key>
       <integer>-68</integer>
       <key>public.kern2.l1_c9</key>
@@ -13870,7 +13840,7 @@
       <integer>-10</integer>
       <key>public.kern2.l1_c64</key>
       <integer>-68</integer>
-      <key>public.kern2.l1_c70</key>
+      <key>public.kern2.l1_c69</key>
       <integer>20</integer>
     </dict>
     <key>public.kern1.l1_c41</key>
@@ -13987,14 +13957,14 @@
       <integer>396</integer>
       <key>public.kern2.l1_c43</key>
       <integer>80</integer>
-      <key>public.kern2.l1_c68</key>
-      <integer>92</integer>
       <key>public.kern2.l1_c7</key>
       <integer>103</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>172</integer>
-      <key>public.kern2.l1_c84</key>
+      <key>public.kern2.l1_c83</key>
       <integer>182</integer>
+      <key>public.kern2.l1_c86</key>
+      <integer>92</integer>
       <key>public.kern2.l1_c89</key>
       <integer>184</integer>
       <key>public.kern2.l1_c95</key>
@@ -14054,7 +14024,7 @@
       <integer>-326</integer>
       <key>public.kern2.l1_c64</key>
       <integer>-115</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>50</integer>
       <key>public.kern2.l1_c91</key>
       <integer>-109</integer>
@@ -14123,7 +14093,7 @@
       <integer>103</integer>
       <key>public.kern2.l1_c6</key>
       <integer>-68</integer>
-      <key>public.kern2.l1_c82</key>
+      <key>public.kern2.l1_c81</key>
       <integer>-103</integer>
     </dict>
     <key>public.kern1.l1_c5</key>
@@ -14144,9 +14114,9 @@
       <integer>-80</integer>
       <key>public.kern2.l1_c62</key>
       <integer>-126</integer>
-      <key>public.kern2.l1_c78</key>
+      <key>public.kern2.l1_c77</key>
       <integer>92</integer>
-      <key>public.kern2.l1_c86</key>
+      <key>public.kern2.l1_c85</key>
       <integer>-50</integer>
       <key>public.kern2.l1_c92</key>
       <integer>-68</integer>
@@ -14229,7 +14199,7 @@
       <integer>-80</integer>
       <key>public.kern2.l1_c7</key>
       <integer>-69</integer>
-      <key>public.kern2.l1_c82</key>
+      <key>public.kern2.l1_c81</key>
       <integer>-103</integer>
       <key>public.kern2.l1_c87</key>
       <integer>-68</integer>
@@ -14294,7 +14264,7 @@
       <integer>-47</integer>
       <key>public.kern2.l1_c7</key>
       <integer>-47</integer>
-      <key>public.kern2.l1_c77</key>
+      <key>public.kern2.l1_c76</key>
       <integer>-20</integer>
       <key>public.kern2.l1_c91</key>
       <integer>-20</integer>
@@ -14374,7 +14344,7 @@
       <integer>-115</integer>
       <key>public.kern2.l1_c7</key>
       <integer>-100</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>-201</integer>
     </dict>
     <key>public.kern1.l1_c58</key>
@@ -14447,13 +14417,13 @@
       <integer>-29</integer>
       <key>public.kern2.l1_c62</key>
       <integer>68</integer>
+      <key>public.kern2.l1_c69</key>
+      <integer>20</integer>
       <key>public.kern2.l1_c7</key>
       <integer>-70</integer>
-      <key>public.kern2.l1_c70</key>
-      <integer>20</integer>
-      <key>public.kern2.l1_c75</key>
+      <key>public.kern2.l1_c74</key>
       <integer>-20</integer>
-      <key>public.kern2.l1_c84</key>
+      <key>public.kern2.l1_c83</key>
       <integer>20</integer>
       <key>public.kern2.l1_c95</key>
       <integer>92</integer>
@@ -14663,7 +14633,7 @@
     <dict>
       <key>public.kern2.l1_c36</key>
       <integer>-15</integer>
-      <key>public.kern2.l1_c85</key>
+      <key>public.kern2.l1_c84</key>
       <integer>35</integer>
     </dict>
     <key>public.kern1.l1_c75</key>
@@ -14677,7 +14647,7 @@
     </dict>
     <key>public.kern1.l1_c76</key>
     <dict>
-      <key>public.kern2.l1_c73</key>
+      <key>public.kern2.l1_c72</key>
       <integer>6</integer>
       <key>public.kern2.l1_c93</key>
       <integer>6</integer>
@@ -14744,7 +14714,7 @@
       <integer>-68</integer>
       <key>public.kern2.l1_c58</key>
       <integer>-68</integer>
-      <key>public.kern2.l1_c82</key>
+      <key>public.kern2.l1_c81</key>
       <integer>-68</integer>
       <key>public.kern2.l1_c97</key>
       <integer>-92</integer>
@@ -14760,12 +14730,12 @@
     <dict>
       <key>public.kern2.l1_c104</key>
       <integer>-28</integer>
-      <key>public.kern2.l1_c73</key>
+      <key>public.kern2.l1_c72</key>
       <integer>-12</integer>
     </dict>
     <key>public.kern1.l1_c84</key>
     <dict>
-      <key>public.kern2.l1_c73</key>
+      <key>public.kern2.l1_c72</key>
       <integer>6</integer>
       <key>public.kern2.l1_c93</key>
       <integer>6</integer>
@@ -14778,7 +14748,7 @@
       <integer>-198</integer>
       <key>public.kern2.l1_c34</key>
       <integer>-138</integer>
-      <key>public.kern2.l1_c82</key>
+      <key>public.kern2.l1_c81</key>
       <integer>-68</integer>
     </dict>
     <key>public.kern1.l1_c86</key>
@@ -14846,11 +14816,11 @@
       <integer>6</integer>
       <key>public.kern2.l1_c66</key>
       <integer>-11</integer>
-      <key>public.kern2.l1_c79</key>
+      <key>public.kern2.l1_c78</key>
       <integer>-48</integer>
-      <key>public.kern2.l1_c80</key>
+      <key>public.kern2.l1_c79</key>
       <integer>24</integer>
-      <key>public.kern2.l1_c85</key>
+      <key>public.kern2.l1_c84</key>
       <integer>53</integer>
       <key>public.kern2.l1_c88</key>
       <integer>-12</integer>
@@ -14909,14 +14879,14 @@
       <integer>99</integer>
       <key>public.kern2.l1_c62</key>
       <integer>-80</integer>
-      <key>public.kern2.l1_c68</key>
-      <integer>92</integer>
-      <key>public.kern2.l1_c71</key>
+      <key>public.kern2.l1_c70</key>
       <integer>34</integer>
-      <key>public.kern2.l1_c78</key>
+      <key>public.kern2.l1_c77</key>
       <integer>137</integer>
-      <key>public.kern2.l1_c84</key>
+      <key>public.kern2.l1_c83</key>
       <integer>-1</integer>
+      <key>public.kern2.l1_c86</key>
+      <integer>92</integer>
       <key>public.kern2.l1_c89</key>
       <integer>92</integer>
       <key>public.kern2.l1_c95</key>
@@ -14953,7 +14923,7 @@
     <dict>
       <key>public.kern2.l1_c104</key>
       <integer>-40</integer>
-      <key>public.kern2.l1_c73</key>
+      <key>public.kern2.l1_c72</key>
       <integer>-48</integer>
     </dict>
     <key>public.kern1.l1_c98</key>
@@ -14966,11 +14936,11 @@
       <integer>-76</integer>
       <key>public.kern2.l1_c66</key>
       <integer>-35</integer>
-      <key>public.kern2.l1_c73</key>
+      <key>public.kern2.l1_c72</key>
       <integer>6</integer>
-      <key>public.kern2.l1_c80</key>
+      <key>public.kern2.l1_c79</key>
       <integer>-35</integer>
-      <key>public.kern2.l1_c85</key>
+      <key>public.kern2.l1_c84</key>
       <integer>6</integer>
       <key>public.kern2.l1_c88</key>
       <integer>-28</integer>
@@ -14989,9 +14959,9 @@
       <integer>69</integer>
       <key>public.kern2.l1_c50</key>
       <integer>-126</integer>
-      <key>public.kern2.l1_c78</key>
+      <key>public.kern2.l1_c77</key>
       <integer>-1</integer>
-      <key>public.kern2.l1_c86</key>
+      <key>public.kern2.l1_c85</key>
       <integer>-80</integer>
       <key>public.kern2.l1_c92</key>
       <integer>-68</integer>
@@ -15000,14 +14970,14 @@
     <dict>
       <key>public.kern2.l2_c22</key>
       <integer>-30</integer>
-      <key>public.kern2.l2_c32</key>
+      <key>public.kern2.l2_c31</key>
       <integer>-99</integer>
       <key>public.kern2.l2_c53</key>
       <integer>-20</integer>
     </dict>
     <key>public.kern1.l2_c21</key>
     <dict>
-      <key>public.kern2.l2_c33</key>
+      <key>public.kern2.l2_c32</key>
       <integer>-99</integer>
     </dict>
     <key>public.kern1.l2_c25</key>
@@ -15019,14 +14989,14 @@
     </dict>
     <key>public.kern1.l2_c31</key>
     <dict>
-      <key>public.kern2.l2_c32</key>
+      <key>public.kern2.l2_c31</key>
       <integer>-11</integer>
       <key>public.kern2.l2_c53</key>
       <integer>-44</integer>
     </dict>
     <key>public.kern1.l2_c32</key>
     <dict>
-      <key>public.kern2.l2_c34</key>
+      <key>public.kern2.l2_c33</key>
       <integer>-12</integer>
       <key>public.kern2.l2_c55</key>
       <integer>-30</integer>
@@ -15045,7 +15015,7 @@
     <dict>
       <key>public.kern2.l2_c25</key>
       <integer>-128</integer>
-      <key>public.kern2.l2_c42</key>
+      <key>public.kern2.l2_c41</key>
       <integer>10</integer>
       <key>public.kern2.l2_c53</key>
       <integer>129</integer>
@@ -15101,11 +15071,11 @@
       <integer>-18</integer>
       <key>public.kern2.l2_c25</key>
       <integer>-64</integer>
-      <key>public.kern2.l2_c40</key>
+      <key>public.kern2.l2_c39</key>
       <integer>-38</integer>
-      <key>public.kern2.l2_c42</key>
+      <key>public.kern2.l2_c41</key>
       <integer>-19</integer>
-      <key>public.kern2.l2_c47</key>
+      <key>public.kern2.l2_c46</key>
       <integer>-16</integer>
       <key>public.kern2.l2_c53</key>
       <integer>22</integer>
@@ -15277,8 +15247,6 @@
       <integer>-119</integer>
       <key>eight.numr</key>
       <integer>-195</integer>
-      <key>one</key>
-      <integer>-137</integer>
       <key>one.ss01</key>
       <integer>-137</integer>
       <key>quotedblleft</key>
@@ -15330,8 +15298,6 @@
       <integer>-119</integer>
       <key>eight.numr</key>
       <integer>-195</integer>
-      <key>one</key>
-      <integer>-137</integer>
       <key>one.ss01</key>
       <integer>-137</integer>
       <key>quotedblleft</key>
@@ -15383,8 +15349,6 @@
       <integer>-119</integer>
       <key>eight.numr</key>
       <integer>-195</integer>
-      <key>one</key>
-      <integer>-137</integer>
       <key>one.ss01</key>
       <integer>-137</integer>
       <key>quotedblleft</key>
@@ -15558,9 +15522,9 @@
       <integer>-227</integer>
       <key>musicalnotedbl</key>
       <integer>-227</integer>
-      <key>public.kern2.l2_c36</key>
+      <key>public.kern2.l2_c35</key>
       <integer>-39</integer>
-      <key>public.kern2.l2_c37</key>
+      <key>public.kern2.l2_c36</key>
       <integer>-39</integer>
       <key>triagup</key>
       <integer>-227</integer>
@@ -15585,9 +15549,9 @@
       <integer>-227</integer>
       <key>musicalnotedbl</key>
       <integer>-227</integer>
-      <key>public.kern2.l2_c36</key>
+      <key>public.kern2.l2_c35</key>
       <integer>-39</integer>
-      <key>public.kern2.l2_c37</key>
+      <key>public.kern2.l2_c36</key>
       <integer>-39</integer>
       <key>triagup</key>
       <integer>-227</integer>
@@ -16179,9 +16143,9 @@
       <integer>-227</integer>
       <key>musicalnotedbl</key>
       <integer>-227</integer>
-      <key>public.kern2.l2_c36</key>
+      <key>public.kern2.l2_c35</key>
       <integer>-39</integer>
-      <key>public.kern2.l2_c37</key>
+      <key>public.kern2.l2_c36</key>
       <integer>-39</integer>
       <key>triagup</key>
       <integer>-227</integer>
@@ -16206,9 +16170,9 @@
       <integer>-227</integer>
       <key>musicalnotedbl</key>
       <integer>-227</integer>
-      <key>public.kern2.l2_c36</key>
+      <key>public.kern2.l2_c35</key>
       <integer>-39</integer>
-      <key>public.kern2.l2_c37</key>
+      <key>public.kern2.l2_c36</key>
       <integer>-39</integer>
       <key>triagup</key>
       <integer>-227</integer>
@@ -16968,8 +16932,6 @@
       <integer>-119</integer>
       <key>eight.numr</key>
       <integer>-195</integer>
-      <key>one</key>
-      <integer>-137</integer>
       <key>one.ss01</key>
       <integer>-137</integer>
       <key>quotedblleft</key>
@@ -17021,8 +16983,6 @@
       <integer>-119</integer>
       <key>eight.numr</key>
       <integer>-195</integer>
-      <key>one</key>
-      <integer>-137</integer>
       <key>one.ss01</key>
       <integer>-137</integer>
       <key>quotedblleft</key>
@@ -17074,8 +17034,6 @@
       <integer>-119</integer>
       <key>eight.numr</key>
       <integer>-195</integer>
-      <key>one</key>
-      <integer>-137</integer>
       <key>one.ss01</key>
       <integer>-137</integer>
       <key>quotedblleft</key>
@@ -17547,7 +17505,7 @@
       <key>colon.ss07</key>
       <integer>-68</integer>
       <key>comma</key>
-      <integer>-253</integer>
+      <integer>-138</integer>
       <key>comma.ss03</key>
       <integer>-253</integer>
       <key>comma.ss07</key>
@@ -17565,7 +17523,7 @@
       <key>five</key>
       <integer>-20</integer>
       <key>four</key>
-      <integer>-90</integer>
+      <integer>-50</integer>
       <key>four.ss01</key>
       <integer>-244</integer>
       <key>four.subs</key>
@@ -17589,7 +17547,7 @@
       <key>percent</key>
       <integer>20</integer>
       <key>period</key>
-      <integer>-253</integer>
+      <integer>-138</integer>
       <key>period.ss07</key>
       <integer>-253</integer>
       <key>quotedblbase</key>
@@ -17611,7 +17569,7 @@
       <key>semicolon.ss07</key>
       <integer>-68</integer>
       <key>seven</key>
-      <integer>40</integer>
+      <integer>12</integer>
       <key>six</key>
       <integer>-18</integer>
       <key>six.ss01</key>
@@ -17841,8 +17799,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -18096,8 +18052,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -18313,8 +18267,6 @@
       <integer>-103</integer>
       <key>notequal.case.tf</key>
       <integer>-103</integer>
-      <key>one</key>
-      <integer>-159</integer>
       <key>one.ss01</key>
       <integer>-159</integer>
       <key>openbullet</key>
@@ -18454,6 +18406,13 @@
       <key>uni02A8</key>
       <integer>-120</integer>
     </dict>
+    <key>two</key>
+    <dict>
+      <key>comma</key>
+      <integer>-50</integer>
+      <key>period</key>
+      <integer>-55</integer>
+    </dict>
     <key>two.numr</key>
     <dict>
       <key>fraction</key>
@@ -18483,8 +18442,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -19091,8 +19048,6 @@
       <integer>-1</integer>
       <key>nu</key>
       <integer>-160</integer>
-      <key>one</key>
-      <integer>-218</integer>
       <key>one.ss01</key>
       <integer>-218</integer>
       <key>p</key>
@@ -25321,8 +25276,6 @@
       <integer>-103</integer>
       <key>notequal.case.tf</key>
       <integer>-103</integer>
-      <key>one</key>
-      <integer>-159</integer>
       <key>one.ss01</key>
       <integer>-159</integer>
       <key>openbullet</key>
@@ -35271,8 +35224,6 @@
       <integer>-100</integer>
       <key>backslash</key>
       <integer>-103</integer>
-      <key>one</key>
-      <integer>-80</integer>
       <key>one.ss01</key>
       <integer>-80</integer>
       <key>quotedbl</key>
@@ -35464,8 +35415,6 @@
       <integer>-39</integer>
       <key>musicalnotedbl</key>
       <integer>-39</integer>
-      <key>one</key>
-      <integer>-68</integer>
       <key>one.ss01</key>
       <integer>-68</integer>
       <key>parenright</key>
@@ -35804,8 +35753,6 @@
       <integer>-103</integer>
       <key>notequal.case.tf</key>
       <integer>-103</integer>
-      <key>one</key>
-      <integer>-159</integer>
       <key>one.ss01</key>
       <integer>-159</integer>
       <key>openbullet</key>
@@ -36757,8 +36704,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>
@@ -36798,8 +36743,6 @@
       <integer>-59</integer>
       <key>integral</key>
       <integer>128</integer>
-      <key>one</key>
-      <integer>-184</integer>
       <key>one.ss01</key>
       <integer>-184</integer>
       <key>seven.subs</key>

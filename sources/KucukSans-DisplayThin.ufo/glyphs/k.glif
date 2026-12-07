@@ -1,9 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="k" format="2">
-  <advance width="849"/>
+  <advance width="873"/>
   <unicode hex="006B"/>
-  <anchor x="472" y="0" name="mark1class0"/>
-  <anchor x="159" y="1490" name="mark5class0"/>
   <outline>
     <contour>
       <point x="171" y="450" type="line"/>
