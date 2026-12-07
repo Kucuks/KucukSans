@@ -1,6 +1,6 @@
 # Kucuk Sans Google Fonts submission
 
-Kucuk Sans 1.003 is an upright and italic variable family with weight 100–900 and optical size 14–32. It is an OFL derivative of Inter 4.1, with revised Turkish letters, reading-size forms and numerals. The underlying Inter copyright and license are included in the distribution. AI coding assistance was used for outline editing, validation, export and packaging under Abdulsamed Küçük's direction. The Kucuk Sans contributions are credited to Kucuks in the copyright notice.
+Kucuk Sans 1.004 is an upright and italic variable family with weight 100–900 and optical size 14–32. It is an OFL derivative of Inter 4.1, with revised Turkish letters, reading-size forms and numerals. The underlying Inter copyright and license are included in the distribution. AI coding assistance was used for outline editing, validation, export and packaging under Abdulsamed Küçük's direction. The Kucuk Sans contributions are credited to Kucuks in the copyright notice.
 
 ## Build and verification
 

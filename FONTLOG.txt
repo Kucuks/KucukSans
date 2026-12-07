@@ -1,5 +1,10 @@
 FONTLOG for Kucuk Sans
 
+2026-12-07 (Kucuks) Kucuk Sans Version 1.004
+- Refined kerning around decimal punctuation and opened spacing where the footed 1 meets neighboring glyphs.
+- Rebalanced the spacing of l, k, and italic 7 and İ. Refined the placement of the diaeresis in italic Ü and ü.
+- Synchronized all 12 editable UFO masters with the spacing and kerning changes.
+
 2026-12-07 (Kucuks) Kucuk Sans Version 1.003
 - Refined the proportional and tabular numeral 1 across all upright and italic weights.
 - Updated the Kucuk Sans logo and specimens.

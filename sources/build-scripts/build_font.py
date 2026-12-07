@@ -30,7 +30,7 @@ from transforms import (
 
 FAMILY = "Kucuk Sans"
 POSTSCRIPT_FAMILY = "KucukSans"
-VERSION = "1.003"
+VERSION = "1.004"
 VENDOR_ID = "KUCK"
 REPO_URL = "https://github.com/Kucuks/KucukSans"
 PUBLISHER = "Kucuks"

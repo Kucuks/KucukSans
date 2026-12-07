@@ -6,7 +6,7 @@
 
 [Get the fonts](#get-the-fonts) · [Build from source](#build-from-source) · [OFL 1.1 license](OFL.txt)
 
-[![Kucuk Sans 1.003 specimen showing nine weights, the Turkish alphabet, numerals, and upright and italic text](documentation/kucuk-sans-specimen.png)](documentation/kucuk-sans-specimen.png)
+[![Kucuk Sans 1.004 specimen showing nine weights, the Turkish alphabet, numerals, and upright and italic text](documentation/kucuk-sans-specimen.png)](documentation/kucuk-sans-specimen.png)
 
 ## Get the fonts
 
