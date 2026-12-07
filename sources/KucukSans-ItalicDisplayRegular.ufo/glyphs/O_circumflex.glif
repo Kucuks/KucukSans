@@ -2,11 +2,8 @@
 <glyph name="Ocircumflex" format="2">
   <advance width="1526"/>
   <unicode hex="00D4"/>
-  <anchor x="677" y="0" name="mark1class0"/>
-  <anchor x="1479" y="897" name="mark4class0"/>
-  <anchor x="991" y="1924" name="mark5class0"/>
   <outline>
     <component base="O"/>
-    <component base="uni0302" xOffset="433" yOffset="434"/>
+    <component base="uni0302" xOffset="455" yOffset="434"/>
   </outline>
 </glyph>

@@ -2,8 +2,6 @@
 <glyph name="uni03FE" format="2">
   <advance width="1501"/>
   <unicode hex="03FE"/>
-  <anchor x="662" y="6" name="mark2class0"/>
-  <anchor x="912" y="1490" name="mark5class0"/>
   <outline>
     <component base="C"/>
     <component base="period" xOffset="564" yOffset="556"/>

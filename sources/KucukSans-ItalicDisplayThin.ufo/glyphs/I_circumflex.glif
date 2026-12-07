@@ -2,11 +2,8 @@
 <glyph name="Icircumflex" format="2">
   <advance width="388"/>
   <unicode hex="00CE"/>
-  <anchor x="107" y="0" name="mark1class0"/>
-  <anchor x="129" y="0" name="mark4class0"/>
-  <anchor x="426" y="1949" name="mark5class0"/>
   <outline>
     <component base="I"/>
-    <component base="uni0302" xOffset="-88" yOffset="434"/>
+    <component base="uni0302" xOffset="-64" yOffset="434"/>
   </outline>
 </glyph>

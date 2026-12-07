@@ -1,9 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni25CE" format="2">
   <advance width="1581"/>
-  <anchor x="699" y="0" name="mark1class0"/>
-  <anchor x="1547" y="892" name="mark4class0"/>
-  <anchor x="943" y="1490" name="mark5class0"/>
   <outline>
     <component base="O"/>
     <component base="period" xOffset="520" yOffset="566"/>

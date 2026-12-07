@@ -6062,7 +6062,7 @@
       <key>nine.ss01</key>
       <integer>-139</integer>
       <key>one</key>
-      <integer>-50</integer>
+      <integer>-40</integer>
       <key>one.ss01</key>
       <integer>-160</integer>
       <key>paragraph</key>
@@ -6116,7 +6116,7 @@
       <key>uni2325</key>
       <integer>-68</integer>
       <key>zero</key>
-      <integer>-80</integer>
+      <integer>-94</integer>
       <key>zero.slash</key>
       <integer>-80</integer>
     </dict>
@@ -8633,7 +8633,7 @@
       <key>asterisk</key>
       <integer>-150</integer>
       <key>comma</key>
-      <integer>-68</integer>
+      <integer>-48</integer>
       <key>comma.ss03</key>
       <integer>-68</integer>
       <key>comma.ss07</key>
@@ -8651,7 +8651,7 @@
       <key>paragraph</key>
       <integer>-79</integer>
       <key>period</key>
-      <integer>-68</integer>
+      <integer>-48</integer>
       <key>period.ss07</key>
       <integer>-68</integer>
       <key>registered</key>
@@ -9340,6 +9340,10 @@
       <integer>-160</integer>
       <key>Tcaron</key>
       <integer>-68</integer>
+      <key>seven</key>
+      <integer>25</integer>
+      <key>two</key>
+      <integer>48</integer>
       <key>uni021A</key>
       <integer>-68</integer>
       <key>uni0416</key>
@@ -11727,13 +11731,13 @@
       <key>Dcroat</key>
       <integer>80</integer>
       <key>comma</key>
-      <integer>-50</integer>
+      <integer>-30</integer>
       <key>eight.numr</key>
       <integer>-1</integer>
       <key>period</key>
-      <integer>-55</integer>
+      <integer>-30</integer>
       <key>seven</key>
-      <integer>-10</integer>
+      <integer>-28</integer>
       <key>uni0197</key>
       <integer>80</integer>
       <key>uni1E2D</key>
@@ -12204,7 +12208,7 @@
       <key>nine.ss01</key>
       <integer>-139</integer>
       <key>one</key>
-      <integer>-55</integer>
+      <integer>-45</integer>
       <key>one.ss01</key>
       <integer>-160</integer>
       <key>paragraph</key>
@@ -12258,7 +12262,7 @@
       <key>uni2325</key>
       <integer>-68</integer>
       <key>zero</key>
-      <integer>-80</integer>
+      <integer>-98</integer>
       <key>zero.slash</key>
       <integer>-80</integer>
     </dict>
@@ -17666,6 +17670,10 @@
     </dict>
     <key>seven</key>
     <dict>
+      <key>A</key>
+      <integer>85</integer>
+      <key>J</key>
+      <integer>75</integer>
       <key>_part.A_frac</key>
       <integer>-218</integer>
       <key>_part.fitacy_bar</key>
@@ -17679,7 +17687,7 @@
       <key>cent</key>
       <integer>-103</integer>
       <key>colon</key>
-      <integer>-68</integer>
+      <integer>-20</integer>
       <key>colon.case</key>
       <integer>-68</integer>
       <key>colon.case.ss07</key>
@@ -17687,7 +17695,7 @@
       <key>colon.ss07</key>
       <integer>-68</integer>
       <key>comma</key>
-      <integer>-138</integer>
+      <integer>-83</integer>
       <key>comma.ss03</key>
       <integer>-253</integer>
       <key>comma.ss07</key>
@@ -17705,7 +17713,7 @@
       <key>five</key>
       <integer>-20</integer>
       <key>four</key>
-      <integer>-50</integer>
+      <integer>-36</integer>
       <key>four.ss01</key>
       <integer>-244</integer>
       <key>four.subs</key>
@@ -17727,7 +17735,7 @@
       <key>numbersign</key>
       <integer>-115</integer>
       <key>period</key>
-      <integer>-138</integer>
+      <integer>-83</integer>
       <key>period.ss07</key>
       <integer>-253</integer>
       <key>quotedblbase</key>
@@ -17902,7 +17910,7 @@
     <key>six</key>
     <dict>
       <key>comma</key>
-      <integer>-68</integer>
+      <integer>-48</integer>
       <key>comma.ss03</key>
       <integer>-68</integer>
       <key>comma.ss07</key>
@@ -17912,7 +17920,7 @@
       <key>ellipsis.ss07</key>
       <integer>-68</integer>
       <key>period</key>
-      <integer>-68</integer>
+      <integer>-48</integer>
       <key>period.ss07</key>
       <integer>-68</integer>
       <key>quotedblbase</key>
@@ -18591,9 +18599,9 @@
     <key>two</key>
     <dict>
       <key>comma</key>
-      <integer>-50</integer>
+      <integer>-40</integer>
       <key>period</key>
-      <integer>-55</integer>
+      <integer>-45</integer>
     </dict>
     <key>two.numr</key>
     <dict>

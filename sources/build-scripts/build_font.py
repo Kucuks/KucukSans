@@ -56,15 +56,21 @@ KERNING_ADJUSTMENTS: dict[tuple[str, str], int] = {
     ("l", "a"): -4, ("l", "c"): -4, ("l", "d"): -4, ("l", "e"): -4,
     ("l", "g"): -4, ("l", "o"): -4, ("l", "q"): -4,
     ("l", "ccedilla"): -4, ("l", "gbreve"): -4, ("l", "odieresis"): -4,
-    # Symmetric numeral <-> punctuation rhythm (`1.1`, `1.2`, `2.1`, `1,1`, `7.5`, `4.2`)
-    ("one", "period"): -55, ("period", "one"): -55,
-    ("one", "comma"): -50, ("comma", "one"): -50,
-    ("two", "period"): -55, ("period", "two"): -55,
-    ("two", "comma"): -50, ("comma", "two"): -50,
+    # Optically centered numeral <-> punctuation rhythm (`1.0`, `1.1`, `1.2`, `0.1`, `1,1`, `7.5`, `4.2`, `7:30`, `-2`)
+    ("one", "period"): -30, ("period", "one"): -45,
+    ("period", "zero"): -18, ("comma", "zero"): -14,
+    ("one", "comma"): -30, ("comma", "one"): -40,
+    ("two", "period"): -45, ("period", "two"): -55,
+    ("two", "comma"): -40, ("comma", "two"): -50,
+    ("four", "period"): 20, ("six", "period"): 20,
+    ("four", "comma"): 20, ("six", "comma"): 20,
     ("period", "four"): -40, ("comma", "four"): -40,
-    ("seven", "period"): 115, ("seven", "comma"): 115,
-    # Balanced numeral pairs (prevent `74` crash and `77` over-gap)
-    ("seven", "four"): 68, ("seven", "seven"): -28,
+    ("seven", "period"): 170, ("seven", "comma"): 170,
+    ("seven", "colon"): 48,
+    ("hyphen", "two"): 48, ("hyphen", "seven"): 25,
+    # Balanced numeral & letter-numeral pairs (prevent `74`/`7A`/`7J` crash and `77` over-gap)
+    ("seven", "four"): 82, ("seven", "seven"): -28,
+    ("seven", "A"): 85, ("seven", "J"): 75,
     ("seven", "zero"): 14, ("seven", "six"): 14,
     ("seven", "two"): 12, ("four", "seven"): -12, ("one", "seven"): -10,
 }
@@ -74,6 +80,8 @@ ITALIC_EXTRA_KERNING: dict[tuple[str, str], int] = {
     ("Idotaccent", "J"): 24, ("Idotaccent", "I"): 20, ("Idotaccent", "Idotaccent"): 26,
     ("Idotaccent", "l"): 20, ("Idotaccent", "f"): 24, ("Idotaccent", "h"): 18,
     ("Idotaccent", "k"): 18, ("Idotaccent", "b"): 18, ("Idotaccent", "d"): 18,
+    # Tighten loose Italic `17` where top-left of `7` leans right
+    ("one", "seven"): -28,
 }
 
 ZERO_NARROW = {
@@ -188,32 +196,53 @@ def center_Idot_on_sans_I(font: TTFont, italic: bool) -> None:
             comp.x = otRound(opt_cx - dot_cx)
 
 
-def center_italic_dieresis_on_U(font: TTFont) -> None:
-    """Align `uni0308` optically along ITALIC_SHEAR over Italic `U` (`Ü`) and `u` (`ü`)."""
+def center_italic_symmetric_marks(font: TTFont) -> set[str]:
+    """Align symmetrical top marks (`uni0308`, `uni0302`, `uni0306`) along ITALIC_SHEAR on Turkish & Latin composites."""
     glyf = font["glyf"]
-    if "uni0308" not in glyf:
-        return
-    mark_g = glyf["uni0308"]
-    mark_g.recalcBounds(glyf)
-    mark_cx = (mark_g.xMin + mark_g.xMax) * 0.5
-    mark_cy = (mark_g.yMin + mark_g.yMax) * 0.5
-
-    for comp_name, base_name in (("Udieresis", "U"), ("udieresis", "u")):
-        if comp_name not in glyf or base_name not in glyf or not glyf[comp_name].isComposite():
+    targets = (
+        ("Udieresis", "U", "uni0308"),
+        ("udieresis", "u", "uni0308"),
+        ("Adieresis", "A", "uni0308"),
+        ("edieresis", "e", "uni0308"),
+        ("Ucircumflex", "U", "uni0302"),
+        ("ucircumflex", "u", "uni0302"),
+        ("Acircumflex", "A", "uni0302"),
+        ("acircumflex", "a", "uni0302"),
+        ("Icircumflex", "I", "uni0302"),
+        ("icircumflex", "dotlessi", "uni0302"),
+        ("Ocircumflex", "O", "uni0302"),
+        ("ocircumflex", "o", "uni0302"),
+        ("Gbreve", "G", "uni0306"),
+        ("gbreve", "g", "uni0306"),
+    )
+    touched: set[str] = set()
+    for comp_name, base_name, mark_name in targets:
+        if comp_name not in glyf or base_name not in glyf or mark_name not in glyf:
+            continue
+        if not glyf[comp_name].isComposite():
             continue
         base_g = glyf[base_name]
         base_g.recalcBounds(glyf)
         base_cx = (base_g.xMin + base_g.xMax) * 0.5
         base_cy = (base_g.yMin + base_g.yMax) * 0.5
+        mark_g = glyf[mark_name]
+        mark_g.recalcBounds(glyf)
+        mark_cx = (mark_g.xMin + mark_g.xMax) * 0.5
+        mark_cy = (mark_g.yMin + mark_g.yMax) * 0.5
         for comp in glyf[comp_name].components:
-            if comp.glyphName == "uni0308":
+            if comp.glyphName == mark_name:
                 target_y = comp.y + mark_cy
                 opt_cx = base_cx + (target_y - base_cy) * ITALIC_SHEAR
                 comp.x = otRound(opt_cx - mark_cx)
+                touched.add(comp_name)
+    return touched
 
 
-def _shift_glyph_and_advance(font: TTFont, gname: str, dx: int, d_adv: int) -> None:
-    """Shift a simple glyph horizontally across all masters and adjust its advance width cleanly."""
+def _shift_glyph_and_advance(font: TTFont, gname: str, dx: int, d_adv: int, propagate_composites: bool = True) -> None:
+    """Shift a simple glyph horizontally across all masters and adjust its advance width cleanly.
+
+    Preserves fixed tabular `.tf` advance widths so tabular figures never lose uniform column alignment.
+    """
     glyf = font["glyf"]
     if gname not in glyf:
         return
@@ -221,22 +250,43 @@ def _shift_glyph_and_advance(font: TTFont, gname: str, dx: int, d_adv: int) -> N
     if dx != 0 and not g.isComposite() and g.numberOfContours > 0:
         g.coordinates.translate((dx, 0))
         g.recalcBounds(glyf)
-        # Keep diacritic components aligned on any composite glyph referencing `gname`
-        for cname in font.getGlyphOrder():
-            cg = glyf[cname]
-            if cg.isComposite() and gname in cg.getComponentNames(glyf):
-                for comp in cg.components:
-                    if comp.glyphName != gname:
-                        comp.x = otRound(comp.x + dx)
-                cadv, clsb = font["hmtx"][cname]
-                font["hmtx"][cname] = (cadv + d_adv, clsb)
+        if propagate_composites:
+            for cname in font.getGlyphOrder():
+                cg = glyf[cname]
+                if cg.isComposite() and gname in cg.getComponentNames(glyf):
+                    if cname.endswith(".tf"):
+                        # Keep tabular advance fixed and compensate component x so tabular centering holds
+                        for comp in cg.components:
+                            if comp.glyphName == gname:
+                                comp.x = otRound(comp.x - dx)
+                        continue
+                    for comp in cg.components:
+                        if comp.glyphName != gname:
+                            comp.x = otRound(comp.x + dx)
+                    if d_adv != 0:
+                        cadv, clsb = font["hmtx"][cname]
+                        font["hmtx"][cname] = (cadv + d_adv, clsb)
     adv, lsb = font["hmtx"][gname]
     new_lsb = g.xMin if (not g.isComposite() and g.numberOfContours > 0) else lsb
     font["hmtx"][gname] = (adv + d_adv, new_lsb)
 
 
+def _shift_composite_components(font: TTFont, gname: str, dx_by_comp: dict[str, int] | int) -> None:
+    """Shift component x-offsets inside a composite glyph without altering its advance width."""
+    glyf = font["glyf"]
+    if gname not in glyf or not glyf[gname].isComposite():
+        return
+    for comp in glyf[gname].components:
+        dx = dx_by_comp if isinstance(dx_by_comp, int) else dx_by_comp.get(comp.glyphName, 0)
+        if dx:
+            comp.x = otRound(comp.x + dx)
+    glyf[gname].recalcBounds(glyf)
+    adv, _ = font["hmtx"][gname]
+    font["hmtx"][gname] = (adv, glyf[gname].xMin)
+
+
 def rebalance_spacing(font: TTFont, italic: bool) -> set[str]:
-    """Balance sidebearings on modified glyphs (`l`, `k`, Italic `seven` & `İ`) across all weights."""
+    """Balance sidebearings, punctuation centering, and diacritic alignment across all weights."""
     touched: set[str] = set()
     if not italic:
         # Tailed `l` / `l.ss02`: shift left (-22) & widen (+26) so left/right sidebearings balance cleanly
@@ -248,18 +298,35 @@ def rebalance_spacing(font: TTFont, italic: bool) -> set[str]:
         if "k" in font["glyf"]:
             _shift_glyph_and_advance(font, "k", dx=0, d_adv=24)
             touched.add("k")
+        # Upright comma (composite): gentle +12 right shift balances `0,`..`9,` vs `,0`..`,9` symmetrically
+        if "comma" in font["glyf"]:
+            _shift_composite_components(font, "comma", 12)
+            touched.add("comma")
     else:
-        # Italic `seven`: shift left (-22) & widen (+26) so right overhang doesn't crowd `74`/`78`/`73`
+        # Italic `seven`: shift left (-22) & widen (+26) while keeping `seven.tf` tabular advance exact!
         if "seven" in font["glyf"]:
             _shift_glyph_and_advance(font, "seven", dx=-22, d_adv=26)
             touched.add("seven")
+        # Center Italic `period` (+72) cleanly; keep `colon` centered by compensating its period components,
+        # and center composite `comma` (+88) and `semicolon` (aligned along -9.4 deg italic axis!)
+        if "period" in font["glyf"]:
+            _shift_glyph_and_advance(font, "period", dx=72, d_adv=0, propagate_composites=False)
+            touched.add("period")
+        if "colon" in font["glyf"]:
+            _shift_composite_components(font, "colon", {"period": -72})
+            touched.add("colon")
+        if "comma" in font["glyf"]:
+            _shift_composite_components(font, "comma", 88)
+            touched.add("comma")
+        if "semicolon" in font["glyf"]:
+            _shift_composite_components(font, "semicolon", {"quoteright": 44, "period": -28})
+            touched.add("semicolon")
         # Italic `İ`: add +24 right advance padding so its sheared dot breathes before tall letters
         if "Idotaccent" in font["glyf"]:
             adv, lsb = font["hmtx"]["Idotaccent"]
             font["hmtx"]["Idotaccent"] = (adv + 24, lsb)
             touched.add("Idotaccent")
-        center_italic_dieresis_on_U(font)
-        touched.update({"Udieresis", "udieresis"})
+        touched |= center_italic_symmetric_marks(font)
     return touched
 
 

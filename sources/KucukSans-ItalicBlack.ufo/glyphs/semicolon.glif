@@ -3,7 +3,7 @@
   <advance width="775"/>
   <unicode hex="003B"/>
   <outline>
-    <component base="quoteright" xOffset="-262" yOffset="-1250"/>
-    <component base="period" xOffset="121" yOffset="685"/>
+    <component base="quoteright" xOffset="-218" yOffset="-1250"/>
+    <component base="period" xOffset="93" yOffset="685"/>
   </outline>
 </glyph>

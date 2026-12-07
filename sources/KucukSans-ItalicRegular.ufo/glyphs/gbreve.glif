@@ -2,10 +2,8 @@
 <glyph name="gbreve" format="2">
   <advance width="1251"/>
   <unicode hex="011F"/>
-  <anchor x="458" y="-441" name="mark1class0"/>
-  <anchor x="767" y="1558" name="mark5class0"/>
   <outline>
     <component base="g"/>
-    <component base="uni0306" xOffset="214"/>
+    <component base="uni0306" xOffset="243"/>
   </outline>
 </glyph>

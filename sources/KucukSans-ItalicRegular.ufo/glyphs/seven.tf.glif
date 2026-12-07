@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="seven.tf" format="2">
-  <advance width="1348"/>
+  <advance width="1322"/>
   <outline>
-    <component base="seven" xOffset="83"/>
+    <component base="seven" xOffset="105"/>
   </outline>
 </glyph>
