@@ -1,5 +1,12 @@
 FONTLOG for Kucuk Sans
 
+2026-12-07 (Kucuks) Kucuk Sans Version 1.005
+- Centered italic period, comma, colon, and semicolon marks inside their advance boxes along the -9.4° italic slope, and balanced upright comma spacing.
+- Restored strict uniform tabular advance width (1322) across all upright and italic `.tf` figures (`seven.tf` parity).
+- Refined optical kerning for `1.0`, `4.`, `6.`, `7.`, `7:`, `-2`, `-7`, `74`, `7A`, `7J`, and italic `17`.
+- Aligned symmetrical top diacritics (`Ü ü Û û Â â Î î Ô ô Ğ ğ Ä ë`) along the italic angle across all 12 UFO 3 masters.
+- Added standard `googlefonts-project-template` root `Makefile`, `requirements.in`, and UFR repository layout documentation in `README.md`.
+
 2026-12-07 (Kucuks) Kucuk Sans Version 1.004
 - Refined kerning around decimal punctuation and opened spacing where the footed 1 meets neighboring glyphs.
 - Rebalanced the spacing of l, k, and italic 7 and İ. Refined the placement of the diaeresis in italic Ü and ü.

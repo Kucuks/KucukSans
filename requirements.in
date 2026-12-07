@@ -1,0 +1,5 @@
+fontmake>=3.9.0
+gftools>=0.9.54
+fonttools>=4.61.1
+brotli>=1.2.0
+fontFeatures>=1.10.2

@@ -6,7 +6,7 @@
 
 [Get the fonts](#get-the-fonts) · [Build from source](#build-from-source) · [OFL 1.1 license](OFL.txt)
 
-[![Kucuk Sans 1.004 specimen showing nine weights, the Turkish alphabet, numerals, and upright and italic text](documentation/kucuk-sans-specimen.png)](documentation/kucuk-sans-specimen.png)
+[![Kucuk Sans 1.005 specimen showing nine weights, the Turkish alphabet, numerals, and upright and italic text](documentation/kucuk-sans-specimen.png)](documentation/kucuk-sans-specimen.png)
 
 ## Get the fonts
 
@@ -61,6 +61,17 @@ On Windows with PowerShell, use `py -3.12 sources/build-scripts/build_font.py --
 - The [Google Fonts package](ofl/kucuksans) contains the TTFs, family metadata, license, and article. See the [submission notes](documentation/GOOGLE_FONTS_SUBMISSION.md) for verification details.
 
 </details>
+
+## Repository layout
+
+This repository follows the [Google Fonts Unified Font Repository](https://googlefonts.github.io/gf-guide/upstream.html) structure:
+
+- `sources/` — Editable UFO 3 masters, Designspace v5 files (`KucukSans.designspace`, `KucukSans-Italic.designspace`), `config.yaml` for `gftools builder`, checksum-verified OFL base inputs, and reproducible build scripts.
+- `fonts/` — Compiled variable TrueType fonts (`fonts/variable/`) and self-hosted WOFF2 webfonts + CSS (`fonts/webfonts/`).
+- `ofl/kucuksans/` — Ready-to-onboard Google Fonts family package (`METADATA.pb`, `OFL.txt`, `article/ARTICLE.en_us.html`, `article/kucuk-sans-specimen.png`, and variable TTFs).
+- `documentation/` — Specimen artwork, logo mark, article source, and submission verification notes.
+- `Makefile`, `requirements.in`, `requirements.txt` — Standard build and QA entrypoints (`make build`, `make test`).
+- `OFL.txt`, `AUTHORS.txt`, `CONTRIBUTORS.txt`, `FONTLOG.txt` — License, authorship, and release history.
 
 ## License and credits
 
