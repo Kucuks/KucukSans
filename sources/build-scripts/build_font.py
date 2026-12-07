@@ -52,12 +52,28 @@ TRACKING_PAD_SIDE = 5
 
 # Targeted kerning adjustments (additive PairPos Format 1 lookup)
 KERNING_ADJUSTMENTS: dict[tuple[str, str], int] = {
-    ("l", "a"): -14, ("l", "c"): -14, ("l", "d"): -14, ("l", "e"): -14,
-    ("l", "g"): -14, ("l", "o"): -14, ("l", "q"): -14,
-    ("l", "ccedilla"): -14, ("l", "gbreve"): -14, ("l", "odieresis"): -14,
-    ("l", "scedilla"): -10, ("l", "l"): -12, ("l", "t"): -10, ("l", "f"): -10,
-    ("seven", "four"): 28, ("seven", "zero"): 14, ("seven", "six"): 14,
+    # Subtle optical pull after balanced tailed `l`
+    ("l", "a"): -4, ("l", "c"): -4, ("l", "d"): -4, ("l", "e"): -4,
+    ("l", "g"): -4, ("l", "o"): -4, ("l", "q"): -4,
+    ("l", "ccedilla"): -4, ("l", "gbreve"): -4, ("l", "odieresis"): -4,
+    # Symmetric numeral <-> punctuation rhythm (`1.1`, `1.2`, `2.1`, `1,1`, `7.5`, `4.2`)
+    ("one", "period"): -55, ("period", "one"): -55,
+    ("one", "comma"): -50, ("comma", "one"): -50,
+    ("two", "period"): -55, ("period", "two"): -55,
+    ("two", "comma"): -50, ("comma", "two"): -50,
+    ("period", "four"): -40, ("comma", "four"): -40,
+    ("seven", "period"): 115, ("seven", "comma"): 115,
+    # Balanced numeral pairs (prevent `74` crash and `77` over-gap)
+    ("seven", "four"): 68, ("seven", "seven"): -28,
+    ("seven", "zero"): 14, ("seven", "six"): 14,
     ("seven", "two"): 12, ("four", "seven"): -12, ("one", "seven"): -10,
+}
+
+ITALIC_EXTRA_KERNING: dict[tuple[str, str], int] = {
+    # Prevent Italic `İ` dot from crowding adjacent tall stems (`İJ`, `İl`, `İİ`, `İf`)
+    ("Idotaccent", "J"): 24, ("Idotaccent", "I"): 20, ("Idotaccent", "Idotaccent"): 26,
+    ("Idotaccent", "l"): 20, ("Idotaccent", "f"): 24, ("Idotaccent", "h"): 18,
+    ("Idotaccent", "k"): 18, ("Idotaccent", "b"): 18, ("Idotaccent", "d"): 18,
 }
 
 ZERO_NARROW = {
@@ -170,6 +186,113 @@ def center_Idot_on_sans_I(font: TTFont, italic: bool) -> None:
             target_y = comp.y + dot_cy
             opt_cx = stem_top_cx + ((target_y - top_y) * ITALIC_SHEAR if italic else 0.0)
             comp.x = otRound(opt_cx - dot_cx)
+
+
+def center_italic_dieresis_on_U(font: TTFont) -> None:
+    """Align `uni0308` optically along ITALIC_SHEAR over Italic `U` (`Ü`) and `u` (`ü`)."""
+    glyf = font["glyf"]
+    if "uni0308" not in glyf:
+        return
+    mark_g = glyf["uni0308"]
+    mark_g.recalcBounds(glyf)
+    mark_cx = (mark_g.xMin + mark_g.xMax) * 0.5
+    mark_cy = (mark_g.yMin + mark_g.yMax) * 0.5
+
+    for comp_name, base_name in (("Udieresis", "U"), ("udieresis", "u")):
+        if comp_name not in glyf or base_name not in glyf or not glyf[comp_name].isComposite():
+            continue
+        base_g = glyf[base_name]
+        base_g.recalcBounds(glyf)
+        base_cx = (base_g.xMin + base_g.xMax) * 0.5
+        base_cy = (base_g.yMin + base_g.yMax) * 0.5
+        for comp in glyf[comp_name].components:
+            if comp.glyphName == "uni0308":
+                target_y = comp.y + mark_cy
+                opt_cx = base_cx + (target_y - base_cy) * ITALIC_SHEAR
+                comp.x = otRound(opt_cx - mark_cx)
+
+
+def _shift_glyph_and_advance(font: TTFont, gname: str, dx: int, d_adv: int) -> None:
+    """Shift a simple glyph horizontally across all masters and adjust its advance width cleanly."""
+    glyf = font["glyf"]
+    if gname not in glyf:
+        return
+    g = glyf[gname]
+    if dx != 0 and not g.isComposite() and g.numberOfContours > 0:
+        g.coordinates.translate((dx, 0))
+        g.recalcBounds(glyf)
+        # Keep diacritic components aligned on any composite glyph referencing `gname`
+        for cname in font.getGlyphOrder():
+            cg = glyf[cname]
+            if cg.isComposite() and gname in cg.getComponentNames(glyf):
+                for comp in cg.components:
+                    if comp.glyphName != gname:
+                        comp.x = otRound(comp.x + dx)
+                cadv, clsb = font["hmtx"][cname]
+                font["hmtx"][cname] = (cadv + d_adv, clsb)
+    adv, lsb = font["hmtx"][gname]
+    new_lsb = g.xMin if (not g.isComposite() and g.numberOfContours > 0) else lsb
+    font["hmtx"][gname] = (adv + d_adv, new_lsb)
+
+
+def rebalance_spacing(font: TTFont, italic: bool) -> set[str]:
+    """Balance sidebearings on modified glyphs (`l`, `k`, Italic `seven` & `İ`) across all weights."""
+    touched: set[str] = set()
+    if not italic:
+        # Tailed `l` / `l.ss02`: shift left (-22) & widen (+26) so left/right sidebearings balance cleanly
+        for name in ("l", "l.ss02"):
+            if name in font["glyf"]:
+                _shift_glyph_and_advance(font, name, dx=-22, d_adv=26)
+                touched.add(name)
+        # Lowercase `k`: add +24 right breathing room so `kl`, `ka`, `kı` never crowd at Bold/Black
+        if "k" in font["glyf"]:
+            _shift_glyph_and_advance(font, "k", dx=0, d_adv=24)
+            touched.add("k")
+    else:
+        # Italic `seven`: shift left (-22) & widen (+26) so right overhang doesn't crowd `74`/`78`/`73`
+        if "seven" in font["glyf"]:
+            _shift_glyph_and_advance(font, "seven", dx=-22, d_adv=26)
+            touched.add("seven")
+        # Italic `İ`: add +24 right advance padding so its sheared dot breathes before tall letters
+        if "Idotaccent" in font["glyf"]:
+            adv, lsb = font["hmtx"]["Idotaccent"]
+            font["hmtx"]["Idotaccent"] = (adv + 24, lsb)
+            touched.add("Idotaccent")
+        center_italic_dieresis_on_U(font)
+        touched.update({"Udieresis", "udieresis"})
+    return touched
+
+
+def clean_stale_footless_one_kerning(font: TTFont) -> None:
+    """Remove Inter's stale right-kerning entries designed for footless `one` (e.g., `.1` -175, `L1` -92, `a1` -80).
+
+    Because Kucuk Sans `one` has a full horizontal base foot, keeping Inter's footless `(*, one)` class
+    caused periods, commas, letters, and `4` to crash into the left foot of `1`.
+    """
+    if "GPOS" not in font or not font["GPOS"].table.LookupList:
+        return
+    gpos = font["GPOS"].table
+    seen_lu: set[int] = set()
+    for fr in gpos.FeatureList.FeatureRecord:
+        if fr.FeatureTag != "kern":
+            continue
+        for li in fr.Feature.LookupListIndex:
+            if li in seen_lu:
+                continue
+            seen_lu.add(li)
+            lk = gpos.LookupList.Lookup[li]
+            for st in lk.SubTable:
+                real = st.ExtSubTable if lk.LookupType == 9 else st
+                lt = st.ExtensionLookupType if lk.LookupType == 9 else lk.LookupType
+                if lt != 2:
+                    continue
+                if real.Format == 2 and real.ClassDef2 and "one" in real.ClassDef2.classDefs:
+                    del real.ClassDef2.classDefs["one"]
+                elif real.Format == 1:
+                    for ps in real.PairSet:
+                        for pvr in ps.PairValueRecord:
+                            if pvr.SecondGlyph == "one" and pvr.Value1 and getattr(pvr.Value1, "XAdvance", 0):
+                                pvr.Value1.XAdvance = 0
 
 
 def ensure_turkish_langsys(font: TTFont) -> None:
@@ -933,8 +1056,14 @@ def compile_style(source_path: Path, expected_sha: str, out_dir: Path, italic: b
         font["OS/2"].sTypoLineGap = 0
 
         refresh_metrics(font, affected)
+        affected |= rebalance_spacing(font, italic=italic)
+        refresh_metrics(font, affected)
         ensure_turkish_langsys(font)
-        add_kerning_adjustments(font, KERNING_ADJUSTMENTS)
+        clean_stale_footless_one_kerning(font)
+        kern_map = dict(KERNING_ADJUSTMENTS)
+        if italic:
+            kern_map.update(ITALIC_EXTRA_KERNING)
+        add_kerning_adjustments(font, kern_map)
         add_gasp_table(font)
         clean_cmap_and_gdef_for_google_fonts(font)
         fix_vertical_and_os2_metrics(font)
